@@ -1,0 +1,2802 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KCOC 국가별 파견 비자 안내 (파견기관 공유용)</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    :root {
+      --kcoc-blue: #008DC9;
+      --kcoc-blue-dark: #0072A3;
+      --kcoc-blue-soft: #EBF7FC;
+      --kcoc-yellow: #F5B335;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      background-color: #F1F5F9;
+      color: #0F172A;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .soft-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .soft-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+
+    /* A4 Print / PDF Optimization */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+      }
+      #appShell {
+        max-width: 100% !important;
+        box-shadow: none !important;
+        background: #FFFFFF !important;
+      }
+      .no-print,
+      header button,
+      #pcSubBar,
+      #mobileFilterBar,
+      #mobileBackBar,
+      #countryListSection,
+      #pcTableSection,
+      #toastBox {
+        display: none !important;
+      }
+      #countryDetailSection {
+        display: block !important;
+        width: 100% !important;
+      }
+      #principlesBody {
+        display: block !important;
+      }
+      article, section {
+        break-inside: avoid;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- App Shell (Defaults to Mobile Portrait max-w-[460px], expands to max-w-7xl in PC Mode) -->
+  <div id="appShell" class="w-full max-w-[460px] mx-auto min-h-screen flex flex-col bg-[#F6F8FA] shadow-sm transition-all duration-200">
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="px-4 h-15 py-2.5 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJkAAABICAYAAADlPlcwAAAxOklEQVR4nO2debxdVXn3v89aa+9z7jzk3txMkIkACWFMkElkUJA6IdVQxba2KmrFqWr1rb6vSayvdWxt1bZYq5W+TolKFUtxwAQFFUkIQ0ImyBxyM9zpnHvuOWfvvdbz/rHPJTEGjEJEbH6fz87NPefuvaZnPetZz/N71objOI7jOI7jOI7jOI7jeLohT3cF/qdDVS2sPGQcLgXwIqJPU5WO4/cJqvq4k/yJvnumwT3dFfifClU1IhJUh8+Fjj6oK1gFZ9i27QciUlNV+X3QaL83s+WZBFW1IuK1Xj6dONxHut1Q3ZOPRtvZQMv3oPklgOf3YOk8rsmeFixRVW0ibF+a7l5hRjb8oK4+sYjHxr2+e+H1V1Kc9U1x3S9UVQM8o4XMPN0V+J8GVXUiSwMMvBbdeU35wa8nrbK/0G3KrsvUXTHpL5R//q8pfvvzVdNL8yV1mX266/1kcFzIfoto2FiZqhbJht5TXXNLaNYssgJonSAp1iXo2A6o7bJQuiK/c9Yzepye0ZV/BsPgswk+ZEatQ1UIFhJbR2yd2ASo1gKEkae7ok8FjgvZbxkN14THtuy0hYkhU6dBBFWHCxabCUkGdE80UOzI7ypK7k97ZuK4kP0W0dglWhGp45o+2HT65cbTlKQBxCjWO9KkTV3vmQbt3Qety/P75qci4iF3fTytjfgN8Iyr8DMduU22zELPl2Hy5zovf1sxtSel5awnlOkLSeeZWfP5b7Jo12tF5D5VLaiqqOrzG66P8HS34TieARjfLdZqI3NUs1s13a1aul+1+oD6bHdQrX5VVd9cUu3fmemeTVW/+4HhsbBpNNlUVj0dYPEzSKMdd8Y+TTjUm6+qZ5OPRQjw5w+Ux154z67R2bvrnvu39VOuCfv3Ppr81YsvjK+e1fkP7SJvX6sazxdJnt5WHB2OO2OfJoiI5puAJSIia8Y/r6hetWLryOylX78zcX09UU0cZEYnBHHFKJTa4DMAp0H69NX+18MzRuX+PkJEFFmqqmpW6AoHUIZs3d6SZt09zrR3iYmbxaAsmN5nzpzUuUVENj/TYprHhexphjRCRpdxqVfVc8pZ6F2/e1BtIRbvlYCgyahedOoJYUpkHmm4Mp5RZs7vvZCpqhmnzRzL7X+jnEOvX0cQrBhR4Py9xvRuGihnUdwiGiwhqXNCi+El83qNwtQlS1CeYbHMp8wme6JOPRrV/jj3G/JZe9RMhPHnrG60TURSQFapRiKSLlO1sxqTawGE5cAiCL/J8tMoy5Lf/0uuhVWqUaMcVoJeJpI9zqOCKpRgyu0P7dMymNZICEmCGyuHay+dZ2fB7RZeuGTJL5VvALP6KOq7IP+R/baX2qdEyI7GRniivxnnVh3hK3+0ZaiqWZ07OscN4rTx+VQR2b1QJFXVGSKy7dDnHnK/XQK69Cj8UONUnUZ9ssZns/hFDVMRkX2H3rdM1S4CkUOErdF2r6p9G1Pe+YM1mygWCxb1hKyiM9pMeNmZ01IL7xKR+rivbIWucI3n+CO151fVn8PqcSzxpIVsfPAbs6qVvKPHtZICYkTK439zuKAcJO9pK79oa/QCpwFnAzeJyLbFquZIQnCIkIZGB05I4K8Gwe2E6zdkfmWSsHmn8vbtqp8vwvDEXAP9BBgE7haR8lG21x7ifW/38LYSnLYX/mgkBZ8pEUJiwv4tXr/UbdCOvF0bROTGxkOERj+sBrt48WJq8O6HKr6wYW85i7smRD4DyjX/Zy9YaE6KuAW4/1BtfJlItnjFCrfk0kuvA84egjAKphICaRaIjKFgwBlDU2NgYggGPi4iew6vx7HEkzIgVVWWg7kKuveMJDfXkuT0qjGaCgYUpxJas2C6OltXTS3wcmCEQ5amFaruMpGspPrSIc+/bx+ooJE1Rj2xSmxsVGhrixgbHFtvykMvPXPW1IeXLFnC0qVLHxO0VarRQpF0d6l26pS2wlW7A9dtfnTwtA2pad4wMMr6bbtwUTNNcRMDQwNM6e1lYnMr0yc0M7FQZ2ZbM3N7mkc64XPAZ5bA9iXA4ZpVVWU1uIUiaar6AoG3bSqn5z1YSjrW7Cxzz8PbdDQLUk8zMEJrMeakvglM7+3gzGkdnNUZc4Llkw7WicjnGlpNAa1UKpOGWlq2vvM79xe++/AB7IQJVMp1zm71YfmfXmimwTkiskZVHaANzfcnY/COnXXO2jAyxvp9ozyyv8xQGkgRLIEYaGsqcEJHC9O7C8zubmWy9ZWpBffpCB5yIjc9mfE/WjxZIbMi4veq3vLZe3a+6Et33keho4sagqjg8ESjFT76iit4Xp+dLyLrxrXOMlV7rYhPVa/Z6PnG+5bdJRtKCRoZnCiuDioxg6Ol+psXnlh47flzvjCxGL9m/L5GBYRcQ87cDz9eMxqm3vjDVazZPcq+is9ScWriyAUvQZBgrY+SQCYhJfiadlhcX6Egp05q43WXL+CUOL3/pJamsw7XuIc5Tl+1U/l/X7p3G8vXbmXbgbpP1KlEzmVOwFisCpKqZp7Mk0iT1pnVGptrLzzdvOT0iUyFhzqWLDl9+ZIlsg70vfDxnyb85as+/Z2s2jbRhdiiQyP+xldcbP9oUvT+5cuXf2jRokVm3BSoqy7do7z/xrs2ccv67WHnSDWkRGS2Sb1EIOQKKngEj8mUWD0dLpXZ3W3ueWedwnVn9tHpuW6Ck68cqp2PBZ7Ucrm88VOhe8doPWzxhRAl1tZFiLxgCDRlVveWK9DX/tj635jFDKsurMGyz9z+QLh9V0Wy1h6hlqDiMThMmtDbVTCXX3BK0hvbTzU0J5BrsPbNmDmqF6wd9V++8Z4tk7+yenO9EjdHxO3iOpyLNUFFsRiLihWjFELsFFBXpx4825JIH9mdhVVfvFXf+5z5rc4IhwmYEZFQKmlPWxsvvW2o/NkP3bbe379rAN/UZmhvtyIBj0dFMBqjQSFCBBNZk+G1xiN15QO3rc2+/BMT3n/NefNesGTJx64VeSfA21TPWPaTTToqRWkqNDG099H0rZee6S6ZFN0kIn+zVjUWkaSilSkxza+/eW/6/g9+8650y1jV0tRqtGOCMZIPZqQg6kHG9wQCCEE8I1nCvaWgd357VW3P/hnxX11yalejmcfUJfKkhGzRwYek1lkjNlYTRRKpYo0lWCAdwzqbt7SBebmBnmSqJ32pv+a+ev/O1HT0RdZEoAFEsKrE1VH/ty+5PDortq9uLBf22nypcJIb8gs3wor3fGsVK/eUNGrvKxgxmAASUrxVgiqGgFhDQHAiqIe6z1nNNnKiRmV650R77klTWnw4aKKoqqwEo6pRBu/4bpm//osv3pHuMRNc3DVJVATJFG/y9hovBBMIBlBFQoIqeGvRAkSFNre1mnDDl+4If33FOe/YVk3m9Baj6AePlp97870btNh9ok2Hy1w8sdW8bsGkdBJ8cJmqnQ9pSXVuHW7/l40HJv/tt1f5WnNHJO1tBIWAQAgYFPAoAREHatAgWM1Qk4Jx0FSQ9rTunjV7upwQ2WOmvQ7FU7K79CCKgiqqgCpehKACQVE9aN5shmi+SD1RveD+Gp/62Hfu9WNtPS4WAZ+iJhcKHR0Jf37RXPMHPYWH4n37vrkiF6xsnF06rPqW+z1vf8fNd2d37huVYle3TT1oYybnjowYoxA0IauPBR8IcVYhcrHY2FixgjUCIyN61flzOb2tsCyv/mO8esO2bW5sxow7/2v7wDl/efPP08Go25m4SRISTDAIDjEWSetkqQ9174MRgzVi44ITTBF8hoqnKhAVm6j4bvNvt/3IX/32l7+4BPzd9+/XWlOXuJDS5svZkpde5k40fLnh3TcVmGLhe/+8ds/kD9y2OpOOSQ4DPiiKQVGMEYwq3kOa+hBCFoQaIiqRs1asxVhHltSZ0YS+eGarsY2d8bHGsYtdKsTBIGrBHNTGJ4vUR1XPPgDf+9jt97ZuGa2qaemSoKAIFoHKGOf0dfobzpvhHHxU+vpGV6i6cWeqqp64Fz78qTs2N9+1fVhtZ69k3hOwIIZgAkKKLZe0zQftaS/qSSf22o7udqNJnT2Dw6zv35cNjYkkxslEk2UvnD/VxPBfjWoaGgZ2XfW6dbBg6a2rdCBqj0yhmGtJBcFgyAiVEp1a93OnTrQnTJxiJIWNe3fy8P6yH/JVaWpqNZmx1G3AkGHHhnjhefNsmyP7yI8elgcGUhtP6IbBXeGGq84K53XEg6Uk+ei4rVRWfeuKoXTa339vTWo7e6IAaFBUQDXLBzGpIrVamFiIw6lTe9zUrlZjgL2lMuv792eDVS+1YEWr1ezlf7AwLsKXgP9omAPHVNiOmZCJgAmCKITcfWQABlTnW/jA19YPtt7y0O5Uuvsik3m8CN45XC1jos/Sf7zu/Ggi/GuzyBe1sXUf7/Sq6tu+v32k+ZurNiaFzulx6gOqAaGRupgktNSG9apTJss1554m5/ZGZJ5NYtnkgVK1PlGjwrNW7R5l5eoHOWvGiYUTHBuHGLp7We4CGTfy5++DL37wWz9LtybiQnsbpAnFAN4VMKQUyv3hspOn6Fufc7btKYRHWmO73gDlpPfKgeDir967jf+8e1MoF5pNUxRhS2OcP7mTV108j//aPuiW37eN5tZuksH9/OmCk8y75k6NB/F/MaFQWKuqVlWv7od3f+CbdyUjrisWYoKmGCJUIZIMNzqoszutf+VzF7rnnzLBRLV0Q2cxehhgpB4m24JZcP+QZ/WGXWzfvjt+/pzeSjP8jYgky34LjNtjJmQKeAE1Ac3HTJYtU9sMn763yiWfuvXeLGrrjerBE6lBxaJk2Gope881F5gz4BMDY2Of1NxrPr5MelXteyjj+s+ufDD4YjGWkGIl15QW8PVReqj5//OS8+wfzu5Oi/CfRfgXLPeJyCA8thw+58zprfE1Uy/48JjPHijC37dK98i4F71R1ikr+muycvMBY9q7xaV1DEJiwOAplvr1L6+Yb153+gx64IcG+0cicqBRxunA7FMunLF0/oTWM/72u6t1aMzKjCbDXz3/LPaXMz5x+zqGbIGm2rC+dH6fvvvZpwzUQ/j+vsGh/17WmFDDqu+/ac0O3ThcdYX2HkJWJTWKqsEZoVAa5uq5J8qHXzDPNcEtLfB3FKP7RWSoUQ8HPHtWl21+3gXT358unF5INPmJiNs47kI6VjIwjmNK9QmieAM2MgBDL1yUnt1PdMm7v3FHNuCaHBKjWiNzlkgdMrSXP5jX5183u70wnGV39rS07GoY+bpKNVJVX4P33L2n1rJmXzWzXe0m0wSPwwAu8/SkdV266Hx77ZTW/nqt9mdNTU3fHa/PirzDaSwPKxsff2/8+4aACRAqqlcPwL995a6Nvhp1mFgc4jOCFAjWwOiB8PIzZusbTp9xRwd8zIrcdlgZDwIPAv9ZUv2Sdxdc94mvfSd756uudBM7C7x72Soerii2GBNnib/hitNdD3zNin3LWtX42nyp/qNdcM7Na7ZmvtDixCdYBYNBTSBUyvqi+T2y+PnzRnrgrzf/9+bPn/yCk+tP0NZbD23rM8bj/0QQEUJQfG6F2yrR4s/fu1vX7CuJtk9CFIwUcztqbJQzuuPswy84q5DARzudu0V/0dhPtVTqHW5r+4vbVq0XX2hzqhEqCZ7cP1Ur7/ZveP5Ce82U1m/fsm7domvnz08OScAI4516SMyPJaCnLV8uixYt0kbkQUREa6pXb6jSsWrH7sw0TRYf8gkDFpfW6YtTc/3Fc5kArxWRbeMa95AyzDpwyyFrg4+8eHb7VdOuu6xjygk9+n+/c6/cvaeMbetESRitJWzaO8bcvuZIVU0/REDi4FkPDGesH64prT1kAgGbb2ayOjM6yN73/DPMCfAJEfnnht1qH6+tgC5pNPq3SeM+poY/gBMno6MVqrSs+db6fe3//qN1Ii0TbGoUGwLWWywJraGUvfell7up8FEr8p7xmN4vPLOtTbYN1+2G/YMY2w5eEQMFcchYTU9qb+JFp/UNtcHfNAQsOiSW+RgafrDH274bIFj45n2Plv5sKAQVE/BYgjicBKgMhCvOmW5OLLCuTLlyiIDpIWUEVU335+6aBwZU954xY3L3//rW/eH2rQcka+3K3Q7GUvEFfr5jkMv7mrVHJKzarQowCmNrtg8yKo6CzSesqmDFINWyvvI5Z0R9UNmwYcMnG8viLxEJfkVbfys4dlQfAdH8slHEhowJ/3znA9GwbcLQlAuXBpx46qWB7F0vu9hd3F28zYq8p+F8PNJMq28dGNL+NCHEipqQL25qqaWJXnTKdDsBhkVk1bj2+3WrvbLxcxjs5v6SZKaQbybwRBow6jFe/RWnn0Ir3NIu7fvhl5kmjUmil+Wa+Ln7a6Fzya0P8N3N+6XW0kkqCgQ0KCFuZetwjT1ZMKoqjzaesceT7T4wRjCOYAKRemKE1Kfa19ISnndS72gB/mLu3LllfkMmyW8Dx5JflfvIXMSeqIWP37FR140KUiiiUkeCIGqpl0ayPz7/VPfSE9puLsDbV6lGp/2y/2bcB3LCvrFUaplTwYE6gli8pARN9MxpvUyGTzcM+9+obZfm+xUqKTdsPDAIrmhMJggGRchCoK1QYEaLxUHTkShKm1QLIhL21WpzMtXbf57yg3ff8rPJt63fAm3tkpkof5YBLzlbaKiesadUr4iItiXbgqq6gVo2eUd5lMjE4lKDoKSi+HqmcyZ12RbswwWR/1i0bNnvdBbTMbXJvIA2Ffj2ml3s3D0gtHTh1SOiiBjSJNGz+jrM686bOTwT3ikiW49E+1nd4GwFeGfc3BnVk5BFzcYpEBQMGc0206mdrQAP5lQY/Y3aJiJqBappckZprArWiIgBhWAEVU/RBXoL4KElymOnBx+gKifnlJxTavCD7+9Jpv3vm2/Pdo3VufTsU+3WoSD39ZdwhYhAAAyxM+bRPfu03Zx0lap+TET2qOrUCPuGrfv3Y12zM0EIBrxRxGf0Nkd0FnDjFKXfdIx+GzhmmkzIDZuawsbtu6kZByhiDIQCBiGop6fZMS3GVEkn6a/w2QSo1+uNkAkBJMMCokpRlOZ8F/uUzOiq92MuWMDgJcPgEc2jGlHBmUrdJwX4b4B1IKpqFy9ebBSsqt6wPuV7H/7Jw9Pe+m/frLUXIvm7P36hW/rcU+WEVgg+d7tYlTxCYdVUqgktTW4uMGG8DrXUexWDWsEbxYhg1WMloTW2uIbD+Klo77HEsc1WChARmHXCZHb070Mlj6UFA0JKsSmWu7f3s/yhPe2vnjf5jtrQUG9XV9fo4xEUFVqiQpTH6shtGgmNWLBXqScej302cPv+Jzu7xQrBongUxTb+DWrU2YIdrvmKFN03V6xQN56apqrvrcGbb3l43+Qv/3A1B2r17IaXXVJ80dzJTIKvj8GFzdZNyV1wKhLAWiELCWIjaknwFMxjpoIV1KrBKKiBEBQxQhAlCSEP56maJU+qoccex1TILEJUr/OiM6dynx3lh48MYVo7yDTDasAjVFomyL+s3JRdPndydGpX11tE5IMN2vJjRnu5ITARPORDPdAgSqjmsTsRS6pWdg2VSLq7rl+m+sFFT0KjBYW2OI6dc6gmDV5fvpMxWJKqhpD77U4XkQfrqvO3jDHzW2u3vuWnj+yY1F9OeOFF53DhnD43L2ZFAj8tiLzvUdXvRRJNkUyDiFoVkJA7rEWVjjZjOTgmpqvNuWLwmAxCLCAWweCNZW+txlBKNi2WsHjx73ai71NeuVx9CIjk1nrmmSYJr79wDhNtSqJVEIMEAypYY9lbCfYz390QRuDNo6rnNKjSj9Xt0oNb8E+brJo1x8aSBRUVghgClqoUWbd3iFEYvPbJLCGqokBrzKNd7RESUkQFRQhqMU5koDIcRqxpSuG9e0eqX63Ag+L4tmttnfSyS87j46+4YvvrTut767yY54rI5QWR96lq60DdT9hRHlEtOMkQVPJcpTRL/fRJPVKu+v8Gtt26aVMB2F/34WuzpvTiQ8hUchs3qGBdszz06L4sM8xW1ctPW7L8d/pAlmNrk6GoEUI94eIJLVw9fxpmbIgoGEwogBqCpEhbk/znA1t15YFan4N/UNV45ZHr1jyzq50OkyEh5FQWEYICcVHu2tDvBwInpKpXrga3bNmvf3jcinyTQQt8+NTJnUhS9QaDF9PgkkPdqfvBuq1U4RVZku4e6h958wTxb7xqRu+bzu0s3tDjmCcinxKRH25VLTb8aC8eMvacdbt3eRPHxgOBgBiwPtNpHQVaC3aDiIzatjYnIrWeyDwws7eLtDamIgFtKOfIFaR/KNEH9tfb6jD/WrnW8zucJneMhEwbPJlGy0VoBl593kmc2VFUU0/AWQJCBiRRRLWtzX7o5rvSHZ7zgQX7QY8wO8PsCc06sz0i+BQxphHJ9kSFSDYPVOW2hw501uBrC0XSRYsWhSPNcM0PMLGHXIdqTQDawJ7a1xmaQg3VfB+IgAsR0MXqhwcYDDClp+19syd3fqY3djc6kX8WkX8SkbHGc6N7IBWRdBT+z233b2esbk2sBquNzDZjcLWEUya0aZ+hR1Vl/qRJCjAReuZN6STWDAn5xkPxgGLjVvcvP1jjd8D7VXWhgFfV+EguFc1T9OyyRnv5LZ+sfUyEbLwFRgPGJ9pejHFw3pnN8WXvvPICselYyEwdBKIsBi+EqMjmcmr+/d4dbhAuulbEr1692kDuVmjYaQNTIvPZ5y6YT71ey5Cc5WFQ1NdJm9vlCz9apz/tLztV/RMRURHxjbinW9bo6PHPD7l+SRg9uAunFk1P0RE018ig4OtIs+WBA+Vw+6b9CvzXI4880gGwW7V50yYtqKpZntc7bcQgP/5wNT35P+/d5H1Tl0ENhpzzFjTQIkbmT+6UDviZiGilYR7EsGr+pGYmthTEhgyLwYiipJhiq9xzoKLLH9ozYRQWk7cpaSTsuMWqZrGqafDwgoj4axvt/XWSR/SX80kf73pcwX1KhGy8xgGLaATBgea7yNRkSN5nA8Adl0xpueNV587WMDqYWZNTtINChkFaO+2//3Sdv2Mo+diw6g0LFy5Mxwe/nG/XQzvcc/GsCTrZpSIhwWBRDIYABSuPpCIf+N59LZvhJlX9vKqeslAkFZHs2kZHNzrvIlW9QFUvGqrqDBHxixcvNuQawYzCbR1wyxWnnWhCbTRYLC4oqYXMQK3Yaj7xw/vD3SmXnzBr1jfqqmdPFRk7+WSpi0i4VsTvGRqaoaofK8E73/+9h2RLLbJaiPBkObXJWLJ0LJze12RnxDwI3KiqMgeSxg77y5Nj7vmDUye6tFwJwTRhNNfeVVGamtvdp267T/9p3b4XDaiuUdWXLcsds9lSkbBUJFwmko3UanNU9Q8T1cVjebtdLhRP+B4Bt3jxYtMQ0KO5HldwnxIhE3JfFZISxBNMhiFFUAwuN/KhWUS0Bz74xoun21NirK1WUatgBfEGIWLMNNmPf/vnWQU+XVN9SYNy4y47GCj/j1OKrL/mjBkuVIYDVgnq8SYiC6BNnawZMfLyz/0o/dqu8p9vTv29w6rLVfVmVX2t5ud83TkId/5gTH/ysbs33rl2aHiVV/3QkiVLxlkY0ikyOAE+8MpzT7PtaV2tas6N04AEg7h2dmm7ff0XfuS/vqv83ANwb0X1K6p6mqrOVtVLOjs7V61PedebvnVvtnL7sLHNnZjMY4xFvaVJLa4yqlecNp1TOovD/VBcfsiYLFu7Np4C97/wjBPTLpsEoQ5kiAaMKgHHaFOffOIH68IHfrLlrIeUr1+2aNFdNdWbVPVkVZ2dqn7GFAqrH4ZvfGbtriU3bynfuTPwERHRFSt4XJtVRLKlS5cGVZ2lqjN/1TVOtzqSRntKXBi57RWADDU+D1wjGHVIiHPGaiNUtHLlypULLr30ltdecuYLl9y6JmTForU+oGoJIoRiK2v3DsiN9+zQt5974uJSqfST1TDO87KLFy8Ok+CDb3jOvJtu37ArbEtKceSaSLCgDc1YbGFrUo1u+Npd/pwTu5ovOm32y0/saEODf+nIaIm9pZS7N+72m0tV9g4NZkuv7phw5mSuaBd57ziLofGzf34bj7zsvDmzvvjzHb7Q3m1Vc1aqFw9xgW1JYt/1jZ+EcyZ3y6Vnz3lFp+MVRSuU0pSNjw6z4qGdfmdVnW9tJ4QUo7nbIsbgqjU9qb2oL55/YtYC/7sFxtaBXNvQCotVs0Xw5nN7Wy549bNPO+2Td6wLrrvPaJpiJSNVg3OWimk2n7tnS7jtgW165dyZ5506tfM8p9mf1INSS+HBLf2s2jfgdwxVdGZrMZx6/eV/qqr/sGTJkl2HR1hU1WyDeGLgrw/AvA2V8PKqEaxInr8nhzggFbwGJkTCvfuGvnBmb+dr4DEn5kGBfTLCpQdT4u5Y8qMtz/n8qm0+buuymTayjfDEo8P6yZedL388vWWuiGwYv28LjLzrW/e3fG/rsNqWdslUyazmtG0PEyr7sq+97Q/cWZYbiyJvHM+vVFWzevVqO2vBgnXf2TUy591f/WFaa50Y1W0LRhXVBBWLMRHGp2T1MQ1p4p1YrAmGkEjdFoLYJitxEfXVcF6b1c++8rwt0y0v/Ft4ZEmD3y8ivqL6pofhM2/8wo+TdcNJnHW0YrIYDQERj1jQEEirCYQ0azJYY5A0qNa94po7BBejIcUKBDWIKFYDheF92b+87kp3RXf81XaRVx5pwBv24lmb4Ptv+/qajjt2DLioo1NSn5sKiJCJweCwWUqolL2QqousCyKkqXoMRopFcVERGdzvP/mKi+2rT2j9ewPvXA5m3ITYqlqcKVKrafb2Avbv33H7Bn64caeauCASApg8QpELjmIQXEhCN3Vee8Hc0UVnzekI+sur5lNmkymChAibp+oQTJ7zlxMhDrqtVqlGAmE6vOaNzzk16XI+pARVCUjwOAXEMmSa7dLlP8v2wB/XVRctyNmxBmDhwoWpI73+ZdM6Su+7+sKoMDqUmVAHEzAiGAl4nxLUEBXbxLV1OtpanTa1GdfSJXFLs5WiYEmJjTPr9wzqjipzCjBvqUhYDU5E/FrVuEXkn2bAVz735xfHM5p8PRsbCWoNVgIWjw/5Um1b24laO51vaZG0qQ1p6pJCW5eoc3hSDBl4QSTO3TrDe5O/fN7Z7jnd8fI2uK5B1TmcphMahvt90+DfP/Pys6Mz2gpJVhpSaywiERIinDdo8Hgj2I52qx09Lmnuwjd1EbV227i5R6wpogF81CK3P7BTd8NLRUSvhTC+IZqZv2pn4TD2fW9ZsSn9/Kqt6VZplfWZY21wbEgNG9OI9UmRjWkzDyeW7YOj4ZrLLzTPPmP2HUH1iIfaPGU2GYgGC96BNWDEg1GsgDuk7xaAX7ES60SWnddVeNurnjPXJJUhH1lHAUNBNV9+29rkp48OyLd3lFrq8HYR0ZW5dgmqatslvsOn6QteN6fvvr+9+iLXVxvO7OiI2vEEDwPBCnVCvgyL4iXCaxG8w6pBRFBbYMQWufnujX4ApgNsaUQLToNUVV0E75kH7/vi9VcWntvbYbLBfq+akjmLigMPGjwBCN4iGShp7idUxangxCI2oPVhLQ7vr334mkvi68+Z+mAPvKJhhx3xUJnLRLJVqlEz8u4T4HNfu/7iwnOndYgf2pdlPkPEYRSsKCpKonnOs/UGyXJWQaoGxeYTsDk2d65/OHu0kk5W1UWrwI1viFT1s9uz8IO/+fGGnpvWPOykszuyEhOZCBPFEEUQxZhCEeMMhXrJv/mK+fz5nO4NXfA3epBZ/NQLmYNgk6okI/1ZUj7gdWQw2OESOloiK49APQFo7GgwvZditqoWO+D+t5wxWc5vNzbs242UB/Aj+9HyIKE0RObh3279mX5/Uz+q2rRy5UrIDwrxy1Rtexzf1SRy9ivmdN24/E3Pd887sVPc6GCajZYySVNEFSMWKwaDIOLJrMHj0ExJqxWflvdm3VJjckFslnED5Kf8NApSEcmaRXaKyIfOsrzowy857753X3667U4r9XRoONNq6qMQsKp5cq/EGHGocQR1aHBIEsjKI1k0stdf2Gvk6zdcVXzNnPZvtJC+YUlenj7R7myhSCooscj10+C6j1zzrP0feckFbkZ2IAvDOxRfgVBDJHfuIoo6sNbgsDgSyEro2AGi0X06d2JLFCFUG89W1Rd71ZU/Hs6uf/M3VnX8v3u2q2/rltRYMpSgggZBg8EqRNUheqr7/f99ybPsexbOcZVS/epY5B4aJsbh9f+NbLKGSjSbwe4GfybcvfLh/rPWlb2pGQf1jFqlSibg6lW97txZck53yyQR2Xt4+XXVV9+xp/TpWx/Y0UTRmTwKYJCgRNYwVqllLzq1p/ScmX2vvHX58tt7zz03YsaMDODS/MgkbXTUDVvhvVtKYcq3HtjJjzZs48Boqj6FBBNqVtVKQIITZ4PpiJXTJnfJs+ZM4TlTu1nYVdho4UVF2NIQsHB4extU8Ilj8L2tGWd+a8MB7n7kUdbu6NdSAnUpaKYhKAmRs8Z6lTgSeprhwtkz5LKTJ7Kgr73/FMvHReQTkB8wvPToThI6NMHldODNm2v6+q88uI3vb9yue0dShqtBgzhqQN0QYqOm6BNpNZaetiaZPbElXDm7l0vnnbj5JDgfuBI49/5S7S23bRsp3PijB7OBEFuKHRJCIJMMsXnWGRiMojo6GOa2ox+55kJ3SU/zD0fr2Sc3F9xtC3LS5BHDeUclZOMNXA70rlwpl1122S+QCveXq8/taS2uSeA9dTjLQbfCwgAaAxbUwgeBfwR6gD5gPvkhJxcAfwecPdYwuH1+DwZCMde2f2VFPv6rRmK0rme2xLxpL7gDGa/ZPjDGnlKZSmaoGouzSjuGFkk5tbeblhb341MsDwLrtm3b9vmZM2fWfkU/RCKSPloq9U5ua/vAMIRHE39SbTS7cv1gmcHgqKNAhqYZ7dYwta3AjJ52phbMl1vhoQj+URonCI1vnI5mDA6pw/iRUajqOxJ44yDM2TyU0l+usqdSIVGLdUUwSlusTI0dva0FJrdGYWrev2vKcNOu0eTvV+4a44s/foCHSt6blhYr1hKCbWwRA5n1ROIIlbq2SiJXnzWdd1w4nZmWH7519eqrPpv7Mo/ImhnHE77Uc+XKlbatrU0WLlyYHvbdfGAGNFh3MAa4GlwU4BUHMgpp5qcnWaAePJXMa0dXi2zZO7wnKM2gbb09XWbL7gNbOpsKs4wRxpJEI2PECsTW0GQNzdZoi3NirEt7Y/MIhm90w88aZYZDyl8r+bljh9ZxMrmLRmrwthhObdx0r4GbGt9tll88K+wJO+tIfyNAUJ0LZClcHcElja8+DWwdr6uIbDrkGU6eRKbQoZp1+/Bw14kdHZMbXy0AhhPoi+F5Y7CyGe4Bvg1MKoHsrHlZO1zjnv6Em3++VneO1jMpNEVR1AoCgRriFSsxai1ZVsVUK/6cvm577Smd+/9kwcyfdcJNn/3s6m+9/vULMvIchidsy9Fqsg5g5mDgvSOj5a4RHxZIsbVr71jKQKnM/tEx9pUqjNQ9e4bGGC7XGS5X0rpX6sGTqlLzmsWRa8oyr2AkSTVta2uJxupVVWM1Ns5YMeqMiDNCZIXIGawRisWIvgld9DZHTGiJ6W4p0t3aTF9bE9PboD6a7GuP7bppBesEDsTwIaAM8Eh//9BJkyfvO1K7lqnai6AwBRIO2QIfjaCNn+S48CjzCMYPwOMoT41UVTl0cBpkI5aBWQRmCfjHW2ZV9STyNp1fgilbK7X/9ciBSt9Pt/TrPbtKsn5gTAeDy1xTc2Rjh2rAhIAnECxEanFpwNcq2mlq/uWnT3evu2jewLwCnxaRJb9Qx6NoyxGFTFXNgXL55KravzwwVj9xsFSeH0eFaXsrVXCOgZES+waGKI0lobOry0gc58kO1mKiiEwVIwY1lswraQgkaSDNMqqpZ8/AIPUQKNcTxjKoe6WeBhKFWhqopFmGjfEYxIhExhtENXhUJWhkFKspTUB7VKS3ucVNm9jFtJ4WprYXmdzexIyeVmYVoAjlVviCg080xkpFZNevGGFRjugN/yUBOWxH9dj/l4MuOsQl8YQc/MPKO1ot19DWAC7A/wZa9kOXwAs21GDj3jIP7R7k/i27efhAieHgSApNmGIBS4AMRF3uu7M+17mZIrWx0ObH/PPnTopeccFcntdV2JPCPxRFPrJDtekEqPMrNiuH4nE12WCl8helqp+9u1Q2zU0tF7QUCmfFscHH5iZn3I52yxVNcIHCpywMc4ind7w3x9ezLL8kgNag1cPbqx6pZoFaolSTlEq9zkC1xmiSxRTaGBgLjIyO0T8wxJYDj4aRaiqVNNZaiKh61UwCYizWOus1BAKKz4hsINJMugqG3kLE/MkTzOmzptDhMj+jo12ndxak4MwX2qC/9WCd/wEoAbBuHTJ//uO/hGHxYsPSJcriJYf13ZKDf3LYLUuP8Df5F43nHHKo3zh07dp4HflRk5x2Ghw0ES4Dnj0G0wNc96gnPDqU2FHrzLahMhv7h1m98ZGwp5wy7A1VYxXbZFxUEIySoSgNf6JaJEBkLGmWaBirhAnWy+UnTzavefY8Tm1nWzd8PFrJjdfuR5ct+s0yoo5quYysIcl8D4AcTMMXYML4778OVLXnCB+Pd+Ic4DWj5NNlLDBXDRftqQUGKsqeoVFGEk9/qcruwRE27OrPBmoZJa+kaiQYK8HGGOuMBMX4upIloa3gbHtsmdAkzJ8+iZm9XUxqb2dyZ4FQGh3uKBaznnbn+yw2gx8X4NaWg3Uax01yDN4C0ghh/RmNhJkqvM7A7FEIKZhyBgOjdQZHxxjJQo+P23i4fz+P7NjNnlJKfyWjv1rNyijBFsS5gnU2xpg8VJeTg3I3i2ieCB0UjGaQjClpNUxvdvaqM+bwojl9nNRbWDsN7i7V+VhHUTY+2WM/nzAKv3r1aoHcw37I52Y12HFbZMWKFa7t0kuP2hVS5glPgT5SPSxwKgfNEhNgcQ3aBgJtYrhgVwLbyp4tewd45NERdg/W2Ni/NxuuZ5q6SHCx9cZpMEaMBlGfZpKmalQpGENXwUYTWot0NRk6C8LUCd1M7uyksymmrSmivblAawGGDgw+0hzZWmwdzhoK1hE5i7MGl0d48gqO52yHnMqtgA+QeQghkGQpaVDSLFBLU8Z8KHR2dZ00WodSPfDo/gMMjY5SriUcKFcYqmYMJ56BakKpnjGShDQzzlhXsGoU68DYCGMMIUgeblIlI4AJWLEQ8kSUkCma1pXqWOhyPpw+uSN63pmzOX9aSzq3veWr3fBRBgZ2SE9PaVwOnswmBX49F0Z+w8FjLeXQ338dPBH3qFEnu3o1sOBXG9aqemXjHvVw0hi8aWcNU42Yu2UI1u8d4d5tO9k9NMaBkTGGxqqpGnESFUWjCDWWIKpBM4LPj74MXgOqQdRjNBBbQyzQ2docRc4RG0fkDEXniK0hMkJkDNbkx2hK41CpRuopqpCFQBY8PgRS76mpUvFKmnoyVYbKo2nilSwANg9KBnJeP9agxmCcAxGMGBERNICKybfYDeNdTF6uNDJP05DiMkWSumoylrVHwsmTO6PL5s3mspMmcpKj0hvxDQeflENev6NHyIr/TfE7S9kdx5FCFSsbkYrLpHH+3mGwAlnQ1wCmBDM9vH5bKQ37SuXeeqFFfrJpN48cGGb3yBgHxjKGapmOBXwKSFxEjYFcM1hnnBAU0YAnhKBZLjmiSFDE62OpcqqNz5EGN/ggIUGMHFx3TU4bV2PyDHsxGGuNjL+fpLGvlLz9qDQ4xvn0BlVE8vypXJpy4qZXJc2CD6pKWselVVpFZEpbbGf1NHP5WSezYEorJ0ZSbnP8cwdsBu4VkXshP6Tl0tw8OGqj/mjwOy9kT4RxJ/H478uBdUvQpUt/6eTqInnnXQRcPgSvTmHKgXrQfcNV6R+r2SEKbBmus61cZ1+5wnAtZde+ASrVLOR6QlCriHUYY3HWGIOImMYcMJLHSBnn1uVlm4YAjv+u2qDLKIhKHj9tnFApYsaP2Xosn2BcrgyCqOYEUIUseM2CBnyANM3zTyXIlN4u09fRxMyuVk7va2FWW4HZRecnd8bVNvjH1txV868isvOQ/hlnIB+TLPRntJA9ERqsBpaDHp69NDQ01NkZRU20tIyrmjOBV5YhDIA5UKmZXYP1oPXqH2a41h1jdfrLCQNjKfsrdQYSZf/IMCPVWpalQbIgqIhgI1IETM7VZZx7mhsWGHNQiAwGCTxGnwmMO3ZDfmq1hEbMMJ9FVgNohglBY2u0vRi73u4JTGmNmdJsObGjmdM6m8h8umLqpPadU9qKTAU8PGzzyEo4NKw37tDlcd6m8lTi91bIDsW4Y7OhTw59a8mvum8mMKsO7yuBlIHqWCbDtbrWMj29pbV1wqMjY4yMJRwoVSjXEwarNcr1jCQ11FJPPQRShXrDH5iGXGupgdDw/wpgjVAQIRaInSF2hmZraI+FpsjQ2Vykt6OFCS1FTujqIKlV0jiSu/qam6W7QOgEYvhY0Zn/rvsjr3SrVKOn49U3/yOE7HAcvvFYDmbW+LK7GlaTv6noDYeF0w57xsnAycD8DE6ow2UBbEKelVwHkgySFBKfkamS+MZhwpq79YKMk/8AhNgI1loKzuYbCwutBmLQYm589hfhPgP3A/eN21KH48ZVq/J3Oi1YQBn00kY047cpWMdxlGhk4VhVtStWqFu8YoVbpmoXr1jxG9PW5QmuXxfj9VmxYoXTg+l9/yMVx+8lGgLoGrmMRvNcTuHwi9/wOsKzGmU8lkP5dPfBcRzHcRzHcRzHcRzHcTxz8P8Bu0to1j0+Eu4AAAAASUVORK5CYII=" alt="KCOC 로고" class="h-7 w-auto shrink-0 object-contain" />
+          <div class="h-5 w-px bg-slate-200 shrink-0"></div>
+          <div class="min-w-0">
+            <h1 class="text-sm font-extrabold tracking-tight text-slate-900 truncate">
+              국가별 파견 비자 안내
+            </h1>
+            <p class="text-[10px] text-slate-500 truncate">
+              2026년 8월 조사 기준 · 파견기관 공유용
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-1.5 shrink-0 no-print">
+          <button id="layoutToggleBtn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 text-[11px] font-bold rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors">
+            <i data-lucide="monitor" class="w-3.5 h-3.5"></i>
+            <span>PC버전</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 px-4 py-4">
+      <!-- Mandatory Visa Principles Banner (KCOC 대전제) -->
+      <section class="mb-4 bg-white rounded-2xl border border-[#BFE4F5] shadow-2xs overflow-hidden">
+        <button id="togglePrinciplesBtn" type="button" class="w-full px-4 py-3 flex items-center justify-between gap-2 text-left bg-[#EBF7FC] hover:bg-[#E1F3FB] transition-colors">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="w-2 h-2 rounded-full bg-[#F5B335] shrink-0"></span>
+            <span class="text-xs font-extrabold text-[#006B99] truncate">비자 발급 필수 원칙 (전체 파견기관 준수사항)</span>
+          </div>
+          <span id="principlesChevron" class="text-[#0072A3] shrink-0 transition-transform no-print">
+            <i data-lucide="chevron-up" class="w-4 h-4"></i>
+          </span>
+        </button>
+        <div id="principlesBody" class="px-4 py-3 border-t border-[#D6EEF9] text-xs text-slate-700 leading-relaxed">
+          <ul class="space-y-1.5">
+            <li class="flex items-start gap-2">
+              <span class="text-[#008DC9] font-bold shrink-0">•</span>
+              <span><strong>봉사단원 비자 발급은 파견기관의 의무</strong> (진행 과정 중 부담해야 하는 모든 비용 포함)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-[#008DC9] font-bold shrink-0">•</span>
+              <span><strong class="underline decoration-[#008DC9]/50 underline-offset-2">‘봉사단원으로 활동하는 데에 적합한 비자’</strong> 발급 필수</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-[#008DC9] font-bold shrink-0">•</span>
+              <span><strong class="underline decoration-[#008DC9]/50 underline-offset-2">‘적법한 절차’</strong>를 밟아 비자 발급 필수</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-[#008DC9] font-bold shrink-0">•</span>
+              <span>단원의 비자 만료일은 <strong class="underline decoration-[#008DC9]/50 underline-offset-2">‘활동종료일 익일’</strong> 포함 필수 <span class="text-slate-500">(예: 2월 8일 종료 시, 2월 9일까지)</span></span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-[#F5B335] font-bold shrink-0">•</span>
+              <span><strong class="text-slate-900 underline decoration-[#F5B335] underline-offset-2">비자 발급/갱신을 위한 국외 출입 절대 불가</strong> <span class="text-slate-500">(인근 국가 국경사무소를 잠시 다녀오는 속칭 ‘비자런’, ‘비자트립’ 또한 금지)</span></span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PC-only Sub Bar -->
+      <div id="pcSubBar" class="hidden mb-4 flex flex-wrap items-center justify-between gap-3 no-print">
+        <div id="pcRegionBar" class="flex flex-wrap items-center gap-1.5"></div>
+        <div class="flex items-center gap-2">
+          <div class="relative w-64">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input id="pcSearchInput" type="text" placeholder="국가, 비자명, 서류 검색..." class="w-full pl-9 pr-7 py-1.5 text-xs bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#008DC9]/25 focus:border-[#008DC9]" />
+          </div>
+          <div class="inline-flex items-center bg-slate-200/70 p-0.5 rounded-lg border border-slate-200">
+            <button type="button" data-pc-view="detail" class="pc-view-btn px-2.5 py-1 text-xs font-semibold rounded-md bg-slate-900 text-white">상세</button>
+            <button type="button" data-pc-view="table" class="pc-view-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600">비교표</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Filter & Search -->
+      <div id="mobileFilterBar" class="mb-4 space-y-2.5 no-print">
+        <div class="relative">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="mobileSearchInput" type="text" placeholder="국가, 비자명(P1, 9G, LD1), 서류 검색..." class="w-full pl-9 pr-8 py-2 text-xs bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#008DC9]/25 focus:border-[#008DC9]" />
+          <button id="clearMobileSearchBtn" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400" aria-label="검색어 지우기">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <div id="mobileRegionBar" class="flex flex-wrap items-center gap-1.5"></div>
+      </div>
+
+      <!-- Mobile Back Bar -->
+      <div id="mobileBackBar" class="hidden mb-3 flex items-center justify-between gap-2 no-print">
+        <button id="mobileBackBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 shadow-2xs">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span>전체 국가 목록</span>
+        </button>
+      </div>
+
+      <!-- Content Area -->
+      <div id="contentGrid" class="space-y-4">
+        <!-- Country List Container -->
+        <section id="countryListSection" class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <div class="px-4 py-2.5 border-b border-slate-100 flex items-center justify-between bg-slate-50/80">
+            <span class="text-xs font-bold text-slate-700">국가 목록 (<span id="filteredCount">16</span>)</span>
+            <span class="text-[11px] text-slate-400">대륙별 가나다순</span>
+          </div>
+          <div id="countryList" class="divide-y divide-slate-100">
+            <!-- Rendered via JS -->
+          </div>
+        </section>
+
+        <!-- Country Detail Container -->
+        <section id="countryDetailSection" class="hidden space-y-4">
+          <!-- Rendered via JS -->
+        </section>
+      </div>
+
+      <!-- PC Comparison Table Container -->
+      <section id="pcTableSection" class="hidden bg-white rounded-2xl border border-slate-200 overflow-hidden">
+        <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/80">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900">16개국 비자 절차 한눈에 비교</h2>
+            <p class="text-xs text-slate-500 mt-0.5">행을 클릭하면 해당 국가 상세 페이지로 이동합니다.</p>
+          </div>
+          <span class="text-xs font-semibold text-slate-500">2026년 8월 조사 기준</span>
+        </div>
+        <div class="overflow-x-auto soft-scroll">
+          <table class="w-full text-left border-collapse min-w-[780px]">
+            <thead>
+              <tr class="bg-slate-50 text-[11px] uppercase tracking-wider text-slate-500 border-b border-slate-200">
+                <th class="py-3 px-4 font-semibold">국가</th>
+                <th class="py-3 px-4 font-semibold">권역</th>
+                <th class="py-3 px-4 font-semibold">최종 목표 비자</th>
+                <th class="py-3 px-4 font-semibold">발급 절차</th>
+                <th class="py-3 px-4 font-semibold">총 실지출 비용</th>
+              </tr>
+            </thead>
+            <tbody id="pcTableBody" class="divide-y divide-slate-100 text-xs text-slate-700">
+              <!-- Rendered via JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-6 border-t border-slate-200 bg-white py-4 px-4 text-center text-[11px] text-slate-500 leading-relaxed">
+      <p class="font-semibold text-slate-600">KCOC 국제개발협력민간협의회 · 국가별 파견 비자 안내 (2026년 8월 조사 기준)</p>
+      <p class="mt-1 text-slate-400">현지 이민국 규정에 따라 절차·비용은 변동될 수 있습니다. 변경된 현지 비자 규정이나 최신 사례가 있다면 KCOC 담당 부서로 공유해 주세요.</p>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2 rounded-full bg-slate-900 text-white text-xs font-semibold shadow-lg transition-opacity">
+    복사되었습니다.
+  </div>
+
+  <script>
+    const VISA_DATA = [
+  {
+    "id": "timor-leste",
+    "no": 1,
+    "country": "동티모르",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "ssa",
+        "shortName": "Special Stay Authorization",
+        "fullSub": "",
+        "finalVisa": "Special Stay Authorization",
+        "finalVisaSub": "NGO봉사단 활동 기간",
+        "flowSteps": [
+          "B1 (인도네시아 경유)",
+          "Tourist Visa (딜리 공항 도착비자)",
+          "Special Stay Authorization (장기거주 전환)"
+        ],
+        "entryMethod": "인도네시아(DPS) 경유 B1 발급 + 딜리 공항 도착비자 입국 후 전환",
+        "durationSummary": "1·2단계 즉시 / 3단계 예상 최대 2주 (실제 최대 4주)",
+        "costSummary": "IDR 519,500 + $30 (3단계 무료)",
+        "overviewNote": "동티모르 직항이 없어 인도네시아(DPS) 경유 B1 비자가 필수입니다. 최종 Special Stay Authorization은 한-동티모르 정부 간 MoU를 기반으로 무료 발급되며, KOICA 사무소가 취합 대행하는 사례가 있으나 사무소 정책에 따라 변경될 수 있습니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "B1",
+            "visaSub": "인도네시아 경유",
+            "targetKo": "인도네시아 경유 입국자 (직항 없음)",
+            "targetOrig": "1. travel / 2. visit family or friends / 3. attend meetings, incentives, conventions, exhibitions, seminars / 4. transit in Indonesia to go to other countries.",
+            "volunteerAllowed": "X",
+            "stayType": "단기/입국용",
+            "validity": "30일",
+            "docs": [
+              "여권(유효기간 6개월 이상)",
+              "여권사진 파일",
+              "왕복항공권",
+              "스마트폰·이메일주소·신용카드"
+            ],
+            "estDuration": "즉시",
+            "actDuration": "즉시",
+            "cost": "IDR 519,500",
+            "notes": "동티모르 직항 부재로 인도네시아 DPS 경유가 필수입니다.",
+            "sources": [
+              "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Tourist Visa",
+            "visaSub": "",
+            "targetKo": "일반 방문비자 필요자",
+            "targetOrig": "foreigners who wish to travel to the country for the purpose of tourism.",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "30일",
+            "docs": [
+              "여권",
+              "탑승권"
+            ],
+            "estDuration": "즉시",
+            "actDuration": "즉시",
+            "cost": "$30",
+            "notes": "딜리 공항 이민국 창구에서 즉시 발급됩니다.",
+            "sources": [
+              "https://migracao.gov.tl/wp/tourist-visa/"
+            ]
+          },
+          {
+            "stage": 3,
+            "visaName": "Special Stay Authorization",
+            "visaSub": "",
+            "targetKo": "대사관 또는 KOICA가 인정하는 파견인력",
+            "targetOrig": "visa-holding foreign nationals who are employed or engaged under a work or service contract by Timor-Leste government institutions, the United Nations or other accredited international organizations, bilateral cooperation programs between Timor-Leste and foreign states, or duly registered non-governmental organizations operating in Timor-Leste.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "NGO봉사단 활동 기간",
+            "docs": [
+              "여권사본",
+              "왕복항공권",
+              "발급신청서",
+              "고용계약서",
+              "MoU 계약서",
+              "KOICA 협조레터"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 4주",
+            "cost": "무료",
+            "notes": "한-동티모르 정부 간 MoU 기반으로 발급되며 KOICA 사무소가 취합 대행을 지원할 수 있습니다(단, 사무소 정책에 따라 변경될 수 있음).",
+            "sources": [
+              "https://migracao.gov.tl/wp/special-stay-authorization/"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "laos",
+    "no": 2,
+    "country": "라오스",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "e-b2",
+        "shortName": "E-B2",
+        "fullSub": "NGO 전문가·직원",
+        "finalVisa": "E-B2",
+        "finalVisaSub": "Multiple Visa · 1년 복수",
+        "flowSteps": [
+          "E-B2 Entry Visa (입국)",
+          "Working Permit (노동허가)",
+          "Stay Permit (체류허가)",
+          "E-B2 Multiple Visa (1년 복수 전환)"
+        ],
+        "entryMethod": "고용쿼터 확보 기관 스폰서 E-B2 Entry 입국 후 4단계 전환",
+        "durationSummary": "1~3단계 각 최대 2주 / 4단계 예상 최대 2개월 (실제 최대 1주)",
+        "costSummary": "$40 + LAK 6,450,000 안팎",
+        "overviewNote": "외국인 고용쿼터를 확보한 기관 초청으로 입국한 뒤, 노동허가(Working Permit)와 체류허가(Stay Permit)를 취합해 외교부에서 최종 1년 복수비자로 전환합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "E-B2 Entry Visa",
+            "visaSub": "",
+            "targetKo": "외국인 고용쿼터를 확보한 기관의 스폰서 초청 외국인",
+            "targetOrig": "Experts and staff of Non-Government Organizations (NGOs) who are approved to perform their duties in the Lao PDR.",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "1개월",
+            "docs": [
+              "여권사본",
+              "여권사진",
+              "발급신청서",
+              "기관 단원비자신청서"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 2주",
+            "cost": "$40 + LAK 1,300,000 안팎",
+            "notes": "",
+            "sources": [
+              "https://immigration.gov.la/en/visas"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Working Permit",
+            "visaSub": "",
+            "targetKo": "라오스 내 근로 희망 외국국적자",
+            "targetOrig": "Foreign nationals wishing to work in Laos obtain a work permit before commencing employment.",
+            "volunteerAllowed": "O",
+            "stayType": "체류기능 없음",
+            "validity": "1년",
+            "docs": [
+              "여권사본",
+              "비자사본(Entry Visa)",
+              "여권사진",
+              "발급신청서",
+              "기관허가서·사업증·세금납부증"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 2주",
+            "cost": "LAK 2,350,000 안팎",
+            "notes": "",
+            "sources": []
+          },
+          {
+            "stage": 3,
+            "visaName": "Stay Permit",
+            "visaSub": "",
+            "targetKo": "6개월 이상 유효여권 소지 및 관계기관 요청서 확보자",
+            "targetOrig": "Foreigners who intend to stay in Lao PDR as registered investors, workers, experts, journalists, students, and partners of Lao citizens.",
+            "volunteerAllowed": "X",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권사본",
+              "비자사본(Entry Visa)",
+              "발급신청서",
+              "기관허가서·사업증·세금납부증",
+              "외무부 승인레터"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 2주",
+            "cost": "LAK 1,400,000 안팎",
+            "notes": "",
+            "sources": [
+              "http://www.bned.moic.gov.la/en/formalities/467"
+            ]
+          },
+          {
+            "stage": 4,
+            "visaName": "E-B2 Multiple Visa",
+            "visaSub": "",
+            "targetKo": "NGO 직원·전문가 등 장기거주 및 입출국이 잦은 자",
+            "targetOrig": "Experts and staff of Non-Government Organizations (NGOs) who are approved to perform their duties in the Lao PDR.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권",
+              "발급신청서",
+              "Working Permit",
+              "Stay Permit",
+              "경찰부 승인레터"
+            ],
+            "estDuration": "최대 2개월",
+            "actDuration": "최대 1주",
+            "cost": "LAK 1,400,000 안팎",
+            "notes": "노동허가와 체류허가를 취합해 외교부에서 최종 1년 복수비자로 전환합니다.",
+            "sources": [
+              "https://immigration.gov.la/en/visas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "la-b2",
+        "shortName": "LA-B2",
+        "fullSub": "근로 목적",
+        "finalVisa": "LA-B2",
+        "finalVisaSub": "Multiple Visa · 1년 복수",
+        "flowSteps": [
+          "LA-B2 Entry Visa (입국)",
+          "Working Permit (노동허가)",
+          "Stay Permit (체류허가)",
+          "LA-B2 Multiple Visa (1년 복수 전환)"
+        ],
+        "entryMethod": "현지 기관 고용쿼터 기반 LA-B2 Entry 입국 후 4단계 전환",
+        "durationSummary": "1단계 2주 / 2단계 1주 / 3단계 2주 / 4단계 1주",
+        "costSummary": "$40 + LAK 6,450,000",
+        "overviewNote": "현지 기관의 외국인 고용 쿼터 확보가 필수이며, 노동허가(Working Permit)와 체류허가(Stay Permit) 취득 후 최종 1년 복수비자로 전환합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "LA-B2 Entry Visa",
+            "visaSub": "",
+            "targetKo": "라오스 내 근로를 목적으로 입국하는 외국인 및 무국적자 (동반 가족 포함)",
+            "targetOrig": "Foreigners and stateless people who come to work as laborers in the Lao PDR including their family member",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "1개월",
+            "docs": [
+              "여권사본",
+              "여권사진 1매",
+              "발급신청서",
+              "기관 단원비자신청서"
+            ],
+            "estDuration": "2주",
+            "actDuration": "2주",
+            "cost": "$40 + LAK 1,300,000",
+            "notes": "현지 기관의 외국인 고용 쿼터 확보가 필수입니다.",
+            "sources": [
+              "https://immigration.gov.la/en/visas"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Working Permit",
+            "visaSub": "",
+            "targetKo": "라오스 내 근로 희망 외국국적자",
+            "targetOrig": "Foreign nationals wishing to work in Laos obtain a work permit before commencing employment.",
+            "volunteerAllowed": "O",
+            "stayType": "체류기능 없음",
+            "validity": "1년",
+            "docs": [
+              "여권사본",
+              "비자사본(Ordinary Single Visa)",
+              "여권사진 2매",
+              "발급신청서",
+              "기관허가서",
+              "기관사업증",
+              "기관세금납부증"
+            ],
+            "estDuration": "1주",
+            "actDuration": "1주",
+            "cost": "LAK 2,350,000",
+            "notes": "근거: 라오스 노동법(Labour Law No. 43/NA) 제100조 및 외국인 노동자 관리 정부령.",
+            "sources": []
+          },
+          {
+            "stage": 3,
+            "visaName": "Stay Permit",
+            "visaSub": "",
+            "targetKo": "6개월 이상 유효여권 소지 및 관계기관 요청서 확보자",
+            "targetOrig": "Foreigners who intend to stay in Lao PDR as registered investors, workers, experts, journalists, students, and partners of Lao citizens.",
+            "volunteerAllowed": "X",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권사본 2매",
+              "비자사본 2매(Ordinary Single Visa)",
+              "여권사진 4매",
+              "발급신청서",
+              "기관허가서 2매",
+              "기관사업증 2매",
+              "기관세금납부증 2매",
+              "외무부 승인레터"
+            ],
+            "estDuration": "2주",
+            "actDuration": "2주",
+            "cost": "LAK 1,400,000",
+            "notes": "근거: 라오스 출입국 및 외국인 관리법(Law No. 59/NA).",
+            "sources": [
+              "http://www.bned.moic.gov.la/en/formalities/467"
+            ]
+          },
+          {
+            "stage": 4,
+            "visaName": "LA-B2 Multiple Visa",
+            "visaSub": "",
+            "targetKo": "라오스 내 근로를 목적으로 복수 출입국하는 외국인 및 무국적자 (동반 가족 포함)",
+            "targetOrig": "Foreigners and stateless people who come to work as laborers in the Lao PDR including their family member",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권",
+              "발급신청서",
+              "Working Permit",
+              "Stay Permit",
+              "경찰부 승인레터"
+            ],
+            "estDuration": "1주",
+            "actDuration": "1주",
+            "cost": "LAK 1,400,000",
+            "notes": "",
+            "sources": [
+              "https://immigration.gov.la/en/visas"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mongolia",
+    "no": 3,
+    "country": "몽골",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "c9",
+        "shortName": "C9",
+        "fullSub": "인도적 분야",
+        "finalVisa": "C9",
+        "finalVisaSub": "Residence Card 포함 · 당해년도 12/31",
+        "flowSteps": [
+          "C9 (입국비자)",
+          "Residence Card (장기 거주증 전환)"
+        ],
+        "entryMethod": "노동청 사전승인 후 C9 입국, 현지 거주증 전환",
+        "durationSummary": "1단계 최대 1.5주 / 2단계 최대 4.5주",
+        "costSummary": "$95",
+        "overviewNote": "인도적 분야 종사 목적 외국인 대상 경로입니다. 유효기간은 당해년도 12월 31일까지이며, 입국 후 출입국관리청에서 거주 등록 및 거주증을 발급받으면 복수 출입국과 장기체류가 가능합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "C9",
+            "visaSub": "",
+            "targetKo": "인도적 분야 종사 목적 외국인",
+            "targetOrig": "Foreign citizens coming to work in the humanitarian sector",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "당해년도 12/31",
+            "docs": [
+              "초청기관 공문",
+              "법인등록증",
+              "노동청 사전승인서",
+              "신원보증서"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1.5주",
+            "cost": "$95",
+            "notes": "",
+            "sources": [
+              "https://immigration.gov.mn/mn/visa-total/visa-type/"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Residence Card",
+            "visaSub": "거주증",
+            "targetKo": "장기 거주 전환",
+            "targetOrig": "-",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "당해년도 12/31",
+            "docs": [
+              "건강검진결과서",
+              "발급신청서",
+              "노동청 승인서"
+            ],
+            "estDuration": "최대 4주",
+            "actDuration": "최대 4.5주",
+            "cost": "1단계 비용 포함",
+            "notes": "입국 후 출입국관리청에서 거주 등록 및 거주증을 발급받으면 복수 출입국 및 장기체류가 가능합니다.",
+            "sources": [
+              "https://immigration.gov.mn/en/residence-permit-copy-2/permit-c/c9/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "shortName": "C2",
+        "fullSub": "과학·교육·IT",
+        "finalVisa": "C2",
+        "finalVisaSub": "Residence Card 포함 · 당해년도 12/31",
+        "flowSteps": [
+          "C2 (입국비자)",
+          "Residence Card (입국 후 21영업일 이내 필수)"
+        ],
+        "entryMethod": "노동복지청 취업허가 후 C2 입국, 현지 거주증 전환",
+        "durationSummary": "1단계 최대 8주 / 2단계 예상 최대 4주 (실제 최대 8주)",
+        "costSummary": "72,000~75,000원 + MNT 60,000 + ($60 ~ MNT 160,632)",
+        "overviewNote": "과학·교육·정보기술 분야 종사자 대상입니다. 입국 후 영업일 기준 21일 이내에 거주증을 반드시 신청해야 하며, 미준수 시 불법체류로 간주되어 벌금 및 추방 위험이 있으므로 입국 전 서류를 미리 완비해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "C2",
+            "visaSub": "",
+            "targetKo": "과학·교육·정보기술 분야 종사 예정 외국인",
+            "targetOrig": "Foreign citizens coming to work in the fields of science, education, and information technology",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "당해년도 12/31",
+            "docs": [
+              "여권",
+              "주소증명서",
+              "초청기관 공식요청서",
+              "노동복지청 취업허가증",
+              "수수료 납부영수증"
+            ],
+            "estDuration": "최대 8주",
+            "actDuration": "최대 8주",
+            "cost": "72,000~75,000원 + MNT 60,000",
+            "notes": "",
+            "sources": [
+              "https://immigration.gov.mn/en/vizijn-zvshrl/tr-iregch/hudulmur/c2/",
+              "https://immigration.gov.mn/mn/visa-total/visa-type/"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Residence Card",
+            "visaSub": "거주증",
+            "targetKo": "장기 거주 전환",
+            "targetOrig": "-",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "당해년도 12/31",
+            "docs": [
+              "여권",
+              "졸업·학위증명서 및 자격증(몽골어 번역)",
+              "건강검진결과서",
+              "거주증카드 사본",
+              "거주지증명서",
+              "고용계약서(몽골어 번역)"
+            ],
+            "estDuration": "최대 4주",
+            "actDuration": "최대 8주",
+            "cost": "$60 ~ MNT 160,632",
+            "notes": "입국 후 영업일 기준 21일 이내 신청 필수입니다. 기한 미준수 시 불법체류로 간주되어 벌금 부과 및 추방 사유가 될 수 있습니다.",
+            "sources": [
+              "https://immigration.gov.mn/en/residence-permit-copy-2/permit-c/c2/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "shortName": "C4",
+        "fullSub": "재무·경제·법률",
+        "finalVisa": "C4",
+        "finalVisaSub": "Residence Card 포함 · 당해년도 12/31",
+        "flowSteps": [
+          "C4 (비자 발급)",
+          "Residence Card (입국 후 21영업일 이내 필수)"
+        ],
+        "entryMethod": "노동청 근로허가 후 C4 입국, 현지 거주증 전환",
+        "durationSummary": "1단계 최대 8주 / 2단계 5일",
+        "costSummary": "MNT 17,302,200",
+        "overviewNote": "재무·경제·법률 분야 종사자 대상이며, 입국 후 영업일 기준 21일 이내에 거주증을 반드시 신청해야 합니다(미준수 시 불법체류·벌금·추방 위험).",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "C4",
+            "visaSub": "",
+            "targetKo": "재무·경제·법률 분야 종사 외국인",
+            "targetOrig": "Foreign citizens coming to work in the financial, economic, and legal sectors",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "당해년도 12/31",
+            "docs": [
+              "거주지확인서",
+              "사업자등록증 사본",
+              "근로계약서",
+              "직무기술서",
+              "노동청 근로허가"
+            ],
+            "estDuration": "최대 8주",
+            "actDuration": "최대 8주",
+            "cost": "MNT 17,167,200 (발급비 MNT 60,000 + 근로허가비 MNT 17,107,200)",
+            "notes": "",
+            "sources": [
+              "https://immigration.gov.mn/mn/visa-total/visa-type/"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Residence Card",
+            "visaSub": "거주증",
+            "targetKo": "장기 거주 전환",
+            "targetOrig": "-",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "당해년도 12/31",
+            "docs": [
+              "여권사본",
+              "초청장",
+              "비자허가",
+              "워크퍼밋",
+              "취업허가증"
+            ],
+            "estDuration": "5일",
+            "actDuration": "5일",
+            "cost": "MNT 135,000",
+            "notes": "입국 후 영업일 기준 21일 이내 신청 필수입니다. 기한 미준수 시 불법체류로 간주되어 벌금 부과 및 추방 사유가 될 수 있습니다.",
+            "sources": [
+              "https://immigration.gov.mn/en/residence-permit-copy-2/permit-c/c4/"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bangladesh",
+    "no": 4,
+    "country": "방글라데시",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "n-visa",
+        "shortName": "N",
+        "fullSub": "NGO 근로",
+        "finalVisa": "N",
+        "finalVisaSub": "장기 · 최대 1년",
+        "flowSteps": [
+          "N (단기 입국)",
+          "N (연장 · 워크퍼밋 대기)",
+          "N (장기 · 워크퍼밋 + 보안허가 취득)"
+        ],
+        "entryMethod": "출국 전 주한 방글라데시대사관 N(단기) 발급 후 입국",
+        "durationSummary": "1단계 최대 1주 / 2단계 최대 2주 / 3단계 예상 최대 14주 (실제 최대 22주)",
+        "costSummary": "74,000원 + BDT 13,144",
+        "overviewNote": "등록 NGO 소속 근로자 대상이며 워크퍼밋과 내무부 Security Clearance(국가정보보안국 신원조회)가 필수입니다. Security Clearance가 핵심 병목 구간으로 실제 최대 22주까지 소요되며, 사업 승인 기간이 단원 활동기간을 포함해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "N",
+            "visaSub": "단기",
+            "targetKo": "등록 NGO 소속 근로자",
+            "targetOrig": "NGO related work & Employment (First Entry Only)",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "여권",
+              "여권사진 2매",
+              "이력서(BIO DATA)",
+              "졸업·학위증명서",
+              "발급신청서(온라인)",
+              "직무임명장",
+              "계약서/MoU",
+              "NGO사무국 추천서",
+              "NGO등록증",
+              "파견증명서",
+              "수수료 입금 영수증(ATM 또는 은행 확인 영수증만 접수 가능, 온라인 결제 불가)"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1주",
+            "cost": "74,000원",
+            "notes": "워크퍼밋 발급이 필수입니다. 방글라데시 2016년 법률 제43호 제8조에 따라 승인된 프로젝트 내 외국인 활동가의 임명·연장·보안허가는 소정 서식(Form FD-9)으로 신청하며, NGO국 사전 승인 인력투입계획(man-month) 범위 내로 제한되고 내무부 심의를 거쳐야 합니다.",
+            "legalRef": "방글라데시 2016년 법률 제43호 제8조: (1) 승인된 프로젝트 내에 외국인 전문가·고문·임직원(활동가)을 임명할 수 있는 규정이 반영된 경우, 신규 임명·임명 기간 연장 및 보안허가(Security Clearance)에 관하여 Form FD-9로 총괄국장에게 신청해야 하며 NGO국 사전 승인 man-month 범위 내로 엄격 제한됨. (2) 보안허가 발급 시 반드시 내무부(Ministry of Home Affairs)의 심의·의견을 거쳐야 함.",
+            "sources": [
+              "https://seoul.mofa.gov.bd/pages/service-box-items/n-visa-ngo-employees-8c6edf-695266f7c4774958d7b6ef20",
+              "https://dip.gov.bd/pages/static-pages/6922df3d933eb65569e20c97"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "N",
+            "visaSub": "연장",
+            "targetKo": "Work Permit 신청 대기 중인 자",
+            "targetOrig": "Employee of Registered NGO",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "1단계 서류 일체",
+              "Work Permit 신청서",
+              "기관 납세증명서"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 2주",
+            "cost": "BDT 6,572",
+            "notes": "워크퍼밋 승인에 시일이 소요되므로 1차 N 만료 최소 2주 전에 연장 신청을 진행해야 합니다.",
+            "sources": [
+              "https://dip.gov.bd/pages/static-pages/6922df3d933eb65569e20c97"
+            ]
+          },
+          {
+            "stage": 3,
+            "visaName": "N",
+            "visaSub": "장기",
+            "targetKo": "Work Permit + 내무부 Security Clearance 취득자",
+            "targetOrig": "Employee of Registered NGO",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "최대 1년",
+            "docs": [
+              "1·2단계 서류 일체",
+              "Work Permit",
+              "Security Clearance"
+            ],
+            "estDuration": "최대 14주",
+            "actDuration": "최대 22주",
+            "cost": "BDT 6,572",
+            "notes": "사업 승인 기간이 단원 활동기간을 포함해야 하며, 사업 승인 기간에 맞춰 비자가 발급됩니다. Security Clearance(국가정보보안국 신원조회)가 주요 지연 구간입니다.",
+            "sources": [
+              "https://dip.gov.bd/pages/static-pages/6922df3d933eb65569e20c97"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vietnam",
+    "no": 5,
+    "country": "베트남",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "ld1",
+        "shortName": "LD1",
+        "fullSub": "노동허가 면제 기반",
+        "finalVisa": "LD1",
+        "finalVisaSub": "NGO봉사단 활동 기간",
+        "flowSteps": [
+          "NN3 (단기 입국)",
+          "노동허가 면제확인서",
+          "LD1 (장기거주 전환)"
+        ],
+        "entryMethod": "PACCOM 경유 NN3 입국 후 노동허가 면제확인서 거쳐 LD1 전환",
+        "durationSummary": "1단계 최대 3주 / 2단계 최대 2주 / 3단계 최대 8주",
+        "costSummary": "$171 ~ $250 (+대행료 별도)",
+        "overviewNote": "무급 자원봉사자 자격으로 노동허가 면제확인서를 받은 뒤 LD1 장기비자로 전환합니다. 면제확인서 발급 주체가 사업지 소재 성(省)마다 다르므로 반드시 관할 성(省) 내무국을 사전 확인해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "NN3",
+            "visaSub": "",
+            "targetKo": "해외 비영리조직, 대표사무소 등과 업무 목적으로 접촉하러 오는 사람",
+            "targetOrig": "Cấp cho người vào làm việc với tổ chức phi chính phủ nước ngoài tại Việt Nam — To be granted to people who come to work with foreign non-governmental organizations, representative offices or branches of foreign traders, representative offices of other foreign economic, cultural, professional organizations in Vietnam.",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "범죄경력회보서(공증)",
+              "봉사단 협약서",
+              "KOICA 파견확인서",
+              "파견결정서"
+            ],
+            "estDuration": "최대 3주",
+            "actDuration": "최대 3주",
+            "cost": "$25 ~ $95",
+            "notes": "PACCOM(인민원조조정위원회) 경유 후 출입국관리국에서 발급합니다. (근거: 베트남 외국인 입출국·거주법 제7조 13항)",
+            "sources": [
+              "https://vanban.chinhphu.vn/?classid=2629&docid=217302&pageid=27160"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "노동허가 면제확인서",
+            "visaSub": "Work Permit Exemption",
+            "targetKo": "무급 자원봉사로 근무하는 외국인",
+            "targetOrig": "Tình nguyện viên làm việc tại Việt Nam theo hình thức tự nguyện và không hưởng lương.",
+            "volunteerAllowed": "O",
+            "stayType": "체류기능 없음",
+            "validity": "NGO봉사단 활동 기간",
+            "docs": [
+              "졸업·학위증명서",
+              "건강검진결과서",
+              "범죄경력회보서",
+              "노동허가면제 신청서",
+              "기관 임명장(공증·영사확인)",
+              "고용·파견계약서",
+              "KOICA 확인서"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 2주",
+            "cost": "무료 (+대행료 별도)",
+            "notes": "일부 사업지는 번역·영사확인 전문 대행사를 활용합니다. (근거: 시행규칙 219/2025/NĐ-CP 1장 4조·2장 7조)",
+            "sources": [
+              "https://vanban.chinhphu.vn/?pageid=27160&docid=217302"
+            ]
+          },
+          {
+            "stage": 3,
+            "visaName": "LD1",
+            "visaSub": "",
+            "targetKo": "노동허가 면제 승인서를 소지하고 베트남에서 근무하는 외국인",
+            "targetOrig": "Cấp cho người nước ngoài làm việc tại Việt Nam có xác nhận không thuộc diện cấp giấy phép lao động. — To be granted to foreigners who come to work in Vietnam with work permit exemption certificates, unless otherwise provided for by international treaties to which Vietnam is a signatory.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "NGO봉사단 활동 기간",
+            "docs": [
+              "여권사본",
+              "비자사본",
+              "노동허가 면제확인서",
+              "활동허가증",
+              "거주신고서(NA17)"
+            ],
+            "estDuration": "최대 8주",
+            "actDuration": "최대 8주",
+            "cost": "$146 ~ $155",
+            "notes": "노동허가면제확인서 발급 주체가 사업지 소재 성(省)마다 다르므로 신청 시 관할 성(省) 내무국을 반드시 확인해야 합니다. (근거: 외국인 입출국·거주법 제7조 16항)",
+            "sources": [
+              "https://vanban.chinhphu.vn/?pageid=27160&docid=217302"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "indonesia",
+    "no": 6,
+    "country": "인도네시아",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "c22b",
+        "shortName": "C22B",
+        "fullSub": "인턴십·연수",
+        "finalVisa": "C22B",
+        "finalVisaSub": "180일",
+        "flowSteps": [
+          "C22B (현지기관 e-Visa 대리신청 단일 발급)"
+        ],
+        "entryMethod": "출국 전 현지기관 e-Visa 포털 대리신청 후 사전 발급",
+        "durationSummary": "예상·실제 최대 1주",
+        "costSummary": "IDR 4,000,000",
+        "overviewNote": "개인 단독 신청이 불가하며 반드시 현지기관이 인도네시아 e-Visa 포털에서 대리 신청해야 합니다. 출국 전 최소 1주 이상의 여유기간을 두고 신청해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "C22B",
+            "visaSub": "",
+            "targetKo": "기업·사무실·직장에서 인턴십 등을 통한 역량개발 목적의 학생·졸업생·연수생",
+            "targetOrig": "Intern at companies or institutions",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "180일",
+            "docs": [
+              "여권사본",
+              "여권사진",
+              "은행잔고내역",
+              "인도네시아 체류지주소",
+              "인턴십계약서",
+              "현지기관 보증서"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1주",
+            "cost": "IDR 4,000,000",
+            "notes": "개인 단독 신청은 불가하며, 반드시 현지기관이 e-Visa 포털에서 대리 신청해야 합니다. 발급까지 1주 여유기간 확보를 권장합니다.",
+            "sources": [
+              "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C22B"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cambodia",
+    "no": 7,
+    "country": "캄보디아",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "type-c",
+        "shortName": "Type C",
+        "fullSub": "단기 → 1년 연장",
+        "finalVisa": "Type C",
+        "finalVisaSub": "Courtesy Visa · 1년 연장",
+        "flowSteps": [
+          "Type C (단기 3개월 · 대사관 또는 현지 외교부)",
+          "Type C (연장 1년 · 장기거주)"
+        ],
+        "entryMethod": "주한 캄보디아대사관 또는 현지 외교부(MOFAIC) 사전 발급",
+        "durationSummary": "1단계 최대 4주 / 2단계 최대 8주",
+        "costSummary": "무료",
+        "overviewNote": "캄보디아 정부와 유효한 MoU를 체결한 등록기관 초청 시 무료 발급되며, 워크퍼밋 없이 비자 자체로 근로·봉사 활동이 가능합니다. 봉사자는 세금 신고 의무가 없습니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "Type C",
+            "visaSub": "단기",
+            "targetKo": "캄보디아 정부와 유효한 MoU를 체결한 등록기관의 초청을 받았거나, 캄보디아 내 고용·봉사 제안을 수락한 외국인",
+            "targetOrig": "As a courtesy, to non-immigrant foreigners and their family members, as determined by the Ministry of Foreign Affairs and International Cooperation",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "여권원본",
+              "여권사진",
+              "이력서(영문)",
+              "발급신청서",
+              "발급요청공문",
+              "근로·봉사계약서",
+              "직원명단",
+              "MoU 사본",
+              "(사업지별 추가) 세무등록증·최근 3개월 납부영수증"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 4주",
+            "cost": "무료",
+            "notes": "주한 캄보디아대사관 또는 현지 외교부(MOFAIC)에서 발급합니다. 워크퍼밋 없이 비자 자체로 근로·봉사 활동이 가능합니다.",
+            "sources": [
+              "https://www.evisa.gov.kh/information/visa_type/4"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Type C",
+            "visaSub": "연장",
+            "targetKo": "캄보디아 정부와 유효한 MoU를 체결한 등록기관의 초청을 받았거나, 캄보디아 내 고용·봉사 제안을 수락한 외국인",
+            "targetOrig": "Those who have accepted an employment/volunteering work offer in Cambodia / Those who have received an invitation from a registered organization who has a valid MoU with the Cambodian government",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권원본",
+              "외교부 발급 ID카드(발급 지연 시 신청확인서 대체 가능)",
+              "발급신청서",
+              "연장요청공문",
+              "MoU 사본",
+              "(사업지별 추가) 세무등록증·납부영수증"
+            ],
+            "estDuration": "최대 8주",
+            "actDuration": "최대 8주",
+            "cost": "무료",
+            "notes": "봉사자는 세금 신고 의무가 없습니다. 1년 연장 시 외국인등록증(ID Card)이 필요하나, 발급 지연 시 '신청확인서'로 대체 제출할 수 있습니다.",
+            "sources": [
+              "https://www.embassyofcambodiadc.org/courtesy_visa_type-c.html"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "philippines",
+    "no": 8,
+    "country": "필리핀",
+    "region": "아시아",
+    "routes": [
+      {
+        "id": "9g",
+        "shortName": "9G",
+        "fullSub": "Pre-arranged Employment / Non-Commercial",
+        "finalVisa": "9G",
+        "finalVisaSub": "Pre-arranged Employment / Non-Commercial · 1년",
+        "flowSteps": [
+          "무비자 입국 (30일)",
+          "9A (체류 연장 · 1~2개월 단위 반복)",
+          "9G (장기거주 전환)"
+        ],
+        "entryMethod": "무비자 입국(30일) → 9A 연장 유지 → 9G 장기 전환",
+        "durationSummary": "2단계 최대 1주 / 3단계 예상·실제 최대 20주",
+        "costSummary": "PHP 29,160 ~ 76,788 (+9A 추가연장·대행료·급행비 별도)",
+        "overviewNote": "9G 최종 발급 전까지 9A 체류 연장을 통해 체류해야 합니다. 특히 9G 심사 진행 중 해외로 출국(일시 귀국 포함)하면 접수 건이 자동 무효화되어 Revalidation(재유효화) 절차를 다시 밟아야 하므로 각별히 주의해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "무비자",
+            "visaSub": "Visa Waiver",
+            "targetKo": "비자면제협정국 국민",
+            "targetOrig": "Nationals of the countries listed below who are traveling to the Philippines for business or tourism purposes",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "30일",
+            "docs": [
+              "여권",
+              "왕복항공권"
+            ],
+            "estDuration": "-",
+            "actDuration": "-",
+            "cost": "무료",
+            "notes": "",
+            "sources": [
+              "https://immigration.gov.ph/visas/visa-waiver/"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "9A",
+            "visaSub": "체류 연장",
+            "targetKo": "비자면제협정국 국민(30일) 중 59일 초과 장기체류 예정자",
+            "targetOrig": "A foreign national whose stay will exceed fifty-nine (59) days should secure extensions of stay with the Bureau of Immigration",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "1~2개월 단위 반복 연장",
+            "docs": [
+              "여권",
+              "왕복항공권",
+              "(재연장 시) 이전 비자사본·ACR I-Card",
+              "9A 신청서"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1주",
+            "cost": "PHP 2,160 ~ 15,250 (회차·사업지별 상이)",
+            "notes": "9G 최종 발급 전까지 9A 연장을 통해 합법 체류를 유지합니다.",
+            "sources": [
+              "https://immigration.gov.ph/visas/visa-waiver/"
+            ]
+          },
+          {
+            "stage": 3,
+            "visaName": "9G",
+            "visaSub": "Pre-arranged Employment / Non-Commercial",
+            "targetKo": "비영리단체(NGO)·종교단체 등이 후원하는 비영리활동 종사 외국인",
+            "targetOrig": "Foreign nationals engaged in missionary, social or rehabilitation, etc",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권",
+              "관광비자 최종연장 영수증",
+              "발급신청서",
+              "단원파송증·고용증빙",
+              "KOICA·본부 증명서",
+              "현지법인서류(SEC등록증·GIS)",
+              "외국인고용허가(AEP)",
+              "이민국(BI) 신원조회"
+            ],
+            "estDuration": "최대 20주",
+            "actDuration": "최대 20주",
+            "cost": "PHP 27,000 ~ 61,538 (+대행료·급행비 별도)",
+            "notes": "심사 진행 중 해외 출국(일시 귀국 등) 시 접수 건이 자동 무효화되어 Revalidation(재유효화) 절차를 다시 밟아야 합니다. 실제 소요기간은 대행사·사업지별로 편차가 크며 전반적으로 긴 편입니다.",
+            "sources": [
+              "https://immigration.gov.ph/pre-4-arranged-employment-visa-9g/"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rwanda",
+    "no": 9,
+    "country": "르완다",
+    "region": "아프리카",
+    "routes": [
+      {
+        "id": "p1",
+        "shortName": "P1",
+        "fullSub": "대졸자 표준",
+        "finalVisa": "P1",
+        "finalVisaSub": "Volunteer Permit · NGO봉사단 활동 기간",
+        "flowSteps": [
+          "V1 (도착비자 입국)",
+          "P1 (장기거주 전환)"
+        ],
+        "entryMethod": "도착비자(V1) 입국 후 현지 전환",
+        "durationSummary": "1단계 당일 / 2단계 예상 최대 4주 (실제 최대 5주)",
+        "costSummary": "$50 + RWF 50,000",
+        "overviewNote": "대학 졸업증 소지자에 한해 발급 가능한 표준 경로입니다. KOICA 르완다사무소가 서류 취합·비용처리·발급을 일괄 대행하는 사례가 있으나, 대행 및 지원 여부는 사무소 정책에 따라 변경될 수 있습니다. 비대졸자는 U2 경로 등 별도 비자를 기관 자체적으로 발급해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "V1",
+            "visaSub": "",
+            "targetKo": "관광·방문 등 단기 목적으로 입국하는 모든 외국인",
+            "targetOrig": "A foreigner who visits Rwanda for holiday, sightseeing, social or recreational or other short-term reasons other than work purposes.",
+            "volunteerAllowed": "X",
+            "stayType": "단기/입국용",
+            "validity": "1개월",
+            "docs": [
+              "여권(유효기간 6개월 이상)",
+              "여권사진"
+            ],
+            "estDuration": "당일",
+            "actDuration": "당일",
+            "cost": "$50",
+            "notes": "",
+            "sources": [
+              "https://196.192.79.234/index.php/types-of-visa/business-visa"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "P1",
+            "visaSub": "",
+            "targetKo": "르완다 정부 또는 국제기구와 협약을 맺은 단체에서 자원봉사 활동을 하는 외국인 (대학 졸업증 보유 필수)",
+            "targetOrig": "Permit issued a foreigner who undertakes voluntary work with an organization operating in Rwanda through an agreement with the Government of Rwanda or an international organization.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "NGO봉사단 활동 기간",
+            "docs": [
+              "여권사진",
+              "이력서",
+              "졸업·학위증명서",
+              "범죄경력회보서",
+              "파견계약서",
+              "르완다 외교부 추천서",
+              "외교공한"
+            ],
+            "estDuration": "최대 4주",
+            "actDuration": "최대 5주",
+            "cost": "RWF 50,000",
+            "notes": "대졸자에 한해 KOICA 르완다사무소가 서류 취합·비용처리·발급을 일괄 대행할 수 있습니다(단, 사무소 정책에 따라 변경될 수 있음). 대졸자가 아닌 경우 기관 자체적으로 U2 등 적합한 타 비자를 발급해야 합니다.",
+            "sources": [
+              "https://www.migration.gov.rw/our-services/permit/other-permits"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "shortName": "U2",
+        "fullSub": "비대졸·연수 경로",
+        "finalVisa": "U2",
+        "finalVisaSub": "Training / Research Permit · 1년",
+        "flowSteps": [
+          "V1 (도착비자 입국)",
+          "U2 (장기거주 전환)"
+        ],
+        "entryMethod": "도착비자(V1) 입국 후 현지 전환",
+        "durationSummary": "1단계 당일 / 2단계 예상 최대 4주 (실제 최대 3주)",
+        "costSummary": "$50 + RWF 50,000",
+        "overviewNote": "대학 졸업증이 없는 경우에도 발급 가능한 장기 체류 경로입니다. 연수기관/초청 주체 및 소속기관의 공식 추천서와 본부 파견증명서가 필요합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "V1",
+            "visaSub": "",
+            "targetKo": "관광·방문 등 단기 목적으로 입국하는 모든 외국인",
+            "targetOrig": "A foreigner who visits Rwanda for holiday, sightseeing, social or recreational or other short-term reasons other than work purposes.",
+            "volunteerAllowed": "X",
+            "stayType": "단기/입국용",
+            "validity": "1개월",
+            "docs": [
+              "여권(유효기간 6개월 이상)",
+              "여권사진"
+            ],
+            "estDuration": "당일",
+            "actDuration": "당일",
+            "cost": "$50",
+            "notes": "",
+            "sources": [
+              "https://196.192.79.234/index.php/types-of-visa/business-visa"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "U2",
+            "visaSub": "",
+            "targetKo": "전문 역량 강화·직업 연수·학술 연구 등을 목적으로 체류하는 연수생 (대학 졸업증 미소지자도 발급 가능)",
+            "targetOrig": "A foreigner who undertakes training or academic research with the aim of enhancing his/her professional skills",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "이력서",
+              "졸업증명서(또는 미소지 사유 소명서)",
+              "자격증사본",
+              "범죄경력회보서",
+              "본부 파견증명서",
+              "소속기관 추천서",
+              "연수기관·초청 주체 공식 추천서"
+            ],
+            "estDuration": "최대 4주",
+            "actDuration": "최대 3주",
+            "cost": "RWF 50,000",
+            "notes": "",
+            "sources": [
+              "https://www.migration.gov.rw/our-services/permit/study-research"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "malawi",
+    "no": 10,
+    "country": "말라위",
+    "region": "아프리카",
+    "routes": [
+      {
+        "id": "tep",
+        "shortName": "TEP",
+        "fullSub": "Temporary Employment Permit",
+        "finalVisa": "TEP",
+        "finalVisaSub": "Temporary Employment Permit · 6개월(+6개월 연장)",
+        "flowSteps": [
+          "Tourist Visa (입국)",
+          "TEP (Temporary Employment Permit · 기관 대리신청)"
+        ],
+        "entryMethod": "Tourist Visa 입국 후 기관 대리신청으로 TEP 전환",
+        "durationSummary": "1단계 최대 1주 / 2단계 예상 최대 4주 (실제 최대 36주)",
+        "costSummary": "$300 ~ $550",
+        "overviewNote": "최초 TEP 발급에 실제 최대 36주까지 소요될 수 있어 매우 충분한 사전 준비가 필요합니다. 6개월 유효하며 1회(6개월) 연장이 가능합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "Tourist Visa",
+            "visaSub": "",
+            "targetKo": "방문·거주·사업 목적 입국자 (3개월, 단수)",
+            "targetOrig": "Persons intending to enter Malawi for visits or residence or business",
+            "volunteerAllowed": "X",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "여권사본",
+              "왕복항공권",
+              "숙박정보",
+              "현지연락처",
+              "지부 초청레터(Invitation Letter)"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1주",
+            "cost": "$50",
+            "notes": "",
+            "sources": [
+              "https://www.immigration.gov.mw/visa/types-of-malawi-visa/"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "TEP",
+            "visaSub": "Temporary Employment Permit",
+            "targetKo": "말라위 내 기관으로부터 고용 제안을 받은 외국인 (기관 대리신청)",
+            "targetOrig": "A qualified foreigners who was to engage in to temporary employment for the period of max 6 months. One should apply this permit while staying outside",
+            "volunteerAllowed": "O",
+            "stayType": "단기~장기",
+            "validity": "6개월 (+6개월 1회 연장 가능)",
+            "docs": [
+              "여권사본",
+              "졸업·학위증명서(영문)",
+              "건강검진결과서(영문)",
+              "범죄경력회보서(영문)",
+              "발급신청서",
+              "본부 파견레터",
+              "지부·NGO 등록증"
+            ],
+            "estDuration": "최대 4주",
+            "actDuration": "최대 36주",
+            "cost": "$250 ~ $500",
+            "notes": "1회 연장(6개월) 가능합니다. 최초 발급에 상당한 시간이 소요되므로 출국 전부터 서류를 완비해 신속히 접수해야 합니다.",
+            "sources": [
+              "https://epermit.gov.mw/Home/Index"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kenya",
+    "no": 11,
+    "country": "케냐",
+    "region": "아프리카",
+    "routes": [
+      {
+        "id": "class-q",
+        "shortName": "Class Q Permit",
+        "fullSub": "NGO 전문인력 표준",
+        "finalVisa": "Class Q Permit",
+        "finalVisaSub": "1년",
+        "flowSteps": [
+          "eTA (Electronic Travel Authorization · 사전 입국허가)",
+          "Class Q Permit (장기거주 전환)"
+        ],
+        "entryMethod": "출국 전 eTA 온라인 신청 후 입국, 현지 전환",
+        "durationSummary": "1단계 최대 1주 / 2단계 예상 3주 (실제 최대 6주)",
+        "costSummary": "$30 + KES 120,050",
+        "overviewNote": "비영리 자선단체(NGO)에서 행정·의료·교육·IT 등 전문역할을 수행하는 파견인력의 표준 장기 비자입니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "eTA",
+            "visaSub": "Electronic Travel Authorization",
+            "targetKo": "케냐 입국 목적 외국인 방문자",
+            "targetOrig": "Foreign travelers / visitors to travel to Kenya",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "여권(유효기간 6개월 이상)",
+              "여권사진",
+              "왕복항공권",
+              "여행 일정표",
+              "숙소 예약 확인서(또는 초청장·초청인 신분증)"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1주",
+            "cost": "$30",
+            "notes": "",
+            "sources": [
+              "https://etakenya.go.ke/general-information",
+              "https://etakenya.go.ke/faqs"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Class Q Permit",
+            "visaSub": "",
+            "targetKo": "종교·비영리 자선단체(NGO)에서 행정·의료·교육·IT 등 전문역할을 수행하는 외국인 (설교·종교의식 주례자 제외)",
+            "targetOrig": "Professionals working for religious or charitable organizations — a person who is a member of prescribed professional and working for religious or charitable organizations and who is not involved in preaching or the conduct of religious worship and rituals and whose presence will be of benefit to Kenya.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권사본",
+              "여권사진",
+              "이력서",
+              "졸업·학위증명서 및 자격증",
+              "발급신청서(온라인 Form 25)",
+              "커버레터",
+              "고용·파견계약서",
+              "법인등록증",
+              "기관 납세증명서",
+              "현지인 인계자 서류"
+            ],
+            "estDuration": "3주",
+            "actDuration": "최대 6주",
+            "cost": "KES 120,050 (심사비 KES 20,050 + 발급비 KES 100,000)",
+            "notes": "",
+            "sources": [
+              "https://fns.immigration.go.ke/infopack/permits/classQ/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "internship",
+        "shortName": "Internship Pass",
+        "fullSub": "인턴십·연구",
+        "finalVisa": "Internship Pass",
+        "finalVisaSub": "1년 · 연장 불가",
+        "flowSteps": [
+          "eTA (Electronic Travel Authorization · 사전 입국허가)",
+          "Internship Pass (장기거주 전환)"
+        ],
+        "entryMethod": "출국 전 eTA 온라인 신청 후 입국, 현지 전환",
+        "durationSummary": "1단계 최대 1주 / 2단계 예상 최대 20주 (실제 최대 24주)",
+        "costSummary": "$130",
+        "overviewNote": "최대 1년 체류 가능하며 연장이 불가합니다. 연령이 높은 경우 승인 확률이 낮아 거절 사례가 있으며, 사전에 케냐 내 기관의 공식 인턴 수락(Acceptance)과 학력·전공 적합성 증명이 필요합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "eTA",
+            "visaSub": "Electronic Travel Authorization",
+            "targetKo": "케냐 입국 목적 외국인 방문자",
+            "targetOrig": "Foreign travelers / visitors to travel to Kenya",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "여권(유효기간 6개월 이상)",
+              "여권사진",
+              "왕복항공권",
+              "여행 일정표",
+              "숙소 예약 확인서(또는 초청장·초청인 신분증)"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1주",
+            "cost": "$30",
+            "notes": "",
+            "sources": [
+              "https://etakenya.go.ke/general-information",
+              "https://etakenya.go.ke/faqs"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Internship Pass",
+            "visaSub": "Kenya Internship Pass",
+            "targetKo": "케냐 내 기관에서 인턴십 또는 학술 연구를 수행할 목적으로 입국·체류하고자 하는 자 (현지 기관 승인 필수)",
+            "targetOrig": "person(s) seeking to enter and remain in Kenya for the purpose of undertaking Internship or an academic research within kenya. The applicant must be accepted as an intern or researcher in an institution within Kenya.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권사본",
+              "여권사진",
+              "이력서(영문)",
+              "학업 증빙서류(재학·졸업증명서 등)",
+              "범죄경력회보서",
+              "발급신청서",
+              "교육기관 공문",
+              "교육기관 확약서",
+              "기관 무급 인턴 증명 공문",
+              "인턴십 기관 사업자등록 서류(회사등록증 등)",
+              "기관 세금등록증(PIN Certificate)",
+              "기관 최근 납세증명서",
+              "기관장 신분증사본"
+            ],
+            "estDuration": "최대 20주",
+            "actDuration": "최대 24주",
+            "cost": "$100",
+            "notes": "연장 불가(해당 Pass 체류 최대 1년). 연령에 따라 거절되는 사례가 있습니다. 사전에 케냐 내 기관(기업·NGO·교육·연구기관)에서 공식 수락을 받아야 하며, 학력·전공과 인턴십 간 적합성을 증명해야 합니다.",
+            "sources": [
+              "https://fns.immigration.go.ke/infopack/passes/studentpass/"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tanzania",
+    "no": 12,
+    "country": "탄자니아",
+    "region": "아프리카",
+    "routes": [
+      {
+        "id": "wp-rp",
+        "shortName": "Work Permit · Residence Permit",
+        "fullSub": "Class C/D + Class B/C",
+        "finalVisa": "Work Permit + Residence Permit",
+        "finalVisaSub": "2년",
+        "flowSteps": [
+          "Business Visa (출국 전 사전 입국비자)",
+          "Work Permit (Class C 또는 Class D)",
+          "Residence Permit (Class B 또는 Class C)"
+        ],
+        "entryMethod": "출국 전 온라인 사전 비자(Business Visa) 발급 필수",
+        "durationSummary": "1단계 최대 4주 / 2단계 최대 12~20주 / 3단계 최대 12주",
+        "costSummary": "$1,350 ~ $3,350 (+지연 시 Interim Pass $600 별도)",
+        "overviewNote": "Work Permit은 체류 기능이 없으므로 반드시 3단계 Residence Permit까지 취득해야 합니다. Work Permit 승인과 동시에 Residence Permit이 자동 신청되며, 발급 지연 시 Interim Pass($600 / 3개월) 발급이 필요할 수 있습니다. 자원봉사자(Volunteer)로 신청 시 반려될 수 있어 Class B 신청 시 'NGO Worker' 자격 신청을 권장합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "Business Visa",
+            "visaSub": "",
+            "targetKo": "특수임무·단기전문직무 수행, 감사·타당성조사, 사업활동 등 목적의 방문자",
+            "targetOrig": "To conduct special assignments such as fixing/repairing machines or to run short term training, etc. To conduct short time professional assignment such as auditing, making feasibility studies, conducting professional jobs, establishing business contacts, making arrangements for investments during the start-up period of the company, etc.",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "3개월",
+            "docs": [
+              "여권(유효기간 6개월 이상)",
+              "여권사진",
+              "왕복항공권",
+              "이력서(또는 계약서)",
+              "현지 지부(협력기관) 등록증"
+            ],
+            "estDuration": "최대 3주",
+            "actDuration": "최대 4주",
+            "cost": "$250",
+            "notes": "출국 전 반드시 immigration.go.tz 사이트에서 사전 신청 및 결제를 완료해야 합니다. 참고로 단기 입국 대안으로 Ordinary Visa($50 / 최대 3주 / 여권사본·여권사진)를 활용하는 경우도 있으나, Ordinary Visa는 근로·사업활동이 불가하므로 원칙상 Business Visa 발급을 권장합니다.",
+            "sources": [
+              "https://visa.immigration.go.tz/guidelines"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Work Permit",
+            "visaSub": "Class C / Class D 선택",
+            "subGuide": "기관 등록 형태와 직무에 따라 해당하는 Class를 선택해 확인하세요.",
+            "subOptions": [
+              {
+                "id": "wp-c",
+                "tabLabel": "Class C · 일반 직무 ($550)",
+                "visaName": "Work Permit Class C",
+                "visaSub": "",
+                "targetKo": "지정 전문직종 외 기타 직종 자격을 보유한 외국인 (행정, 지역개발, 일반 교육, 프로젝트 관리, NGO 활동가 등)",
+                "targetOrig": "Non-citizen in possession of other professions",
+                "volunteerAllowed": "O",
+                "stayType": "체류 기능 없음 (3단계 Residence Permit 필수)",
+                "validity": "2년",
+                "docs": [
+                  "여권사본(유효기간 6개월 이상)",
+                  "비자사본(입국비자)",
+                  "여권사진(파란색 배경)",
+                  "이력서(영문·번역본)",
+                  "졸업·학위증명서 및 자격증(영문·번역본)",
+                  "범죄경력회보서",
+                  "건강검진결과서",
+                  "왕복항공권",
+                  "(연장·변경 시) 기존 워크퍼밋 원본",
+                  "발급신청서",
+                  "고용·파견계약서(영문·번역본)",
+                  "직무기술서",
+                  "파견사유서",
+                  "봉사단원 초청레터",
+                  "주무부처·관계기관 협조공문",
+                  "대리 신청 위임장 및 담당자 신분증사본",
+                  "현지 지부 설립등록증",
+                  "국내 본부 설립인증서",
+                  "정관",
+                  "사업·운영 허가증",
+                  "납세자번호(TIN)·VAT·납세완납증명서",
+                  "사회보장기금(NSSF)·근로자보상기금(WCF) 등록증명서",
+                  "유관 직능·부처 승인서(해당 시)"
+                ],
+                "estDuration": "최대 8주",
+                "actDuration": "최대 20주",
+                "cost": "$550",
+                "notes": "사업장 등록 형태 및 단원 활동 형태에 따라 Class B/C/D 중 적합한 유형으로 신청해야 합니다.",
+                "sources": [
+                  "https://epermit.kazi.go.tz/web/main/guidelines"
+                ]
+              },
+              {
+                "id": "wp-d",
+                "tabLabel": "Class D · 자선·NGO ($550~$1,050)",
+                "visaName": "Work Permit Class D",
+                "visaSub": "",
+                "targetKo": "탄자니아 등록 NGO·기관 소속 근로 목적 외국인 (전공·자격증과 현지 직무 간 연관성 필요)",
+                "targetOrig": "Non-citizens employed or engaged in approved religious or charitable activities",
+                "volunteerAllowed": "O",
+                "stayType": "체류 기능 없음 (3단계 Residence Permit 필수)",
+                "validity": "2년",
+                "docs": [
+                  "여권사본",
+                  "비자사본(여권 내 비자 스탬프란)",
+                  "여권사진",
+                  "이력서",
+                  "졸업·학위증명서 및 자격증 원본·영문 번역본(공증 필수)",
+                  "발급신청서(온라인)",
+                  "워크퍼밋 신청공문",
+                  "고용·파견계약서",
+                  "직무기술서",
+                  "자선단체 증명서(Certificate of Charitable) 및 법인등록서류",
+                  "NSSF(연금)·WCF(산재보험) 최근 6개월 납부증명서"
+                ],
+                "estDuration": "최대 8주",
+                "actDuration": "최대 12주",
+                "cost": "$550 ~ $1,050",
+                "notes": "단원의 전공학위 또는 자격증 내용이 현지 파견 업무와 연관성이 있어야 심사에 무리가 없습니다. 2주~1개월 내 심사 통과 또는 거절 사유가 공지되며, 거절 시 추가 서류를 제출해 재신청합니다. 공증·접수 절차에 현지 변호사 조력이 필요할 수 있습니다.",
+                "sources": [
+                  "https://epermit.kazi.go.tz/web/main/guidelines"
+                ]
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "visaName": "Residence Permit",
+            "visaSub": "Class B / Class C 선택",
+            "subGuide": "민간·기관 주재원(Class B) 또는 비영리·봉사자(Class C) 중 해당하는 유형을 선택하세요.",
+            "subOptions": [
+              {
+                "id": "rp-b",
+                "tabLabel": "Class B · 민간·주재원 ($2,050)",
+                "visaName": "Residence Permit Class B",
+                "visaSub": "",
+                "targetKo": "민간 기업 및 기관에 근무하는 외국인 주재원·근로자",
+                "targetOrig": "For expatriates working in company/ private institutions",
+                "volunteerAllowed": "O",
+                "stayType": "장기/거주용",
+                "validity": "2년",
+                "docs": [
+                  "여권사본(유효기간 6개월 이상)",
+                  "현행 체류자격 증빙",
+                  "여권사진",
+                  "이력서",
+                  "졸업·학위증명서 공증사본",
+                  "공식 번역본(영어·스와힐리어 외 서류)",
+                  "생체정보 등록",
+                  "발급신청서(온라인)",
+                  "신청공문",
+                  "노동청장 발행 취업허가서",
+                  "고용계약서",
+                  "직무기술서",
+                  "법인설립증명서·준수증명서·기관등록증",
+                  "사업허가증",
+                  "기관 조직도",
+                  "BRELA·ZBPRA 발행 현직 임원 및 주주 명부",
+                  "납세자등록증·납세완납증명서",
+                  "현장 실사 보고서(PVV, 필요 시)",
+                  "전문직 협회·위원회 등록증명서(필요 시)"
+                ],
+                "estDuration": "최대 8주",
+                "actDuration": "최대 12주",
+                "cost": "$2,050",
+                "notes": "Work Permit 승인과 동시에 자동 신청됩니다. 발급 지연 시 Interim Pass($600 / 3개월) 발급이 필요할 수 있습니다. 자원봉사자(Volunteer)로 신청 시 반려될 수 있으므로 'NGO Worker' 자격 신청을 권장합니다.",
+                "sources": [
+                  "https://www.immigration.go.tz/e-library"
+                ]
+              },
+              {
+                "id": "rp-c",
+                "tabLabel": "Class C · NGO·봉사자 ($550)",
+                "visaName": "Residence Permit Class C",
+                "visaSub": "",
+                "targetKo": "연구자, 은퇴자, 선교사, 자원봉사자 등 기타 체류 목적의 외국인",
+                "targetOrig": "For other class of foreigners such as researchers, retired persons, Missionaries, Volunteers etc.",
+                "volunteerAllowed": "O",
+                "stayType": "장기/거주용",
+                "validity": "2년",
+                "docs": [
+                  "여권사본(유효기간 6개월 이상)",
+                  "비자사본(여권 내 비자 스탬프란)",
+                  "여권사진",
+                  "전신사진(흰색·하늘색 배경)",
+                  "이력서(영문·번역본)",
+                  "졸업·학위증명서 원본 및 영문 번역본(현지 변호사 공증 필수)",
+                  "범죄경력회보서",
+                  "건강검진결과서",
+                  "왕복항공권 사본",
+                  "발급신청서",
+                  "신청공문",
+                  "봉사단원 초청레터",
+                  "고용·파견계약서(번역본 포함)",
+                  "직무기술서",
+                  "워크퍼밋 번호·승인서(또는 면제 공문)",
+                  "관계부처 협조레터",
+                  "자선단체 증명서(Certificate of Charitable) 및 법인등록서류",
+                  "현지 지부 설립인증서",
+                  "국내 본부 설립인증서",
+                  "관련 규제 당국 등록인증서(해당 시)"
+                ],
+                "estDuration": "최대 8주",
+                "actDuration": "최대 12주",
+                "cost": "$550",
+                "notes": "Work Permit 승인과 동시에 자동 신청됩니다. 발급 지연 시 Interim Pass($600 / 3개월) 발급이 필요할 수 있습니다. 비영리법인 단체증(Certificate of Charitable) 발급이 까다로운 편입니다.",
+                "sources": [
+                  "https://www.immigration.go.tz/e-library"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guatemala",
+    "no": 13,
+    "country": "과테말라",
+    "region": "중남미",
+    "routes": [
+      {
+        "id": "residencia",
+        "shortName": "Residencia Temporal",
+        "fullSub": "Trabajadores Migrantes",
+        "finalVisa": "Residencia Temporal",
+        "finalVisaSub": "para Trabajadores Migrantes · 1년",
+        "flowSteps": [
+          "무비자 입국 (Categoría A · 90일)",
+          "Prórroga de Visa Turista (90일 연장)",
+          "Residencia Temporal para Trabajadores Migrantes (1년)"
+        ],
+        "entryMethod": "무비자 입국(90일) → 90일 연장 → 현지 임시거주 신청",
+        "durationSummary": "2단계 최대 2주 / 3단계 예상 최대 8주 (실제 매우 장기 소요)",
+        "costSummary": "$50",
+        "overviewNote": "최종 발급에 매우 오랜 시간이 소요됩니다. 파견기관 현지 지부와 단원 간 계약서 제출이 필수이며, 원격활동 기간을 제외한 '현지 순수 체류 기간'을 계약기간으로 명시해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "무비자",
+            "visaSub": "Categoría A",
+            "targetKo": "비자면제협정 대상국(한국 포함) 국민",
+            "targetOrig": "Exento del requisito de visa(Categoría ‘A’) — Corea del Sur (República de): (A) EXENTO DE VISA",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "90일",
+            "docs": [
+              "여권(최대 90일 무비자 입국)"
+            ],
+            "estDuration": "-",
+            "actDuration": "-",
+            "cost": "무료",
+            "notes": "",
+            "sources": [
+              "https://www.minex.gob.gt/din/26-visas-para-extranjeros"
+            ]
+          },
+          {
+            "stage": 2,
+            "visaName": "Prórroga de Visa Turista",
+            "visaSub": "",
+            "targetKo": "정식 입국한 관광객·여행자 (90일 1회 연장 가능)",
+            "targetOrig": "las personas extranjeras (turistas o viajeros) que hayan ingresado al país de forma regular — pueden permanecer en Guatemala por un plazo no mayor a 90 días, prorrogable una vez",
+            "volunteerAllowed": "△",
+            "stayType": "단기/입국용",
+            "validity": "90일",
+            "docs": [
+              "여권원본",
+              "연장신청서",
+              "국제신용카드(또는 보증인서류)",
+              "수수료 영수증"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 2주",
+            "cost": "$25",
+            "notes": "",
+            "sources": [
+              "https://www.minex.gob.gt/din/26-visas-para-extranjeros"
+            ]
+          },
+          {
+            "stage": 3,
+            "visaName": "Residencia Temporal",
+            "visaSub": "para Trabajadores Migrantes",
+            "targetKo": "과테말라 내 유급활동을 하려는 외국인 (현지 고용주 보증인 필수)",
+            "targetOrig": "Las personas extranjeras que deseen obtener residencia temporal como trabajadores migrantes en Guatemala",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권원본 및 공증사본",
+              "기본·가족관계증명서",
+              "졸업·학위증명서(아포스티유)",
+              "범죄경력회보서",
+              "출입국기록증명서",
+              "임시거주신청서",
+              "근로계약서(현지 지부-단원 간)",
+              "보증인서류"
+            ],
+            "estDuration": "최대 8주",
+            "actDuration": "확인중(매우 장기 소요)",
+            "cost": "$25",
+            "notes": "파견기관 현지 지부와 단원 간 계약서 제출이 필수입니다. 비자 신청 시 원격활동 기간을 제외한 '현지 순수 체류 기간'을 계약기간으로 명시해야 합니다. 최종 발급까지 매우 오랜 시간이 소요됩니다.",
+            "sources": [
+              "https://extranjeria.igm.gob.gt/index.php/component/content/article/residencias-temporales?catid=8#trabajadores-migrantes"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dominican-republic",
+    "no": 14,
+    "country": "도미니카공화국",
+    "region": "중남미",
+    "routes": [
+      {
+        "id": "cm",
+        "shortName": "CM",
+        "fullSub": "1년",
+        "finalVisa": "CM",
+        "finalVisaSub": "1년",
+        "flowSteps": [
+          "CM (주한 대사관 인터뷰 단일 발급)"
+        ],
+        "entryMethod": "출국 전 주한 도미니카공화국 대사관 인터뷰 및 사전 발급",
+        "durationSummary": "예상·실제 최대 2주",
+        "costSummary": "무료",
+        "overviewNote": "양국 정부 기관 또는 국제기구 초청·계약 기반의 1년 장기 비자로 무료 발급됩니다. 주한 도미니카공화국 대사관 인터뷰가 필요하며, KOICA 비자노트 발급 등 지원 범위는 사무소·본부 정책에 따라 변경될 수 있습니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "CM",
+            "visaSub": "",
+            "targetKo": "일반여권 소지자 중 양국 정부 기관 또는 국제기구로부터 초청·계약을 받아 일정기간 체류하는 경우",
+            "targetOrig": "-",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "여권사본",
+              "여권사진",
+              "주민등록증사본",
+              "주민등록등본(영문)",
+              "발급신청서",
+              "비자노트(KOICA 발급)"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 2주",
+            "cost": "무료",
+            "notes": "주한 도미니카공화국 대사관 인터뷰가 필수입니다. KOICA 비자노트 발급 등 지원 절차는 정책에 따라 변경될 수 있습니다.",
+            "sources": [
+              "https://www.embadomkr.gob.do"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peru",
+    "no": 15,
+    "country": "페루",
+    "region": "중남미",
+    "routes": [
+      {
+        "id": "cooperante",
+        "shortName": "Visa Cooperante",
+        "fullSub": "NGO봉사단 활동 기간",
+        "finalVisa": "Visa Cooperante",
+        "finalVisaSub": "NGO봉사단 활동 기간",
+        "flowSteps": [
+          "Visa Cooperante (대사관·APCI 조율 단일 발급)"
+        ],
+        "entryMethod": "단일 절차 발급 (대사관·APCI 조율)",
+        "durationSummary": "예상 최대 4주 (실제 최대 6주)",
+        "costSummary": "128,000원",
+        "overviewNote": "정부·비정부기구를 통한 사회복지·지원활동 수행 외국인 대상 단일 비자입니다. KOICA 페루사무소가 대사관 및 페루 국제협력청(APCI)과 조율해 일괄 대행할 수 있으나, 사무소 정책에 따라 변경될 수 있습니다. 현지 연휴를 고려해 여유 있게 신청해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "Visa Cooperante",
+            "visaSub": "",
+            "targetKo": "정부·비정부기구를 통해 사회복지·지원활동을 수행하려는 외국인",
+            "targetOrig": "Si eres un extranjero que deseas realizar actividades de apoyo social en nuestro país, ya sea a través de organizaciones gubernamentales y no gubernamentales.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "NGO봉사단 활동 기간",
+            "docs": [
+              "여권사본",
+              "여권사진",
+              "이력서",
+              "발급신청서",
+              "활동계획서"
+            ],
+            "estDuration": "최대 4주",
+            "actDuration": "최대 6주",
+            "cost": "128,000원",
+            "notes": "KOICA 페루사무소가 대사관·페루 국제협력청(APCI)과 조율해 일괄 대행할 수 있습니다(단, 사무소 정책에 따라 변경될 수 있음). 현지 연휴 일정을 고려해 사전 신청해야 합니다.",
+            "sources": [
+              "https://www.consulado.pe/es/roma/tramite/Paginas/visacooperante.aspx"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kyrgyzstan",
+    "no": 16,
+    "country": "키르기스스탄",
+    "region": "CIS",
+    "routes": [
+      {
+        "id": "w-visa",
+        "shortName": "W-Working Visa",
+        "fullSub": "5단계 표준",
+        "finalVisa": "W-Working Visa",
+        "finalVisaSub": "장기 · 1년",
+        "flowSteps": [
+          "무비자 관광입국 (60일)",
+          "Work Permit (단기 60일)",
+          "W-Working Visa (단기 60일 · 24시간 내 거주등록)",
+          "Work Permit (장기 1년)",
+          "W-Working Visa (장기 1년 · 24시간 내 거주등록)"
+        ],
+        "entryMethod": "무비자 입국(60일) 후 5단계 순차 전환",
+        "durationSummary": "2단계 최대 15일 / 3단계 최대 3주 / 4단계 최대 2주 / 5단계 최대 3주",
+        "costSummary": "KGS 57,917.41",
+        "overviewNote": "최근 법령 개정으로 외국인 고용쿼터 사전 확보 및 세금·사회보장기금 납부를 포함한 5단계 절차가 표준으로 적용됩니다. 특히 단기·장기 W-Working Visa 발급 후 24시간 이내에 거주등록을 반드시 완료해야 합니다.",
+        "steps": [
+          {
+            "stage": 1,
+            "visaName": "무비자 관광입국",
+            "visaSub": "",
+            "targetKo": "무비자 대상국 국민",
+            "targetOrig": "-",
+            "volunteerAllowed": "X",
+            "stayType": "단기/입국용",
+            "validity": "60일",
+            "docs": [
+              "여권",
+              "왕복항공권"
+            ],
+            "estDuration": "-",
+            "actDuration": "-",
+            "cost": "무료",
+            "notes": "",
+            "sources": []
+          },
+          {
+            "stage": 2,
+            "visaName": "Work Permit",
+            "visaSub": "단기",
+            "targetKo": "키르기스스탄에서 노동을 하고자 하는 만 18세 이상 외국인 (고용쿼터 확보 기관 소속)",
+            "targetOrig": "Для пребывания на территории Кыргызской Республики с целью осуществления трудовой деятельности иностранный гражданин или лицо без гражданства оформляет Единое разрешение в рамках установленных квот на привлечение и использование иностранной рабочей силы в Кыргызской Республике.",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "60일",
+            "docs": [
+              "외국인 고용쿼터(Quota) 사전확보 증빙",
+              "파견기관 정식등록 서류",
+              "세금·사회보장기금(Social Fund) 납부 증빙"
+            ],
+            "estDuration": "최대 7~15일",
+            "actDuration": "최대 15일",
+            "cost": "KGS 32,505.51",
+            "notes": "외국인 고용 쿼터 사전 확보, 현지 고용주 및 파견기관 정식 등록, 세금 및 사회보장기금 납부가 선행되어야 합니다.",
+            "sources": [
+              "https://cbd.minjust.gov.kg/230045488/edition/52377/ru"
+            ]
+          },
+          {
+            "stage": 3,
+            "visaName": "W-Working Visa",
+            "visaSub": "단기",
+            "targetKo": "Work Permit 소지 만 18세 이상 거주자",
+            "targetOrig": "for journalists, correspondents and employees of charitable foundations, subject to the petition of the relevant state authority",
+            "volunteerAllowed": "O",
+            "stayType": "단기/입국용",
+            "validity": "60일",
+            "docs": [
+              "여권사본",
+              "건강검진결과서(에이즈검사 포함)",
+              "번역·공증서류",
+              "워크퍼밋"
+            ],
+            "estDuration": "최대 3주",
+            "actDuration": "최대 3주",
+            "cost": "-",
+            "notes": "비자 발급 후 24시간 이내 거주등록 필수입니다.",
+            "sources": [
+              "https://www.evisa.e-gov.kg/get_information.php?lng=en"
+            ]
+          },
+          {
+            "stage": 4,
+            "visaName": "Work Permit",
+            "visaSub": "장기",
+            "targetKo": "키르기스스탄에서 노동을 하고자 하는 만 18세 이상 외국인 (고용쿼터 확보 기관 소속)",
+            "targetOrig": "Для пребывания на территории Кыргызской Республики с целью осуществления трудовой деятельности иностранный гражданин или лицо без гражданства оформляет Единое разрешение в рамках установленных квот на привлечение и использование иностранной рабочей силы в Кыргызской Республике.",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "2단계와 동일 요건 (고용쿼터·파견기관 정식등록·세금 및 사회보장기금 납부)"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 2주",
+            "cost": "KGS 25,411.90",
+            "notes": "",
+            "sources": [
+              "https://cbd.minjust.gov.kg/230045488/edition/52377/ru"
+            ]
+          },
+          {
+            "stage": 5,
+            "visaName": "W-Working Visa",
+            "visaSub": "장기",
+            "targetKo": "Work Permit 소지 만 18세 이상 거주자 (장기 전환)",
+            "targetOrig": "for journalists, correspondents and employees of charitable foundations, subject to the petition of the relevant state authority",
+            "volunteerAllowed": "O",
+            "stayType": "장기/거주용",
+            "validity": "1년",
+            "docs": [
+              "3단계와 동일 요건 (여권사본·에이즈검사 포함 건강검진결과서·번역공증서류·워크퍼밋)"
+            ],
+            "estDuration": "최대 2주",
+            "actDuration": "최대 3주",
+            "cost": "-",
+            "notes": "비자 발급 후 24시간 이내 거주등록 필수입니다. 최근 법령 개정으로 위 5단계 절차가 표준으로 적용되는 추세입니다.",
+            "sources": [
+              "https://www.evisa.e-gov.kg/get_information.php?lng=en"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+];
+    const CIRCLED_NUMS = ['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧'];
+    const REGIONS = [
+      { id: 'all', label: '전체 (16)' },
+      { id: '아시아', label: '아시아 (8)' },
+      { id: '아프리카', label: '아프리카 (4)' },
+      { id: '중남미', label: '중남미 (3)' },
+      { id: 'CIS', label: 'CIS (1)' }
+    ];
+
+    const state = {
+      layoutMode: 'mobile',
+      mobileScreen: 'list',
+      pcView: 'detail',
+      principlesOpen: true,
+      region: 'all',
+      search: '',
+      selectedCountryId: 'timor-leste',
+      selectedRouteByCountry: {},
+      selectedSubByStep: {},
+      expandedKo: {},
+      expandedLegal: {},
+      toastTimer: null
+    };
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      if (state.toastTimer) clearTimeout(state.toastTimer);
+      state.toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 2000);
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+      } else {
+        fallbackCopy(text, msg);
+      }
+    }
+
+    function fallbackCopy(text, msg) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(msg);
+      } catch (e) {
+        showToast('복사에 실패했습니다.');
+      }
+    }
+
+    function updateUrlHash(countryId) {
+      try {
+        if (countryId) {
+          history.replaceState(null, '', '#' + countryId);
+        }
+      } catch (e) {}
+    }
+
+    function getFilteredCountries() {
+      const q = state.search.trim().toLowerCase();
+      return VISA_DATA.filter(c => {
+        if (state.region !== 'all' && c.region !== state.region) return false;
+        if (!q) return true;
+        const blob = [
+          c.country,
+          c.region,
+          ...c.routes.flatMap(r => [
+            r.shortName,
+            r.fullSub,
+            r.finalVisa,
+            r.overviewNote,
+            ...(r.flowSteps || []),
+            ...r.steps.flatMap(s => {
+              const items = s.subOptions ? s.subOptions : [s];
+              return items.flatMap(it => [it.visaName, it.visaSub, it.targetKo, it.targetOrig, it.notes, ...(it.docs || [])]);
+            })
+          ])
+        ].join(' ').toLowerCase();
+        return blob.includes(q);
+      });
+    }
+
+    function getVolunteerBadge(val) {
+      if (val === 'O') return '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">봉사 허용 (O)</span>';
+      if (val === '△') return '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">조건부·단기 (△)</span>';
+      return '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600 border border-slate-200">봉사 불가 (X)</span>';
+    }
+
+    function renderRegionBars() {
+      const html = REGIONS.map(r => {
+        const active = r.id === state.region;
+        return `
+          <button type="button" data-region="${r.id}" class="region-chip px-3 py-1.5 rounded-full text-xs font-semibold transition-colors ${active ? 'bg-[#008DC9] text-white' : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50'}">
+            ${r.label}
+          </button>
+        `;
+      }).join('');
+      document.getElementById('mobileRegionBar').innerHTML = html;
+      document.getElementById('pcRegionBar').innerHTML = html;
+    }
+
+    function renderCountryList(filtered) {
+      const listEl = document.getElementById('countryList');
+      document.getElementById('filteredCount').textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '<div class="p-8 text-center text-xs text-slate-500">검색 조건에 맞는 국가가 없습니다.</div>';
+        return;
+      }
+
+      if (!filtered.some(c => c.id === state.selectedCountryId)) {
+        state.selectedCountryId = filtered[0].id;
+      }
+
+      const isPc = state.layoutMode === 'pc';
+      let lastRegion = null;
+
+      listEl.innerHTML = filtered.map(c => {
+        const isSelected = isPc && c.id === state.selectedCountryId;
+        const showGroupHeader = state.region === 'all' && c.region !== lastRegion;
+        lastRegion = c.region;
+
+        const groupHeaderHtml = showGroupHeader ? `
+          <div class="px-4 py-1.5 bg-slate-100/90 text-[11px] font-extrabold text-slate-500 tracking-wide">
+            ${escapeHtml(c.region)}
+          </div>
+        ` : '';
+
+        const routePillsHtml = c.routes.map(r => `
+          <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold border ${isSelected ? 'bg-[#008DC9]/30 text-[#BFE9FA] border-[#008DC9]/50' : 'bg-[#EBF7FC] text-[#0072A3] border-[#BFE4F5]'}">
+            ${escapeHtml(r.shortName)}
+          </span>
+        `).join('');
+
+        return `
+          ${groupHeaderHtml}
+          <button type="button" data-select-country="${c.id}" class="w-full text-left px-4 py-3.5 transition-colors flex items-center justify-between gap-3 ${isSelected ? 'bg-slate-900 text-white' : 'bg-white hover:bg-slate-50 text-slate-900'}">
+            <div class="min-w-0 space-y-1.5">
+              <div class="flex items-center gap-2">
+                <span class="font-extrabold text-sm">${escapeHtml(c.country)}</span>
+                <span class="text-[11px] ${isSelected ? 'text-slate-300' : 'text-slate-400'}">${c.region}</span>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                ${routePillsHtml}
+              </div>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 ${isSelected ? 'text-[#5BC4F0]' : 'text-slate-400'}"></i>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderCountryDetail(filtered) {
+      const container = document.getElementById('countryDetailSection');
+      const country = filtered.find(c => c.id === state.selectedCountryId) || filtered[0];
+
+      if (!country) {
+        container.innerHTML = '<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-xs text-slate-500">표시할 국가 정보가 없습니다.</div>';
+        return;
+      }
+
+      const activeRouteId = state.selectedRouteByCountry[country.id] || country.routes[0].id;
+      const route = country.routes.find(r => r.id === activeRouteId) || country.routes[0];
+      const maxStage = Math.max(...route.steps.map(s => s.stage));
+      const isPc = state.layoutMode === 'pc';
+
+      const routeTabsHtml = country.routes.length > 1 ? `
+        <div class="flex flex-wrap gap-1.5 mt-3.5 pt-3.5 border-t border-slate-100 no-print">
+          ${country.routes.map(r => {
+            const active = r.id === route.id;
+            return `
+              <button type="button" data-select-route="${r.id}" data-country="${country.id}"
+                class="px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${active ? 'bg-[#008DC9] text-white border-[#008DC9]' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'}">
+                <span>${escapeHtml(r.shortName)}</span>
+                ${r.fullSub ? `<span class="text-[10px] font-normal ml-1 ${active ? 'text-[#D6F0FA]' : 'text-slate-400'}">(${escapeHtml(r.fullSub)})</span>` : ''}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      ` : '';
+
+      const flowListHtml = (route.flowSteps || []).map((st, idx) => `
+        <li class="flex items-start gap-2 text-xs text-[#C7ECFA] leading-snug">
+          <span class="font-bold text-[#F5B335] shrink-0">${CIRCLED_NUMS[idx] || (idx + 1) + '.'}</span>
+          <span>${escapeHtml(st)}</span>
+        </li>
+      `).join('');
+
+      const stepsHtml = route.steps.map((rawStep, idx) => {
+        const baseStepKey = `${country.id}__${route.id}__${idx}`;
+        const hasSubOptions = Array.isArray(rawStep.subOptions) && rawStep.subOptions.length > 0;
+        const activeSubId = hasSubOptions ? (state.selectedSubByStep[baseStepKey] || rawStep.subOptions[0].id) : null;
+        const step = hasSubOptions
+          ? (rawStep.subOptions.find(o => o.id === activeSubId) || rawStep.subOptions[0])
+          : rawStep;
+
+        const stepKey = hasSubOptions ? `${baseStepKey}__${step.id}` : baseStepKey;
+        const hasOrig = step.targetOrig && step.targetOrig !== '-';
+        const koOpen = !!state.expandedKo[stepKey];
+        const legalOpen = !!state.expandedLegal[stepKey];
+        const docs = step.docs || [];
+
+        const durationMerged = (step.estDuration === '-' && step.actDuration === '-')
+          ? '-'
+          : (step.estDuration === step.actDuration)
+            ? `예상·실제 ${step.actDuration}`
+            : `예상 ${step.estDuration} / 실제 ${step.actDuration}`;
+
+        const subTabsHtml = hasSubOptions ? `
+          <div class="px-4 pt-3 pb-1 bg-white border-b border-slate-100">
+            <p class="text-[11px] text-slate-500 mb-2">${escapeHtml(rawStep.subGuide || '')}</p>
+            <div class="flex flex-wrap gap-1.5 pb-2">
+              ${rawStep.subOptions.map(opt => {
+                const active = opt.id === step.id;
+                return `
+                  <button type="button" data-select-sub="${opt.id}" data-step-base="${baseStepKey}"
+                    class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold border transition-all ${active ? 'bg-[#008DC9] text-white border-[#008DC9]' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'}">
+                    ${escapeHtml(opt.tabLabel)}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        ` : '';
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <!-- Step Header -->
+            <div class="px-4 py-3 bg-slate-50/90 border-b border-slate-200/80 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[11px] font-extrabold shrink-0">
+                  ${rawStep.stage}단계
+                </span>
+                <h3 class="text-sm font-extrabold text-slate-900 leading-snug">
+                  ${escapeHtml(step.visaName)}
+                  ${step.visaSub ? `<span class="text-[11px] font-normal text-slate-500 ml-1">(${escapeHtml(step.visaSub)})</span>` : ''}
+                </h3>
+              </div>
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${getVolunteerBadge(step.volunteerAllowed)}
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-white text-slate-600 border border-slate-200">
+                  ${escapeHtml(step.stayType)}
+                </span>
+              </div>
+            </div>
+
+            ${subTabsHtml}
+
+            <!-- Step Body -->
+            <div class="p-4 space-y-3.5">
+              <!-- Merged 3-cell Metrics -->
+              <div class="grid grid-cols-1 ${isPc ? 'sm:grid-cols-3' : ''} gap-2 text-xs">
+                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex ${isPc ? 'flex-col' : 'items-center justify-between gap-2'}">
+                  <span class="text-[11px] font-semibold text-slate-400 shrink-0">유효기간</span>
+                  <span class="font-bold text-slate-800 ${isPc ? 'mt-0.5' : 'text-right'}">${escapeHtml(step.validity)}</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex ${isPc ? 'flex-col' : 'items-center justify-between gap-2'}">
+                  <span class="text-[11px] font-semibold text-slate-400 shrink-0">소요기간 (예상/실제)</span>
+                  <span class="font-bold text-slate-900 ${isPc ? 'mt-0.5' : 'text-right'}">${escapeHtml(durationMerged)}</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex ${isPc ? 'flex-col' : 'items-center justify-between gap-2'}">
+                  <span class="text-[11px] font-semibold text-slate-400 shrink-0">비용</span>
+                  <span class="font-bold text-slate-800 ${isPc ? 'mt-0.5' : 'text-right'}">${escapeHtml(step.cost)}</span>
+                </div>
+              </div>
+
+              <!-- Target (Original First + Korean Translation Toggle + ※ Note) -->
+              <div class="text-xs leading-relaxed">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-[11px] font-bold text-slate-500">발급 대상</span>
+                  ${hasOrig ? `
+                    <button type="button" data-toggle-ko="${stepKey}" class="text-[11px] font-bold text-[#008DC9] hover:text-[#0072A3] inline-flex items-center gap-1 no-print">
+                      <i data-lucide="languages" class="w-3.5 h-3.5"></i>
+                      ${koOpen ? '국문 번역 닫기' : '국문 번역 보기'}
+                    </button>
+                  ` : ''}
+                </div>
+
+                ${hasOrig ? `
+                  <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 text-xs text-slate-800 leading-relaxed">
+                    ${escapeHtml(step.targetOrig)}
+                  </div>
+                  ${koOpen ? `
+                    <div class="mt-2 p-3 rounded-xl bg-[#EBF7FC] border border-[#BFE4F5] text-xs text-slate-800 leading-relaxed">
+                      <span class="block text-[10px] font-bold text-[#0072A3] mb-0.5">국문 번역 (참고용)</span>
+                      ${escapeHtml(step.targetKo)}
+                    </div>
+                  ` : ''}
+                  <p class="mt-1.5 text-[11px] text-slate-400">※ 발급대상은 공식 원문 기준으로 확인하시기 바랍니다.</p>
+                ` : `
+                  <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 text-xs text-slate-800 leading-relaxed">
+                    ${escapeHtml(step.targetKo)}
+                  </div>
+                `}
+              </div>
+
+              <!-- Required Documents + Copy Button -->
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-[11px] font-bold text-slate-500 flex items-center gap-1.5">
+                    <i data-lucide="file-text" class="w-3.5 h-3.5 text-slate-400"></i>
+                    필요 서류 (${docs.length}종)
+                  </span>
+                  <button type="button" data-copy-docs="${stepKey}" data-country-name="${escapeHtml(country.country)}" data-visa-label="${escapeHtml(step.visaName)}" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 hover:bg-[#EBF7FC] text-[11px] font-semibold text-slate-600 hover:text-[#0072A3] transition-colors no-print">
+                    <i data-lucide="copy" class="w-3 h-3"></i>
+                    <span>서류 복사</span>
+                  </button>
+                </div>
+                <ul class="grid grid-cols-1 ${isPc ? 'sm:grid-cols-2' : ''} gap-x-4 gap-y-1.5 text-xs text-slate-700 bg-slate-50/70 rounded-xl border border-slate-100 p-3">
+                  ${docs.map(doc => `
+                    <li class="flex items-start gap-2 leading-snug">
+                      <span class="text-[#008DC9] mt-0.5 shrink-0">•</span>
+                      <span>${escapeHtml(doc)}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+
+              <!-- Notes -->
+              ${step.notes ? `
+                <div class="p-3 rounded-xl bg-amber-50/75 border border-[#F5B335]/50 text-xs text-amber-950 leading-relaxed">
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span class="font-bold text-amber-900 flex items-center gap-1">
+                      <i data-lucide="info" class="w-3.5 h-3.5 text-[#D99616]"></i>
+                      비고 · 특이사항
+                    </span>
+                    ${step.legalRef ? `
+                      <button type="button" data-toggle-legal="${stepKey}" class="text-[11px] font-bold text-amber-800 underline no-print">
+                        ${legalOpen ? '관련 법령 닫기' : '관련 법령 보기'}
+                      </button>
+                    ` : ''}
+                  </div>
+                  <p>${escapeHtml(step.notes)}</p>
+                  ${legalOpen && step.legalRef ? `
+                    <div class="mt-2 pt-2 border-t border-amber-200 text-[11px] text-amber-900/90 leading-relaxed">
+                      ${escapeHtml(step.legalRef)}
+                    </div>
+                  ` : ''}
+                </div>
+              ` : ''}
+
+              <!-- Official Sources -->
+              ${step.sources && step.sources.length > 0 ? `
+                <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
+                  <span class="text-[11px] font-semibold text-slate-400">출처:</span>
+                  ${step.sources.map(url => `
+                    <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 hover:bg-[#EBF7FC] text-[11px] font-semibold text-slate-700 hover:text-[#0072A3] transition-colors max-w-full">
+                      <i data-lucide="external-link" class="w-3 h-3 shrink-0"></i>
+                      <span class="truncate max-w-[230px]">${escapeHtml(url.replace(/^https?:\/\//, ''))}</span>
+                    </a>
+                  `).join('')}
+                </div>
+              ` : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      container.innerHTML = `
+        <!-- Top Visa Overview Card -->
+        <section class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded-md bg-[#EBF7FC] text-[#0072A3] text-[11px] font-bold mb-1">${country.region}</span>
+              <h2 class="text-xl font-extrabold text-slate-900">${escapeHtml(country.country)}</h2>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0 no-print">
+              <button type="button" data-copy-link="${country.id}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-[#EBF7FC] text-[11px] font-bold text-slate-700 hover:text-[#0072A3] transition-colors" title="이 국가 바로가기 링크 복사">
+                <i data-lucide="link" class="w-3.5 h-3.5"></i>
+                <span>링크 복사</span>
+              </button>
+              <button type="button" data-print-page="1" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-[#EBF7FC] text-[11px] font-bold text-slate-700 hover:text-[#0072A3] transition-colors" title="A4 인쇄 또는 PDF 저장">
+                <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+                <span>인쇄/PDF</span>
+              </button>
+            </div>
+          </div>
+
+          ${routeTabsHtml}
+
+          <!-- Final Visa & Vertical Circled-Number Flow -->
+          <div class="mt-4 p-3.5 rounded-xl bg-slate-900 text-white">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-semibold text-slate-400">최종 목표 비자</span>
+              <span class="text-[11px] font-bold text-[#F5B335]">총 ${maxStage}단계</span>
+            </div>
+            <div class="text-base font-extrabold mt-0.5">
+              ${escapeHtml(route.finalVisa)}
+              ${route.finalVisaSub ? `<span class="text-xs font-normal text-slate-300 ml-1">(${escapeHtml(route.finalVisaSub)})</span>` : ''}
+            </div>
+            <div class="mt-2.5 pt-2.5 border-t border-white/10">
+              <div class="text-[10px] font-semibold text-slate-400 mb-1.5">발급 절차</div>
+              <ul class="space-y-1">
+                ${flowListHtml}
+              </ul>
+            </div>
+          </div>
+
+          <!-- Overview Summary Boxes -->
+          <div class="mt-3 grid grid-cols-1 ${isPc ? 'sm:grid-cols-3' : ''} gap-2 text-xs">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+              <span class="block text-[10px] font-semibold text-slate-400">입국 방식</span>
+              <span class="font-bold text-slate-800 mt-0.5 block leading-snug">${escapeHtml(route.entryMethod)}</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+              <span class="block text-[10px] font-semibold text-slate-400">소요기간 요약</span>
+              <span class="font-bold text-slate-800 mt-0.5 block leading-snug">${escapeHtml(route.durationSummary)}</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+              <span class="block text-[10px] font-semibold text-slate-400">총 실지출 비용</span>
+              <span class="font-bold text-slate-900 mt-0.5 block leading-snug">${escapeHtml(route.costSummary)}</span>
+            </div>
+          </div>
+
+          <div class="mt-3 p-3.5 rounded-xl bg-[#EBF7FC]/80 border border-[#BFE4F5] text-xs text-slate-700 leading-relaxed">
+            <span class="font-bold text-[#006B99] block mb-1">전반적 안내 및 핵심 유의사항</span>
+            ${escapeHtml(route.overviewNote)}
+          </div>
+        </section>
+
+        <!-- Step-by-step Section -->
+        <div class="space-y-3.5">
+          <h3 class="text-xs font-extrabold text-slate-500 px-1">단계별 상세 절차</h3>
+          ${stepsHtml}
+        </div>
+      `;
+    }
+
+    function renderPcTable(filtered) {
+      const tbody = document.getElementById('pcTableBody');
+      tbody.innerHTML = filtered.map(c => {
+        const mainRoute = c.routes[0];
+        const pills = c.routes.map(r => `
+          <span class="inline-block px-2 py-0.5 rounded-md bg-[#EBF7FC] text-[#0072A3] border border-[#BFE4F5] text-[11px] font-bold mr-1 mb-1">
+            ${escapeHtml(r.shortName)}
+          </span>
+        `).join('');
+        const flowText = (mainRoute.flowSteps || []).map((st, idx) => `${CIRCLED_NUMS[idx] || (idx+1)+'.'} ${st}`).join('<br/>');
+        return `
+          <tr data-jump-country="${c.id}" class="hover:bg-slate-50 cursor-pointer transition-colors">
+            <td class="py-3 px-4 font-extrabold text-slate-900 whitespace-nowrap">${escapeHtml(c.country)}</td>
+            <td class="py-3 px-4 whitespace-nowrap text-slate-500 font-medium">${c.region}</td>
+            <td class="py-3 px-4">${pills}</td>
+            <td class="py-3 px-4 text-slate-700 leading-relaxed">${flowText}</td>
+            <td class="py-3 px-4 font-semibold text-slate-800">${escapeHtml(mainRoute.costSummary)}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function findDocsByStepKey(stepKey) {
+      for (const c of VISA_DATA) {
+        for (const r of c.routes) {
+          for (let i = 0; i < r.steps.length; i++) {
+            const rawStep = r.steps[i];
+            const baseKey = `${c.id}__${r.id}__${i}`;
+            if (rawStep.subOptions) {
+              for (const opt of rawStep.subOptions) {
+                if (`${baseKey}__${opt.id}` === stepKey) return opt.docs || [];
+              }
+            } else if (baseKey === stepKey) {
+              return rawStep.docs || [];
+            }
+          }
+        }
+      }
+      return [];
+    }
+
+    function renderAll() {
+      const filtered = getFilteredCountries();
+      const shell = document.getElementById('appShell');
+      const toggleBtn = document.getElementById('layoutToggleBtn');
+      const pcSubBar = document.getElementById('pcSubBar');
+      const mobileFilterBar = document.getElementById('mobileFilterBar');
+      const mobileBackBar = document.getElementById('mobileBackBar');
+      const contentGrid = document.getElementById('contentGrid');
+      const listSection = document.getElementById('countryListSection');
+      const detailSection = document.getElementById('countryDetailSection');
+      const pcTableSection = document.getElementById('pcTableSection');
+
+      renderRegionBars();
+
+      if (state.layoutMode === 'pc') {
+        shell.className = 'w-full max-w-7xl mx-auto min-h-screen flex flex-col bg-[#F6F8FA] transition-all duration-200';
+        toggleBtn.innerHTML = '<i data-lucide="smartphone" class="w-3.5 h-3.5"></i><span>모바일 보기</span>';
+        pcSubBar.classList.remove('hidden');
+        mobileFilterBar.classList.add('hidden');
+        mobileBackBar.classList.add('hidden');
+
+        if (state.pcView === 'table') {
+          contentGrid.classList.add('hidden');
+          pcTableSection.classList.remove('hidden');
+          renderPcTable(filtered);
+        } else {
+          pcTableSection.classList.add('hidden');
+          contentGrid.classList.remove('hidden');
+          contentGrid.className = 'grid grid-cols-1 lg:grid-cols-12 gap-5 items-start';
+          listSection.className = 'lg:col-span-4 bg-white rounded-2xl border border-slate-200 overflow-hidden';
+          document.getElementById('countryList').className = 'divide-y divide-slate-100 max-h-[760px] overflow-y-auto soft-scroll';
+          detailSection.className = 'lg:col-span-8 space-y-4';
+          renderCountryList(filtered);
+          renderCountryDetail(filtered);
+        }
+      } else {
+        shell.className = 'w-full max-w-[460px] mx-auto min-h-screen flex flex-col bg-[#F6F8FA] shadow-sm transition-all duration-200';
+        toggleBtn.innerHTML = '<i data-lucide="monitor" class="w-3.5 h-3.5"></i><span>PC버전</span>';
+        pcSubBar.classList.add('hidden');
+        pcTableSection.classList.add('hidden');
+        contentGrid.classList.remove('hidden');
+        contentGrid.className = 'space-y-4';
+        document.getElementById('countryList').className = 'divide-y divide-slate-100';
+
+        if (state.mobileScreen === 'list') {
+          mobileFilterBar.classList.remove('hidden');
+          mobileBackBar.classList.add('hidden');
+          listSection.className = 'bg-white rounded-2xl border border-slate-200 overflow-hidden';
+          detailSection.className = 'hidden space-y-4';
+          renderCountryList(filtered);
+        } else {
+          mobileFilterBar.classList.add('hidden');
+          mobileBackBar.classList.remove('hidden');
+          listSection.className = 'hidden';
+          detailSection.className = 'space-y-4';
+          renderCountryDetail(filtered);
+        }
+      }
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Check URL hash on load (e.g. #tanzania)
+      const initialHash = (window.location.hash || '').replace(/^#/, '').trim();
+      if (initialHash && VISA_DATA.some(c => c.id === initialHash)) {
+        state.selectedCountryId = initialHash;
+        state.mobileScreen = 'detail';
+      }
+
+      renderAll();
+
+      // Principles collapse toggle
+      document.getElementById('togglePrinciplesBtn').addEventListener('click', () => {
+        state.principlesOpen = !state.principlesOpen;
+        const body = document.getElementById('principlesBody');
+        const chevron = document.getElementById('principlesChevron');
+        body.classList.toggle('hidden', !state.principlesOpen);
+        chevron.style.transform = state.principlesOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+      });
+
+      // Mobile <-> PC Layout Toggle
+      document.getElementById('layoutToggleBtn').addEventListener('click', () => {
+        state.layoutMode = state.layoutMode === 'mobile' ? 'pc' : 'mobile';
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Mobile back to list
+      document.getElementById('mobileBackBtn').addEventListener('click', () => {
+        state.mobileScreen = 'list';
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // PC sub-view toggle
+      document.querySelectorAll('.pc-view-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.pcView = btn.dataset.pcView;
+          document.querySelectorAll('.pc-view-btn').forEach(b => {
+            const active = b.dataset.pcView === state.pcView;
+            b.className = active
+              ? 'pc-view-btn px-2.5 py-1 text-xs font-semibold rounded-md bg-slate-900 text-white'
+              : 'pc-view-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600';
+          });
+          renderAll();
+        });
+      });
+
+      // Region filter clicks
+      ['mobileRegionBar', 'pcRegionBar'].forEach(barId => {
+        document.getElementById(barId).addEventListener('click', (e) => {
+          const chip = e.target.closest('.region-chip');
+          if (!chip) return;
+          state.region = chip.dataset.region;
+          renderAll();
+        });
+      });
+
+      // Synced Search Inputs
+      const mInput = document.getElementById('mobileSearchInput');
+      const pInput = document.getElementById('pcSearchInput');
+      const clearBtn = document.getElementById('clearMobileSearchBtn');
+
+      function updateSearch(val) {
+        state.search = val;
+        mInput.value = val;
+        pInput.value = val;
+        clearBtn.classList.toggle('hidden', !val);
+        renderAll();
+      }
+      mInput.addEventListener('input', () => updateSearch(mInput.value));
+      pInput.addEventListener('input', () => updateSearch(pInput.value));
+      clearBtn.addEventListener('click', () => updateSearch(''));
+
+      // Country selection
+      document.getElementById('countryList').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-select-country]');
+        if (!btn) return;
+        state.selectedCountryId = btn.dataset.selectCountry;
+        updateUrlHash(state.selectedCountryId);
+        if (state.layoutMode === 'mobile') {
+          state.mobileScreen = 'detail';
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        renderAll();
+      });
+
+      // Detail interactions
+      document.getElementById('countryDetailSection').addEventListener('click', (e) => {
+        const routeBtn = e.target.closest('button[data-select-route]');
+        if (routeBtn) {
+          state.selectedRouteByCountry[routeBtn.dataset.country] = routeBtn.dataset.selectRoute;
+          renderAll();
+          return;
+        }
+        const subBtn = e.target.closest('button[data-select-sub]');
+        if (subBtn) {
+          state.selectedSubByStep[subBtn.dataset.stepBase] = subBtn.dataset.selectSub;
+          renderAll();
+          return;
+        }
+        const koBtn = e.target.closest('button[data-toggle-ko]');
+        if (koBtn) {
+          const key = koBtn.dataset.toggleKo;
+          state.expandedKo[key] = !state.expandedKo[key];
+          renderAll();
+          return;
+        }
+        const legalBtn = e.target.closest('button[data-toggle-legal]');
+        if (legalBtn) {
+          const key = legalBtn.dataset.toggleLegal;
+          state.expandedLegal[key] = !state.expandedLegal[key];
+          renderAll();
+          return;
+        }
+        const copyDocsBtn = e.target.closest('button[data-copy-docs]');
+        if (copyDocsBtn) {
+          const docs = findDocsByStepKey(copyDocsBtn.dataset.copyDocs);
+          const title = `[${copyDocsBtn.dataset.countryName} - ${copyDocsBtn.dataset.visaLabel} 필요 서류]`;
+          const text = title + '\n' + docs.map(d => `- ${d}`).join('\n');
+          copyText(text, '필요 서류 목록이 복사되었습니다.');
+          return;
+        }
+        const copyLinkBtn = e.target.closest('button[data-copy-link]');
+        if (copyLinkBtn) {
+          const cid = copyLinkBtn.dataset.copyLink;
+          updateUrlHash(cid);
+          const baseUrl = window.location.href.split('#')[0];
+          copyText(`${baseUrl}#${cid}`, '이 국가 바로가기 링크가 복사되었습니다.');
+          return;
+        }
+        const printBtn = e.target.closest('button[data-print-page]');
+        if (printBtn) {
+          window.print();
+        }
+      });
+
+      // PC Table row jump
+      document.getElementById('pcTableBody').addEventListener('click', (e) => {
+        const row = e.target.closest('tr[data-jump-country]');
+        if (!row) return;
+        state.selectedCountryId = row.dataset.jumpCountry;
+        updateUrlHash(state.selectedCountryId);
+        state.pcView = 'detail';
+        document.querySelectorAll('.pc-view-btn').forEach(b => {
+          const active = b.dataset.pcView === 'detail';
+          b.className = active
+            ? 'pc-view-btn px-2.5 py-1 text-xs font-semibold rounded-md bg-slate-900 text-white'
+            : 'pc-view-btn px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600';
+        });
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
