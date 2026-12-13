@@ -85,12 +85,6 @@
           </div>
         </div>
 
-        <div class="flex items-center gap-1.5 shrink-0 no-print">
-          <button id="layoutToggleBtn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 text-[11px] font-bold rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors">
-            <i data-lucide="monitor" class="w-3.5 h-3.5"></i>
-            <span>PC버전</span>
-          </button>
-        </div>
       </div>
     </header>
 
@@ -173,7 +167,7 @@
         <!-- Country List Container -->
         <section id="countryListSection" class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
           <div class="px-4 py-2.5 border-b border-slate-100 flex items-center justify-between bg-slate-50/80">
-            <span class="text-xs font-bold text-slate-700">국가 목록 (<span id="filteredCount">16</span>)</span>
+            <span class="text-xs font-bold text-slate-700">국가 목록 (<span id="filteredCount">14</span>)</span>
             <span class="text-[11px] text-slate-400">대륙별 가나다순</span>
           </div>
           <div id="countryList" class="divide-y divide-slate-100">
@@ -191,7 +185,7 @@
       <section id="pcTableSection" class="hidden bg-white rounded-2xl border border-slate-200 overflow-hidden">
         <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/80">
           <div>
-            <h2 class="text-sm font-bold text-slate-900">16개국 비자 절차 한눈에 비교</h2>
+            <h2 class="text-sm font-bold text-slate-900">14개국 비자 절차 한눈에 비교</h2>
             <p class="text-xs text-slate-500 mt-0.5">행을 클릭하면 해당 국가 상세 페이지로 이동합니다.</p>
           </div>
           <span class="text-xs font-semibold text-slate-500">2026년 8월 조사 기준</span>
@@ -333,25 +327,26 @@
       {
         "id": "e-b2",
         "shortName": "E-B2",
-        "fullSub": "NGO 전문가·직원",
+        "fullSub": "INGO 정식 등록 · MoU 기반",
         "finalVisa": "E-B2",
         "finalVisaSub": "Multiple Visa · 1년 복수",
         "flowSteps": [
-          "E-B2 Entry Visa (입국)",
-          "Working Permit (노동허가)",
-          "Stay Permit (체류허가)",
-          "E-B2 Multiple Visa (1년 복수 전환)"
+          "[입국 전] 외교부(MOFA)·주무부처 초청 사전 승인",
+          "[입국 전] E-B2 단수 입국비자 (Entry Visa · 외교부/재외공관)",
+          "[입국 후] 워크퍼밋 카드 (Work Permit · 노동사회복지부)",
+          "[입국 후] 스테이퍼밋 (Stay Permit · 공안부 이민국)",
+          "[입국 후] E-B2 복수비자 (Multiple Visa · 1년 복수)"
         ],
-        "entryMethod": "고용쿼터 확보 기관 스폰서 E-B2 Entry 입국 후 4단계 전환",
+        "entryMethod": "입국 전 외교부(MOFA)·주무부처 초청 승인 및 단수 Entry Visa 발급 → 입국 후 3단계 전환",
         "durationSummary": "1~3단계 각 최대 2주 / 4단계 예상 최대 2개월 (실제 최대 1주)",
         "costSummary": "$40 + LAK 6,450,000 안팎",
-        "overviewNote": "외국인 고용쿼터를 확보한 기관 초청으로 입국한 뒤, 노동허가(Working Permit)와 체류허가(Stay Permit)를 취합해 외교부에서 최종 1년 복수비자로 전환합니다.",
+        "overviewNote": "현지 지부가 외교부(MOFA) 운영허가·MoU를 보유한 정식 INGO로 등록된 경우에 해당합니다(노동부 쿼터 대신 외교부·주무부처 초청 승인 진행). 단원 출국 전까지 사전 승인(현장 혼칭 '사전 워크퍼밋 승인') 및 단수 입국비자 발급을 완료해야 하며, 소요 기간이 꽤 길어 조기 준비가 필수입니다. ※ 현지 지부가 일반 법인·사회적기업이거나 MOFA INGO 미등록 기관이라면 LA-B2 트랙(노동부 외국인력 쿼터 필수 확보)으로 진행해야 합니다.",
         "steps": [
           {
             "stage": 1,
             "visaName": "E-B2 Entry Visa",
             "visaSub": "",
-            "targetKo": "외국인 고용쿼터를 확보한 기관의 스폰서 초청 외국인",
+            "targetKo": "외교부(MOFA) 운영허가·MoU를 보유한 정식 등록 INGO 초청 외국인",
             "targetOrig": "Experts and staff of Non-Government Organizations (NGOs) who are approved to perform their duties in the Lao PDR.",
             "volunteerAllowed": "△",
             "stayType": "단기/입국용",
@@ -365,7 +360,7 @@
             "estDuration": "최대 2주",
             "actDuration": "최대 2주",
             "cost": "$40 + LAK 1,300,000 안팎",
-            "notes": "",
+            "notes": "[입국 전 필수] 단원이 한국에서 출국하기 전에 현지 지부가 외교부(MOFA) 및 주무부처 초청 사전 승인을 먼저 완료해야 단수 Entry Visa 발급이 가능합니다. 소요 기간이 꽤 길어 출국 전 조기 준비가 필수입니다.",
             "sources": [
               "https://immigration.gov.la/en/visas"
             ]
@@ -389,7 +384,7 @@
             "estDuration": "최대 2주",
             "actDuration": "최대 2주",
             "cost": "LAK 2,350,000 안팎",
-            "notes": "",
+            "notes": "입국 전 사전 승인 절차를 선행한 뒤, 입국 후 입국비자·여권 확인을 거쳐 노동사회복지부(MLSW)에서 실물 워크퍼밋 카드를 수령합니다. 사전 절차 포함 소요 기간이 길므로 빠른 준비가 필요합니다.",
             "sources": []
           },
           {
@@ -411,7 +406,7 @@
             "estDuration": "최대 2주",
             "actDuration": "최대 2주",
             "cost": "LAK 1,400,000 안팎",
-            "notes": "",
+            "notes": "공안부 이민국(MOPS)에서 워크퍼밋 및 입국비자 기반으로 체류증(Stay Permit)을 발급합니다.",
             "sources": [
               "http://www.bned.moic.gov.la/en/formalities/467"
             ]
@@ -435,7 +430,7 @@
             "estDuration": "최대 2개월",
             "actDuration": "최대 1주",
             "cost": "LAK 1,400,000 안팎",
-            "notes": "노동허가와 체류허가를 취합해 외교부에서 최종 1년 복수비자로 전환합니다.",
+            "notes": "워크퍼밋과 스테이퍼밋 완료 후 외교부(MOFA)·이민국에서 최종 1년 복수 출입국 사증으로 전환합니다.",
             "sources": [
               "https://immigration.gov.la/en/visas"
             ]
@@ -445,19 +440,20 @@
       {
         "id": "la-b2",
         "shortName": "LA-B2",
-        "fullSub": "근로 목적",
+        "fullSub": "근로 목적 · 노동부 쿼터 필수",
         "finalVisa": "LA-B2",
         "finalVisaSub": "Multiple Visa · 1년 복수",
         "flowSteps": [
-          "LA-B2 Entry Visa (입국)",
-          "Working Permit (노동허가)",
-          "Stay Permit (체류허가)",
-          "LA-B2 Multiple Visa (1년 복수 전환)"
+          "[입국 전] 외국인력 쿼터·도입 승인 (노동사회복지부 사전허가 · 필수)",
+          "[입국 전] LA-B2 단수 입국비자 (Entry Visa · 외교부/재외공관)",
+          "[입국 후] 워크퍼밋 카드 (Work Permit · 노동사회복지부)",
+          "[입국 후] 스테이퍼밋 (Stay Permit · 공안부 이민국)",
+          "[입국 후] LA-B2 복수비자 (Multiple Visa · 1년 복수)"
         ],
-        "entryMethod": "현지 기관 고용쿼터 기반 LA-B2 Entry 입국 후 4단계 전환",
+        "entryMethod": "입국 전 노동부(MLSW) 외국인력 쿼터·도입 승인 필수 → LA-B2 단수 Entry 입국 → 입국 후 3단계 전환",
         "durationSummary": "1단계 2주 / 2단계 1주 / 3단계 2주 / 4단계 1주",
         "costSummary": "$40 + LAK 6,450,000",
-        "overviewNote": "현지 기관의 외국인 고용 쿼터 확보가 필수이며, 노동허가(Working Permit)와 체류허가(Stay Permit) 취득 후 최종 1년 복수비자로 전환합니다.",
+        "overviewNote": "현지 지부가 일반 법인·사회적기업 형태이거나 MOFA INGO 정식 등록이 없는 경우에 해당합니다. 기관 내 노동사회복지부(MLSW) 외국인력 쿼터(현지인 고용 비율 연동)가 반드시 확보되어 있어야만 진행 가능하며, 단원 출국 전까지 노동부 사전 승인(현장 혼칭 '사전 워크퍼밋 승인')을 완료해야 단수 입국비자를 발급받을 수 있습니다. 사전 승인부터 실물 워크퍼밋 발급까지 기간이 꽤 소요되므로 출국 전 조기 준비가 필수입니다.",
         "steps": [
           {
             "stage": 1,
@@ -477,7 +473,7 @@
             "estDuration": "2주",
             "actDuration": "2주",
             "cost": "$40 + LAK 1,300,000",
-            "notes": "현지 기관의 외국인 고용 쿼터 확보가 필수입니다.",
+            "notes": "[입국 전 필수] LA-B2는 현지 기관의 외국인력 쿼터(현지인 고용 비율 연동) 확보가 최우선 필수 조건입니다. 단원 출국 전까지 노동사회복지부(MLSW) 사전 승인(쿼터·도입 허가)을 먼저 완료해야 단수 Entry Visa 발급이 가능하며, 소요 기간이 길어 조기 준비가 필수입니다.",
             "sources": [
               "https://immigration.gov.la/en/visas"
             ]
@@ -503,7 +499,7 @@
             "estDuration": "1주",
             "actDuration": "1주",
             "cost": "LAK 2,350,000",
-            "notes": "근거: 라오스 노동법(Labour Law No. 43/NA) 제100조 및 외국인 노동자 관리 정부령.",
+            "notes": "입국 전 노동부 사전 승인(쿼터·도입 허가)을 선행한 뒤, 입국 후 입국비자·여권 확인을 거쳐 노동사회복지부(MLSW)에서 실물 워크퍼밋 카드를 수령합니다. (근거: 라오스 노동법 Labour Law No. 43/NA 제100조 및 외국인 노동자 관리 정부령)",
             "sources": []
           },
           {
@@ -528,7 +524,7 @@
             "estDuration": "2주",
             "actDuration": "2주",
             "cost": "LAK 1,400,000",
-            "notes": "근거: 라오스 출입국 및 외국인 관리법(Law No. 59/NA).",
+            "notes": "공안부 이민국(MOPS)에서 워크퍼밋 및 입국비자 기반으로 체류증(Stay Permit)을 발급합니다. (근거: 라오스 출입국 및 외국인 관리법 Law No. 59/NA)",
             "sources": [
               "http://www.bned.moic.gov.la/en/formalities/467"
             ]
@@ -552,7 +548,7 @@
             "estDuration": "1주",
             "actDuration": "1주",
             "cost": "LAK 1,400,000",
-            "notes": "",
+            "notes": "워크퍼밋과 스테이퍼밋 완료 후 외교부(MOFA)·이민국에서 최종 1년 복수 출입국 사증을 취득합니다.",
             "sources": [
               "https://immigration.gov.la/en/visas"
             ]
@@ -575,12 +571,12 @@
         "finalVisaSub": "Residence Card 포함 · 당해년도 12/31",
         "flowSteps": [
           "C9 (입국비자)",
-          "Residence Card (장기 거주증 전환)"
+          "Residence Card (장기 거주증 전환 · 필수/매년 갱신)"
         ],
         "entryMethod": "노동청 사전승인 후 C9 입국, 현지 거주증 전환",
         "durationSummary": "1단계 최대 1.5주 / 2단계 최대 4.5주",
         "costSummary": "$95",
-        "overviewNote": "인도적 분야 종사 목적 외국인 대상 경로입니다. 유효기간은 당해년도 12월 31일까지이며, 입국 후 출입국관리청에서 거주 등록 및 거주증을 발급받으면 복수 출입국과 장기체류가 가능합니다.",
+        "overviewNote": "인도적 분야 종사 목적 외국인 대상 경로입니다. 몽골 C 계열 비자(C9 포함)는 복수 출입국 계획 여부와 무관하게 입국 후 거주증(Residence Card) 발급이 필수이며, 유효기간은 당해년도 12월 31일까지로 매년 갱신해야 합니다.",
         "steps": [
           {
             "stage": 1,
@@ -622,7 +618,7 @@
             "estDuration": "최대 4주",
             "actDuration": "최대 4.5주",
             "cost": "1단계 비용 포함",
-            "notes": "입국 후 출입국관리청에서 거주 등록 및 거주증을 발급받으면 복수 출입국 및 장기체류가 가능합니다.",
+            "notes": "복수 출입국 계획 여부와 무관하게 몽골 C 계열 비자는 입국 후 출입국관리청 거주 등록 및 거주증 발급이 필수이며, 매년 갱신해야 합니다.",
             "sources": [
               "https://immigration.gov.mn/en/residence-permit-copy-2/permit-c/c9/"
             ]
@@ -776,14 +772,14 @@
         "finalVisa": "N",
         "finalVisaSub": "장기 · 최대 1년",
         "flowSteps": [
-          "N (단기 입국)",
-          "N (연장 · 워크퍼밋 대기)",
-          "N (장기 · 워크퍼밋 + 보안허가 취득)"
+          "N (단기 입국 · 3개월)",
+          "Work Permit (NGO국 노동허가 · Form FD-9)",
+          "N (장기 · 최대 1년 · 보안허가 취득)"
         ],
         "entryMethod": "출국 전 주한 방글라데시대사관 N(단기) 발급 후 입국",
-        "durationSummary": "1단계 최대 1주 / 2단계 최대 2주 / 3단계 예상 최대 14주 (실제 최대 22주)",
-        "costSummary": "74,000원 + BDT 13,144",
-        "overviewNote": "등록 NGO 소속 근로자 대상이며 워크퍼밋과 내무부 Security Clearance(국가정보보안국 신원조회)가 필수입니다. Security Clearance가 핵심 병목 구간으로 실제 최대 22주까지 소요되며, 사업 승인 기간이 단원 활동기간을 포함해야 합니다.",
+        "durationSummary": "1단계 최대 1주 / 3단계 예상 최대 14주 (실제 최대 22주) · 워크퍼밋 별도 소요",
+        "costSummary": "74,000원 + BDT 6,572 (+지연 시 N 연장 BDT 6,572 별도)",
+        "overviewNote": "등록 NGO 소속 근로자 대상이며 N(단기) 입국 후 NGO국 Work Permit과 내무부 Security Clearance(국가정보보안국 신원조회)를 취득해야 N(장기)로 전환할 수 있습니다. Security Clearance가 핵심 병목 구간(실제 최대 22주)으로, 발급이 지연되어 단기 체류기간이 만료될 경우 하단의 'N(연장)' 임시 비자를 별도 신청해야 합니다.",
         "steps": [
           {
             "stage": 1,
@@ -819,22 +815,24 @@
           },
           {
             "stage": 2,
-            "visaName": "N",
-            "visaSub": "연장",
-            "targetKo": "Work Permit 신청 대기 중인 자",
-            "targetOrig": "Employee of Registered NGO",
+            "visaName": "Work Permit",
+            "visaSub": "NGO국 노동허가 · Form FD-9",
+            "targetKo": "등록 NGO의 승인된 프로젝트 내에 임명된 외국인 활동가·전문가 (NGO국 사전 승인 man-month 범위 내)",
+            "targetOrig": "Foreign experts, advisers, officials or employees appointed under an approved NGO project (Form FD-9 application to NGO Affairs Bureau)",
             "volunteerAllowed": "O",
-            "stayType": "단기/입국용",
-            "validity": "3개월",
+            "stayType": "체류기능 없음 (3단계 N 장기 필수)",
+            "validity": "사업 승인 기간 범위 내 (최대 1년)",
             "docs": [
-              "1단계 서류 일체",
-              "Work Permit 신청서",
+              "여권사본 및 N(단기) 비자 사본",
+              "Form FD-9 (NGO국 외국인 임명·노동허가 신청서)",
+              "고용·파견계약서 및 직무임명장",
+              "NGO 등록증 및 프로젝트 승인서",
               "기관 납세증명서"
             ],
-            "estDuration": "최대 1주",
-            "actDuration": "최대 2주",
-            "cost": "BDT 6,572",
-            "notes": "워크퍼밋 승인에 시일이 소요되므로 1차 N 만료 최소 2주 전에 연장 신청을 진행해야 합니다.",
+            "estDuration": "확인중",
+            "actDuration": "확인중",
+            "cost": "확인중",
+            "notes": "방글라데시 2016년 법률 제43호 제8조에 따라 NGO국(NGOAB)에 Form FD-9로 신청하며, 내무부 Security Clearance(신원조회)가 병행됩니다. 승인이 지연되어 1단계 N(단기, 3개월) 만료 전 발급이 어려운 경우 아래 'N(연장)' 임시 비자를 별도 신청해 합법 체류를 유지해야 합니다.",
             "sources": [
               "https://dip.gov.bd/pages/static-pages/6922df3d933eb65569e20c97"
             ]
@@ -849,7 +847,7 @@
             "stayType": "장기/거주용",
             "validity": "최대 1년",
             "docs": [
-              "1·2단계 서류 일체",
+              "1단계 서류 일체",
               "Work Permit",
               "Security Clearance"
             ],
@@ -857,6 +855,30 @@
             "actDuration": "최대 22주",
             "cost": "BDT 6,572",
             "notes": "사업 승인 기간이 단원 활동기간을 포함해야 하며, 사업 승인 기간에 맞춰 비자가 발급됩니다. Security Clearance(국가정보보안국 신원조회)가 주요 지연 구간입니다.",
+            "sources": [
+              "https://dip.gov.bd/pages/static-pages/6922df3d933eb65569e20c97"
+            ]
+          }
+        ],
+        "interimVisas": [
+          {
+            "visaName": "N (연장)",
+            "visaSub": "워크퍼밋·보안허가 대기 중 임시 연장",
+            "triggerDesc": "2단계 Work Permit 및 내무부 Security Clearance 발급이 지연되어 1단계 N(단기, 3개월) 체류기간이 만료되는 경우, 합법 체류 유지를 위해 중간에 별도 신청하는 임시 연장 비자입니다. (만료 최소 2주 전 신청 권장)",
+            "targetKo": "Work Permit 신청 대기 중인 자",
+            "targetOrig": "Employee of Registered NGO",
+            "volunteerAllowed": "O",
+            "stayType": "임시/지연 대응",
+            "validity": "3개월",
+            "docs": [
+              "1단계 서류 일체",
+              "Work Permit 신청서",
+              "기관 납세증명서"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 2주",
+            "cost": "BDT 6,572",
+            "notes": "워크퍼밋 승인에 시일이 소요되므로 1차 N 만료 최소 2주 전에 연장 신청을 진행해야 합니다.",
             "sources": [
               "https://dip.gov.bd/pages/static-pages/6922df3d933eb65569e20c97"
             ]
@@ -885,7 +907,7 @@
         "entryMethod": "PACCOM 경유 NN3 입국 후 노동허가 면제확인서 거쳐 LD1 전환",
         "durationSummary": "1단계 최대 3주 / 2단계 최대 2주 / 3단계 최대 8주",
         "costSummary": "$171 ~ $250 (+대행료 별도)",
-        "overviewNote": "무급 자원봉사자 자격으로 노동허가 면제확인서를 받은 뒤 LD1 장기비자로 전환합니다. 면제확인서 발급 주체가 사업지 소재 성(省)마다 다르므로 반드시 관할 성(省) 내무국을 사전 확인해야 합니다.",
+        "overviewNote": "최근 베트남 비자 발급 심사가 매우 까다로워졌으며, 사업지 관할 지방 성(省)의 정책과 담당자 해석에 따라 발급 난이도가 크게 달라집니다. 특히 단원 활동 연관 경력이 3년 미만인 경우 LD1 바로 발급이 어려워 중간 과정인 '노동허가 면제확인서(자원봉사자)' 취득이 필수이며, 연관 경력이 3년 이상인 경우에는 면제확인서가 불요해 비자 진행이 한층 수월해집니다. 또한 발급 과정에서 KCOC 1단계 비자 지원서류(KOICA HQ 증명서) 및 3단계 지원서류(재외공관 증명서)가 요구될 수 있으며, 비자가 사업장·사업 승인 기간에 맞춰 나오는 경우가 많으므로(단원 활동 전체 기간 미포함 시 비자 사유 계약해지 위험) 파견 전 반드시 관할 지방 성(省)을 통해 비자 발급 가능 여부·필요 서류·사업 승인 기간을 사전 파악해야 합니다.",
         "steps": [
           {
             "stage": 1,
@@ -914,27 +936,30 @@
             "stage": 2,
             "visaName": "노동허가 면제확인서",
             "visaSub": "Work Permit Exemption",
-            "targetKo": "무급 자원봉사로 근무하는 외국인",
-            "targetOrig": "Tình nguyện viên làm việc tại Việt Nam theo hình thức tự nguyện và không hưởng lương.",
+            "targetKo": "베트남이 당사국인 국제조약 이행을 위해 자발적·무급으로 활동하며, 주베트남 외국 재외공관 또는 국제기구의 확인을 받은 자원봉사자 (※ 단원 활동 연관 경력 3년 이상 시 면제확인서 불요 가능)",
+            "targetOrig": "Tình nguyện viên làm việc tại Việt Nam theo hình thức tự nguyện và không hưởng lương để thực hiện điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và có xác nhận của cơ quan đại diện ngoại giao nước ngoài hoặc tổ chức quốc tế tại Việt Nam. (Nghị định 219/2025/NĐ-CP, Điều 7 khoản 11)",
             "volunteerAllowed": "O",
             "stayType": "체류기능 없음",
             "validity": "NGO봉사단 활동 기간",
             "docs": [
-              "졸업·학위증명서",
+              "졸업·학위증명서 (영사확인·베트남어 번역공증)",
               "건강검진결과서",
-              "범죄경력회보서",
-              "노동허가면제 신청서",
-              "기관 임명장(공증·영사확인)",
+              "범죄경력회보서 (영사확인·베트남어 번역공증)",
+              "노동허가 면제확인 신청서",
+              "기관 임명장 (공증·영사확인)",
               "고용·파견계약서",
-              "KOICA 확인서"
+              "KCOC 1단계 비자 지원서류 (KOICA HQ 증명서, 필요 시)",
+              "KCOC 3단계 비자 지원서류 (주베트남 재외공관 확인·증명서, 필요 시)"
             ],
             "estDuration": "최대 2주",
             "actDuration": "최대 2주",
             "cost": "무료 (+대행료 별도)",
-            "notes": "일부 사업지는 번역·영사확인 전문 대행사를 활용합니다. (근거: 시행규칙 219/2025/NĐ-CP 1장 4조·2장 7조)",
+            "notes": "LD1 전환을 위한 중간 과정으로, 단원 활동 연관 경력이 3년 미만인 경우 필수입니다(연관 경력 3년 이상인 경우 면제확인서 불요로 절차 수월). 베트남 시행령 219/2025/NĐ-CP(2025.8.7 시행) 제7조 11항에 따라 '무급·자발적 활동' 및 '주베트남 외국 재외공관 또는 국제기구 확인'이 법정 요건이며, 해외 발급 서류는 영사확인 및 베트남어 번역·공증이 필요합니다. 완비 서류 접수 후 법정 심사 기한은 5영업일(최대 유효기간 2년, 1회 연장 가능)이나, 관할 지방 성(省) 내무국 정책과 담당자에 따라 심사 난이도 및 요구 서류(KCOC 1단계 KOICA HQ 증명서·3단계 재외공관 증명서 등) 편차가 크므로 반드시 사전 확인이 필요합니다.",
             "sources": [
+              "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-219-2025-ND-CP-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-668418.aspx",
               "https://vanban.chinhphu.vn/?pageid=27160&docid=217302"
-            ]
+            ],
+            "legalRef": "베트남 정부 시행령 제219/2025/NĐ-CP호(2025년 8월 7일 발효, 기존 152/2020/NĐ-CP 및 70/2023/NĐ-CP 대체) 제7조 11항: 베트남 사회주의공화국이 당사국인 국제조약을 이행하기 위해 자발적·무급으로 활동하고 주베트남 외국 외교공관 또는 국제기구의 확인을 받은 자원봉사자는 노동허가 면제 대상임. 해외 발급 증빙은 원칙적으로 영사확인·베트남어 번역 및 공증이 필요하며, 완비 서류 기준 5영업일 내 발급(유효기간 최대 2년, 1회 연장 가능). 단, 일반 전문가(대졸+2년 이상)·기술근로자(관련 경력 3년 이상 등) 요건 충족 시 별도 취업 트랙 적용 가능."
           },
           {
             "stage": 3,
@@ -955,7 +980,7 @@
             "estDuration": "최대 8주",
             "actDuration": "최대 8주",
             "cost": "$146 ~ $155",
-            "notes": "노동허가면제확인서 발급 주체가 사업지 소재 성(省)마다 다르므로 신청 시 관할 성(省) 내무국을 반드시 확인해야 합니다. (근거: 외국인 입출국·거주법 제7조 16항)",
+            "notes": "관할 지방 성(省)의 정책 및 담당자에 따라 비자 발급 가능 여부와 난이도 편차가 매우 큽니다. KCOC 1단계(KOICA HQ 증명서)·3단계(재외공관 증명서) 지원서류가 필요할 수 있으므로 사전에 관할 지방 성(省)을 통해 발급 가능 여부를 필히 파악해야 합니다. 또한 단원 비자가 사업장 및 사업 승인 기간에 맞춰 발급되는 경우가 많으므로, 사업장·사업 승인 기간이 단원 활동 전체 기간을 반드시 포함하도록 사전 확인 후 신청해야 합니다(미충족 시 비자 사유로 단원 계약해지 가능). (근거: 외국인 입출국·거주법 제7조 16항)",
             "sources": [
               "https://vanban.chinhphu.vn/?pageid=27160&docid=217302"
             ]
@@ -965,57 +990,8 @@
     ]
   },
   {
-    "id": "indonesia",
-    "no": 6,
-    "country": "인도네시아",
-    "region": "아시아",
-    "routes": [
-      {
-        "id": "c22b",
-        "shortName": "C22B",
-        "fullSub": "인턴십·연수",
-        "finalVisa": "C22B",
-        "finalVisaSub": "180일",
-        "flowSteps": [
-          "C22B (현지기관 e-Visa 대리신청 단일 발급)"
-        ],
-        "entryMethod": "출국 전 현지기관 e-Visa 포털 대리신청 후 사전 발급",
-        "durationSummary": "예상·실제 최대 1주",
-        "costSummary": "IDR 4,000,000",
-        "overviewNote": "개인 단독 신청이 불가하며 반드시 현지기관이 인도네시아 e-Visa 포털에서 대리 신청해야 합니다. 출국 전 최소 1주 이상의 여유기간을 두고 신청해야 합니다.",
-        "steps": [
-          {
-            "stage": 1,
-            "visaName": "C22B",
-            "visaSub": "",
-            "targetKo": "기업·사무실·직장에서 인턴십 등을 통한 역량개발 목적의 학생·졸업생·연수생",
-            "targetOrig": "Intern at companies or institutions",
-            "volunteerAllowed": "O",
-            "stayType": "장기/거주용",
-            "validity": "180일",
-            "docs": [
-              "여권사본",
-              "여권사진",
-              "은행잔고내역",
-              "인도네시아 체류지주소",
-              "인턴십계약서",
-              "현지기관 보증서"
-            ],
-            "estDuration": "최대 1주",
-            "actDuration": "최대 1주",
-            "cost": "IDR 4,000,000",
-            "notes": "개인 단독 신청은 불가하며, 반드시 현지기관이 e-Visa 포털에서 대리 신청해야 합니다. 발급까지 1주 여유기간 확보를 권장합니다.",
-            "sources": [
-              "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C22B"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "cambodia",
-    "no": 7,
+    "no": 6,
     "country": "캄보디아",
     "region": "아시아",
     "routes": [
@@ -1032,7 +1008,7 @@
         "entryMethod": "주한 캄보디아대사관 또는 현지 외교부(MOFAIC) 사전 발급",
         "durationSummary": "1단계 최대 4주 / 2단계 최대 8주",
         "costSummary": "무료",
-        "overviewNote": "캄보디아 정부와 유효한 MoU를 체결한 등록기관 초청 시 무료 발급되며, 워크퍼밋 없이 비자 자체로 근로·봉사 활동이 가능합니다. 봉사자는 세금 신고 의무가 없습니다.",
+        "overviewNote": "캄보디아 정부와 유효한 MoU를 체결한 등록기관 초청 시 Type C(NGO·공무 비자)가 무료 발급되며, 워크퍼밋 없이 비자 자체로 근로·봉사 활동이 가능합니다(봉사자 세금 신고 의무 없음). 참고로 일반 비즈니스 비자(Type E)는 워크퍼밋 발급이 필수이며 대행사 진행 및 매년 12월 31일 만료에 따른 재발급 부담이 있어, 기관 등록·MoU 요건이 충족된다면 Type C 경로를 권장합니다.",
         "steps": [
           {
             "stage": 1,
@@ -1057,7 +1033,7 @@
             "estDuration": "최대 2주",
             "actDuration": "최대 4주",
             "cost": "무료",
-            "notes": "주한 캄보디아대사관 또는 현지 외교부(MOFAIC)에서 발급합니다. 워크퍼밋 없이 비자 자체로 근로·봉사 활동이 가능합니다.",
+            "notes": "주한 캄보디아대사관 또는 현지 외교부(MOFAIC)에서 발급합니다. Type C는 워크퍼밋 없이 비자 자체로 근로·봉사 활동이 가능합니다. (참고: 비즈니스 비자인 Type E 발급 시에는 워크퍼밋 필수 및 매년 12월 31일 기준 재발급 필요)",
             "sources": [
               "https://www.evisa.gov.kh/information/visa_type/4"
             ]
@@ -1093,7 +1069,7 @@
   },
   {
     "id": "philippines",
-    "no": 8,
+    "no": 7,
     "country": "필리핀",
     "region": "아시아",
     "routes": [
@@ -1105,13 +1081,12 @@
         "finalVisaSub": "Pre-arranged Employment / Non-Commercial · 1년",
         "flowSteps": [
           "무비자 입국 (30일)",
-          "9A (체류 연장 · 1~2개월 단위 반복)",
-          "9G (장기거주 전환)"
+          "9G (장기거주 전환 · 최대 20주 소요)"
         ],
-        "entryMethod": "무비자 입국(30일) → 9A 연장 유지 → 9G 장기 전환",
-        "durationSummary": "2단계 최대 1주 / 3단계 예상·실제 최대 20주",
+        "entryMethod": "무비자 입국(30일) 후 9G 장기 전환 (심사 대기 중 9A 임시 연장 병행)",
+        "durationSummary": "2단계(9G) 예상·실제 최대 20주 (대기 중 9A 연장 최대 1주)",
         "costSummary": "PHP 29,160 ~ 76,788 (+9A 추가연장·대행료·급행비 별도)",
-        "overviewNote": "9G 최종 발급 전까지 9A 체류 연장을 통해 체류해야 합니다. 특히 9G 심사 진행 중 해외로 출국(일시 귀국 포함)하면 접수 건이 자동 무효화되어 Revalidation(재유효화) 절차를 다시 밟아야 하므로 각별히 주의해야 합니다.",
+        "overviewNote": "무비자 입국(30일) 후 9G 최종 발급까지 최대 20주가 소요되므로, 심사 대기 기간 동안 하단의 '9A(체류 연장)' 임시 비자를 반복 연장해 합법 체류를 유지해야 합니다. 특히 9G 심사 진행 중 해외로 출국(일시 귀국 포함)하면 접수 건이 자동 무효화되어 Revalidation(재유효화) 절차를 다시 밟아야 합니다.",
         "steps": [
           {
             "stage": 1,
@@ -1136,29 +1111,6 @@
           },
           {
             "stage": 2,
-            "visaName": "9A",
-            "visaSub": "체류 연장",
-            "targetKo": "비자면제협정국 국민(30일) 중 59일 초과 장기체류 예정자",
-            "targetOrig": "A foreign national whose stay will exceed fifty-nine (59) days should secure extensions of stay with the Bureau of Immigration",
-            "volunteerAllowed": "△",
-            "stayType": "단기/입국용",
-            "validity": "1~2개월 단위 반복 연장",
-            "docs": [
-              "여권",
-              "왕복항공권",
-              "(재연장 시) 이전 비자사본·ACR I-Card",
-              "9A 신청서"
-            ],
-            "estDuration": "최대 1주",
-            "actDuration": "최대 1주",
-            "cost": "PHP 2,160 ~ 15,250 (회차·사업지별 상이)",
-            "notes": "9G 최종 발급 전까지 9A 연장을 통해 합법 체류를 유지합니다.",
-            "sources": [
-              "https://immigration.gov.ph/visas/visa-waiver/"
-            ]
-          },
-          {
-            "stage": 3,
             "visaName": "9G",
             "visaSub": "Pre-arranged Employment / Non-Commercial",
             "targetKo": "비영리단체(NGO)·종교단체 등이 후원하는 비영리활동 종사 외국인",
@@ -1184,13 +1136,38 @@
               "https://immigration.gov.ph/pre-4-arranged-employment-visa-9g/"
             ]
           }
+        ],
+        "interimVisas": [
+          {
+            "visaName": "9A (체류 연장)",
+            "visaSub": "9G 심사 대기 중 임시 연장",
+            "triggerDesc": "무비자 체류기간(30일) 내 9G 최종 발급이 완료되지 않으므로, 9G 전환 심사 대기 기간 동안 합법 체류를 유지하기 위해 1~2개월 단위로 반복 신청하는 임시 연장 비자입니다.",
+            "targetKo": "비자면제협정국 국민(30일) 중 59일 초과 장기체류 예정자",
+            "targetOrig": "A foreign national whose stay will exceed fifty-nine (59) days should secure extensions of stay with the Bureau of Immigration",
+            "volunteerAllowed": "△",
+            "stayType": "임시/지연 대응",
+            "validity": "1~2개월 단위 반복 연장",
+            "docs": [
+              "여권",
+              "왕복항공권",
+              "(재연장 시) 이전 비자사본·ACR I-Card",
+              "9A 신청서"
+            ],
+            "estDuration": "최대 1주",
+            "actDuration": "최대 1주",
+            "cost": "PHP 2,160 ~ 15,250 (회차·사업지별 상이)",
+            "notes": "9G 최종 발급 전까지 9A 연장을 통해 합법 체류를 유지합니다.",
+            "sources": [
+              "https://immigration.gov.ph/visas/visa-waiver/"
+            ]
+          }
         ]
       }
     ]
   },
   {
     "id": "rwanda",
-    "no": 9,
+    "no": 8,
     "country": "르완다",
     "region": "아프리카",
     "routes": [
@@ -1326,7 +1303,7 @@
   },
   {
     "id": "malawi",
-    "no": 10,
+    "no": 9,
     "country": "말라위",
     "region": "아프리카",
     "routes": [
@@ -1401,7 +1378,7 @@
   },
   {
     "id": "kenya",
-    "no": 11,
+    "no": 10,
     "country": "케냐",
     "region": "아프리카",
     "routes": [
@@ -1554,7 +1531,7 @@
   },
   {
     "id": "tanzania",
-    "no": 12,
+    "no": 11,
     "country": "탄자니아",
     "region": "아프리카",
     "routes": [
@@ -1642,7 +1619,7 @@
                 "estDuration": "최대 8주",
                 "actDuration": "최대 20주",
                 "cost": "$550",
-                "notes": "사업장 등록 형태 및 단원 활동 형태에 따라 Class B/C/D 중 적합한 유형으로 신청해야 합니다.",
+                "notes": "사업장 등록 형태 및 단원 활동 형태에 따라 Class C 또는 Class D 중 적합한 유형으로 신청합니다. (참고: Work Permit Class B도 존재하나 단원 파견 시에는 통상 Class C·D 위주로 발급)",
                 "sources": [
                   "https://epermit.kazi.go.tz/web/main/guidelines"
                 ]
@@ -1767,100 +1744,29 @@
               }
             ]
           }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "guatemala",
-    "no": 13,
-    "country": "과테말라",
-    "region": "중남미",
-    "routes": [
-      {
-        "id": "residencia",
-        "shortName": "Residencia Temporal",
-        "fullSub": "Trabajadores Migrantes",
-        "finalVisa": "Residencia Temporal",
-        "finalVisaSub": "para Trabajadores Migrantes · 1년",
-        "flowSteps": [
-          "무비자 입국 (Categoría A · 90일)",
-          "Prórroga de Visa Turista (90일 연장)",
-          "Residencia Temporal para Trabajadores Migrantes (1년)"
         ],
-        "entryMethod": "무비자 입국(90일) → 90일 연장 → 현지 임시거주 신청",
-        "durationSummary": "2단계 최대 2주 / 3단계 예상 최대 8주 (실제 매우 장기 소요)",
-        "costSummary": "$50",
-        "overviewNote": "최종 발급에 매우 오랜 시간이 소요됩니다. 파견기관 현지 지부와 단원 간 계약서 제출이 필수이며, 원격활동 기간을 제외한 '현지 순수 체류 기간'을 계약기간으로 명시해야 합니다.",
-        "steps": [
+        "interimVisas": [
           {
-            "stage": 1,
-            "visaName": "무비자",
-            "visaSub": "Categoría A",
-            "targetKo": "비자면제협정 대상국(한국 포함) 국민",
-            "targetOrig": "Exento del requisito de visa(Categoría ‘A’) — Corea del Sur (República de): (A) EXENTO DE VISA",
+            "visaName": "Interim Pass (Special Pass)",
+            "visaSub": "발급 지연 시 임시 체류",
+            "triggerDesc": "Work Permit 또는 Residence Permit 심사가 지연되어 입국비자(Business Visa, 3개월) 체류기간이 만료되는 경우, 합법 체류를 유지하기 위해 중간에 별도 발급받는 임시 패스입니다. (2026년 실제 발급 지연으로 추가 발급 사례 존재)",
+            "targetKo": "Work Permit 또는 Residence Permit 발급 지연으로 기존 입국비자 체류기간이 만료되는 외국인",
+            "targetOrig": "-",
             "volunteerAllowed": "△",
-            "stayType": "단기/입국용",
-            "validity": "90일",
+            "stayType": "임시/지연 대응",
+            "validity": "3개월",
             "docs": [
-              "여권(최대 90일 무비자 입국)"
+              "여권사본",
+              "기존 입국비자 사본",
+              "Work Permit / Residence Permit 신청·접수 증빙",
+              "기관 신청공문 (상세 서류는 현지 이민국 확인 필요)"
             ],
-            "estDuration": "-",
-            "actDuration": "-",
-            "cost": "무료",
-            "notes": "",
+            "estDuration": "확인중",
+            "actDuration": "확인중",
+            "cost": "$600",
+            "notes": "Residence Permit 심사 지연 시 합법 체류 유지를 위해 추가로 발급합니다. 비용($600)이 별도 발생하므로 1단계 입국 직후 신속하게 워크퍼밋 접수를 진행해야 합니다.",
             "sources": [
-              "https://www.minex.gob.gt/din/26-visas-para-extranjeros"
-            ]
-          },
-          {
-            "stage": 2,
-            "visaName": "Prórroga de Visa Turista",
-            "visaSub": "",
-            "targetKo": "정식 입국한 관광객·여행자 (90일 1회 연장 가능)",
-            "targetOrig": "las personas extranjeras (turistas o viajeros) que hayan ingresado al país de forma regular — pueden permanecer en Guatemala por un plazo no mayor a 90 días, prorrogable una vez",
-            "volunteerAllowed": "△",
-            "stayType": "단기/입국용",
-            "validity": "90일",
-            "docs": [
-              "여권원본",
-              "연장신청서",
-              "국제신용카드(또는 보증인서류)",
-              "수수료 영수증"
-            ],
-            "estDuration": "최대 2주",
-            "actDuration": "최대 2주",
-            "cost": "$25",
-            "notes": "",
-            "sources": [
-              "https://www.minex.gob.gt/din/26-visas-para-extranjeros"
-            ]
-          },
-          {
-            "stage": 3,
-            "visaName": "Residencia Temporal",
-            "visaSub": "para Trabajadores Migrantes",
-            "targetKo": "과테말라 내 유급활동을 하려는 외국인 (현지 고용주 보증인 필수)",
-            "targetOrig": "Las personas extranjeras que deseen obtener residencia temporal como trabajadores migrantes en Guatemala",
-            "volunteerAllowed": "O",
-            "stayType": "장기/거주용",
-            "validity": "1년",
-            "docs": [
-              "여권원본 및 공증사본",
-              "기본·가족관계증명서",
-              "졸업·학위증명서(아포스티유)",
-              "범죄경력회보서",
-              "출입국기록증명서",
-              "임시거주신청서",
-              "근로계약서(현지 지부-단원 간)",
-              "보증인서류"
-            ],
-            "estDuration": "최대 8주",
-            "actDuration": "확인중(매우 장기 소요)",
-            "cost": "$25",
-            "notes": "파견기관 현지 지부와 단원 간 계약서 제출이 필수입니다. 비자 신청 시 원격활동 기간을 제외한 '현지 순수 체류 기간'을 계약기간으로 명시해야 합니다. 최종 발급까지 매우 오랜 시간이 소요됩니다.",
-            "sources": [
-              "https://extranjeria.igm.gob.gt/index.php/component/content/article/residencias-temporales?catid=8#trabajadores-migrantes"
+              "https://www.immigration.go.tz/e-library"
             ]
           }
         ]
@@ -1869,7 +1775,7 @@
   },
   {
     "id": "dominican-republic",
-    "no": 14,
+    "no": 12,
     "country": "도미니카공화국",
     "region": "중남미",
     "routes": [
@@ -1918,7 +1824,7 @@
   },
   {
     "id": "peru",
-    "no": 15,
+    "no": 13,
     "country": "페루",
     "region": "중남미",
     "routes": [
@@ -1966,7 +1872,7 @@
   },
   {
     "id": "kyrgyzstan",
-    "no": 16,
+    "no": 14,
     "country": "키르기스스탄",
     "region": "CIS",
     "routes": [
@@ -1986,7 +1892,7 @@
         "entryMethod": "무비자 입국(60일) 후 5단계 순차 전환",
         "durationSummary": "2단계 최대 15일 / 3단계 최대 3주 / 4단계 최대 2주 / 5단계 최대 3주",
         "costSummary": "KGS 57,917.41",
-        "overviewNote": "최근 법령 개정으로 외국인 고용쿼터 사전 확보 및 세금·사회보장기금 납부를 포함한 5단계 절차가 표준으로 적용됩니다. 특히 단기·장기 W-Working Visa 발급 후 24시간 이내에 거주등록을 반드시 완료해야 합니다.",
+        "overviewNote": "최근 법령 개정으로 외국인 고용쿼터 사전 확보 및 세금·사회보장기금 납부를 포함한 5단계 절차가 표준으로 적용됩니다. Work Permit 취득 후 W-Working Visa 발급이 필수이며, 단기(60일) 단계를 거쳐 장기(1년)로 순차 전환해야 합니다. 특히 단기·장기 W-Working Visa 발급 후 24시간 이내에 거주등록을 반드시 완료해야 합니다.",
         "steps": [
           {
             "stage": 1,
@@ -2099,10 +2005,10 @@
 ];
     const CIRCLED_NUMS = ['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧'];
     const REGIONS = [
-      { id: 'all', label: '전체 (16)' },
-      { id: '아시아', label: '아시아 (8)' },
+      { id: 'all', label: '전체 (14)' },
+      { id: '아시아', label: '아시아 (7)' },
       { id: '아프리카', label: '아프리카 (4)' },
-      { id: '중남미', label: '중남미 (3)' },
+      { id: '중남미', label: '중남미 (2)' },
       { id: 'CIS', label: 'CIS (1)' }
     ];
 
@@ -2188,7 +2094,8 @@
             ...r.steps.flatMap(s => {
               const items = s.subOptions ? s.subOptions : [s];
               return items.flatMap(it => [it.visaName, it.visaSub, it.targetKo, it.targetOrig, it.notes, ...(it.docs || [])]);
-            })
+            }),
+            ...(r.interimVisas || []).flatMap(it => [it.visaName, it.visaSub, it.triggerDesc, it.targetKo, it.targetOrig, it.notes, ...(it.docs || [])])
           ])
         ].join(' ').toLowerCase();
         return blob.includes(q);
@@ -2471,6 +2378,143 @@
         `;
       }).join('');
 
+      const interimVisas = route.interimVisas || [];
+      const interimHtml = interimVisas.length > 0 ? `
+        <div class="space-y-3 pt-2">
+          <div class="flex items-center gap-2 px-1">
+            <span class="w-2 h-2 rounded-full bg-orange-500 shrink-0"></span>
+            <h3 class="text-xs font-extrabold text-orange-700">발급 지연·과도기 임시 체류 비자 (해당 시 별도 신청)</h3>
+          </div>
+          ${interimVisas.map((iv, idx) => {
+            const ivKey = `${country.id}__${route.id}__interim__${idx}`;
+            const hasOrig = iv.targetOrig && iv.targetOrig !== '-';
+            const koOpen = !!state.expandedKo[ivKey];
+            const docs = iv.docs || [];
+            const durationMerged = (iv.estDuration === '-' && iv.actDuration === '-')
+              ? '-'
+              : (iv.estDuration === iv.actDuration)
+                ? (iv.actDuration === '확인중' ? '확인중' : `예상·실제 ${iv.actDuration}`)
+                : `예상 ${iv.estDuration} / 실제 ${iv.actDuration}`;
+
+            return `
+              <article class="bg-orange-50/35 rounded-2xl border-2 border-dashed border-orange-300 overflow-hidden">
+                <div class="px-4 py-3 bg-orange-50 border-b border-orange-200/80 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="px-2 py-0.5 rounded-md bg-orange-600 text-white text-[11px] font-extrabold shrink-0">
+                      지연·임시 비자
+                    </span>
+                    <h3 class="text-sm font-extrabold text-orange-950 leading-snug">
+                      ${escapeHtml(iv.visaName)}
+                      ${iv.visaSub ? `<span class="text-[11px] font-normal text-orange-700 ml-1">(${escapeHtml(iv.visaSub)})</span>` : ''}
+                    </h3>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    ${getVolunteerBadge(iv.volunteerAllowed)}
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-white text-orange-800 border border-orange-200">
+                      ${escapeHtml(iv.stayType)}
+                    </span>
+                  </div>
+                </div>
+
+                <div class="p-4 space-y-3.5">
+                  ${iv.triggerDesc ? `
+                    <div class="p-3 rounded-xl bg-orange-100/70 border border-orange-200 text-xs text-orange-950 leading-relaxed font-medium">
+                      <span class="font-extrabold text-orange-900 mr-1">신청 시점 · 사유:</span>
+                      ${escapeHtml(iv.triggerDesc)}
+                    </div>
+                  ` : ''}
+
+                  <div class="grid grid-cols-1 ${isPc ? 'sm:grid-cols-3' : ''} gap-2 text-xs">
+                    <div class="p-2.5 rounded-xl bg-white border border-orange-100 flex ${isPc ? 'flex-col' : 'items-center justify-between gap-2'}">
+                      <span class="text-[11px] font-semibold text-orange-700/70 shrink-0">유효기간</span>
+                      <span class="font-bold text-slate-800 ${isPc ? 'mt-0.5' : 'text-right'}">${escapeHtml(iv.validity)}</span>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-white border border-orange-100 flex ${isPc ? 'flex-col' : 'items-center justify-between gap-2'}">
+                      <span class="text-[11px] font-semibold text-orange-700/70 shrink-0">소요기간 (예상/실제)</span>
+                      <span class="font-bold text-slate-900 ${isPc ? 'mt-0.5' : 'text-right'}">${escapeHtml(durationMerged)}</span>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-white border border-orange-100 flex ${isPc ? 'flex-col' : 'items-center justify-between gap-2'}">
+                      <span class="text-[11px] font-semibold text-orange-700/70 shrink-0">비용</span>
+                      <span class="font-bold text-slate-800 ${isPc ? 'mt-0.5' : 'text-right'}">${escapeHtml(iv.cost)}</span>
+                    </div>
+                  </div>
+
+                  <div class="text-xs leading-relaxed">
+                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                      <span class="text-[11px] font-bold text-orange-900/70">발급 대상</span>
+                      ${hasOrig ? `
+                        <button type="button" data-toggle-ko="${ivKey}" class="text-[11px] font-bold text-orange-700 hover:text-orange-900 inline-flex items-center gap-1 no-print">
+                          <i data-lucide="languages" class="w-3.5 h-3.5"></i>
+                          ${koOpen ? '국문 번역 닫기' : '국문 번역 보기'}
+                        </button>
+                      ` : ''}
+                    </div>
+                    ${hasOrig ? `
+                      <div class="p-3 rounded-xl bg-white border border-orange-100 text-xs text-slate-800 leading-relaxed">
+                        ${escapeHtml(iv.targetOrig)}
+                      </div>
+                      ${koOpen ? `
+                        <div class="mt-2 p-3 rounded-xl bg-orange-100/60 border border-orange-200 text-xs text-slate-800 leading-relaxed">
+                          <span class="block text-[10px] font-bold text-orange-800 mb-0.5">국문 번역 (참고용)</span>
+                          ${escapeHtml(iv.targetKo)}
+                        </div>
+                      ` : ''}
+                    ` : `
+                      <div class="p-3 rounded-xl bg-white border border-orange-100 text-xs text-slate-800 leading-relaxed">
+                        ${escapeHtml(iv.targetKo)}
+                      </div>
+                    `}
+                  </div>
+
+                  <div>
+                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                      <span class="text-[11px] font-bold text-orange-900/70 flex items-center gap-1.5">
+                        <i data-lucide="file-text" class="w-3.5 h-3.5 text-orange-500"></i>
+                        필요 서류 (${docs.length}종)
+                      </span>
+                      <button type="button" data-copy-docs="${ivKey}" data-country-name="${escapeHtml(country.country)}" data-visa-label="${escapeHtml(iv.visaName)}" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white hover:bg-orange-100 text-[11px] font-semibold text-orange-800 border border-orange-200 transition-colors no-print">
+                        <i data-lucide="copy" class="w-3 h-3"></i>
+                        <span>서류 복사</span>
+                      </button>
+                    </div>
+                    <ul class="grid grid-cols-1 ${isPc ? 'sm:grid-cols-2' : ''} gap-x-4 gap-y-1.5 text-xs text-slate-700 bg-white rounded-xl border border-orange-100 p-3">
+                      ${docs.map(doc => `
+                        <li class="flex items-start gap-2 leading-snug">
+                          <span class="text-orange-500 mt-0.5 shrink-0">•</span>
+                          <span>${escapeHtml(doc)}</span>
+                        </li>
+                      `).join('')}
+                    </ul>
+                  </div>
+
+                  ${iv.notes ? `
+                    <div class="p-3 rounded-xl bg-white border border-orange-200 text-xs text-orange-950 leading-relaxed">
+                      <span class="font-bold text-orange-900 flex items-center gap-1 mb-1">
+                        <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-orange-600"></i>
+                        비고 · 특이사항
+                      </span>
+                      <p>${escapeHtml(iv.notes)}</p>
+                    </div>
+                  ` : ''}
+
+                  ${iv.sources && iv.sources.length > 0 ? `
+                    <div class="pt-2 border-t border-orange-200/70 flex flex-wrap items-center gap-1.5">
+                      <span class="text-[11px] font-semibold text-orange-700/70">출처:</span>
+                      ${iv.sources.map(url => `
+                        <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white hover:bg-orange-100 border border-orange-200 text-[11px] font-semibold text-slate-700 hover:text-orange-900 transition-colors max-w-full">
+                          <i data-lucide="external-link" class="w-3 h-3 shrink-0"></i>
+                          <span class="truncate max-w-[230px]">${escapeHtml(url.replace(/^https?:\/\//, ''))}</span>
+                        </a>
+                      `).join('')}
+                    </div>
+                  ` : ''}
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      ` : '';
+
       container.innerHTML = `
         <!-- Top Visa Overview Card -->
         <section class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5">
@@ -2508,6 +2552,12 @@
               <ul class="space-y-1">
                 ${flowListHtml}
               </ul>
+              ${(route.interimVisas && route.interimVisas.length > 0) ? `
+                <div class="mt-2 pt-2 border-t border-white/10 flex flex-wrap items-center gap-1.5 text-[11px] text-orange-200">
+                  <span class="px-1.5 py-0.5 rounded bg-orange-500/25 border border-orange-400/40 text-orange-200 font-extrabold text-[10px] shrink-0">지연·임시 비자</span>
+                  <span>${route.interimVisas.map(iv => escapeHtml(iv.visaName)).join(', ')} (발급 지연·대기 시 별도 신청)</span>
+                </div>
+              ` : ''}
             </div>
           </div>
 
@@ -2537,6 +2587,7 @@
         <div class="space-y-3.5">
           <h3 class="text-xs font-extrabold text-slate-500 px-1">단계별 상세 절차</h3>
           ${stepsHtml}
+          ${interimHtml}
         </div>
       `;
     }
@@ -2550,7 +2601,10 @@
             ${escapeHtml(r.shortName)}
           </span>
         `).join('');
-        const flowText = (mainRoute.flowSteps || []).map((st, idx) => `${CIRCLED_NUMS[idx] || (idx+1)+'.'} ${st}`).join('<br/>');
+        const interimNote = (mainRoute.interimVisas && mainRoute.interimVisas.length > 0)
+          ? `<br/><span class="inline-block mt-1 px-1.5 py-0.5 rounded bg-orange-50 text-orange-700 border border-orange-200 text-[10px] font-bold">지연·임시: ${mainRoute.interimVisas.map(iv => escapeHtml(iv.visaName)).join(', ')}</span>`
+          : '';
+        const flowText = (mainRoute.flowSteps || []).map((st, idx) => `${CIRCLED_NUMS[idx] || (idx+1)+'.'} ${escapeHtml(st)}`).join('<br/>') + interimNote;
         return `
           <tr data-jump-country="${c.id}" class="hover:bg-slate-50 cursor-pointer transition-colors">
             <td class="py-3 px-4 font-extrabold text-slate-900 whitespace-nowrap">${escapeHtml(c.country)}</td>
@@ -2577,6 +2631,12 @@
               return rawStep.docs || [];
             }
           }
+          const ivs = r.interimVisas || [];
+          for (let j = 0; j < ivs.length; j++) {
+            if (`${c.id}__${r.id}__interim__${j}` === stepKey) {
+              return ivs[j].docs || [];
+            }
+          }
         }
       }
       return [];
@@ -2585,7 +2645,6 @@
     function renderAll() {
       const filtered = getFilteredCountries();
       const shell = document.getElementById('appShell');
-      const toggleBtn = document.getElementById('layoutToggleBtn');
       const pcSubBar = document.getElementById('pcSubBar');
       const mobileFilterBar = document.getElementById('mobileFilterBar');
       const mobileBackBar = document.getElementById('mobileBackBar');
@@ -2598,7 +2657,6 @@
 
       if (state.layoutMode === 'pc') {
         shell.className = 'w-full max-w-7xl mx-auto min-h-screen flex flex-col bg-[#F6F8FA] transition-all duration-200';
-        toggleBtn.innerHTML = '<i data-lucide="smartphone" class="w-3.5 h-3.5"></i><span>모바일 보기</span>';
         pcSubBar.classList.remove('hidden');
         mobileFilterBar.classList.add('hidden');
         mobileBackBar.classList.add('hidden');
@@ -2619,7 +2677,6 @@
         }
       } else {
         shell.className = 'w-full max-w-[460px] mx-auto min-h-screen flex flex-col bg-[#F6F8FA] shadow-sm transition-all duration-200';
-        toggleBtn.innerHTML = '<i data-lucide="monitor" class="w-3.5 h-3.5"></i><span>PC버전</span>';
         pcSubBar.classList.add('hidden');
         pcTableSection.classList.add('hidden');
         contentGrid.classList.remove('hidden');
@@ -2661,13 +2718,6 @@
         const chevron = document.getElementById('principlesChevron');
         body.classList.toggle('hidden', !state.principlesOpen);
         chevron.style.transform = state.principlesOpen ? 'rotate(0deg)' : 'rotate(180deg)';
-      });
-
-      // Mobile <-> PC Layout Toggle
-      document.getElementById('layoutToggleBtn').addEventListener('click', () => {
-        state.layoutMode = state.layoutMode === 'mobile' ? 'pc' : 'mobile';
-        renderAll();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
 
       // Mobile back to list
